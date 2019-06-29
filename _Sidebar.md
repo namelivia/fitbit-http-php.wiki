@@ -1,9 +1,8 @@
 # Documentation
 <ul>
-  <li>Top level page
+  <li>Activity & Exercise Logs
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Activity-Summaries">Activity Summaries</a></li>
     </ul>
   </li>
 </ul>
