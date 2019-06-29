@@ -4704,7 +4704,7 @@ This function will return a JSON string contaning a list of a user's frequent ac
 
 Example call:
 ```php
-$recent = $types->recent();
+$frequent = $types->frequent();
 ```
 Example formatted JSON output:
 ```json
@@ -4718,14 +4718,6 @@ Example formatted JSON output:
       "name":"Walk"
    },
    {
-      "activityId":43261556,
-      "calories":200,
-      "description":"",
-      "distance":0,
-      "duration":0,
-      "name":"TestActivity"
-   },
-   {
       "activityId":15000,
       "calories":0,
       "description":"",
@@ -4734,12 +4726,12 @@ Example formatted JSON output:
       "name":"Sport"
    },
    {
-      "activityId":3001,
-      "calories":0,
+      "activityId":43261556,
+      "calories":200,
       "description":"",
       "distance":0,
-      "duration":1046000,
-      "name":"Aerobic Workout"
+      "duration":0,
+      "name":"TestActivity"
    },
    {
       "activityId":1071,
@@ -4748,6 +4740,14 @@ Example formatted JSON output:
       "distance":0,
       "duration":1629000,
       "name":"Outdoor Bike"
+   },
+   {
+      "activityId":3001,
+      "calories":0,
+      "description":"",
+      "distance":0,
+      "duration":1046000,
+      "name":"Aerobic Workout"
    }
 ]
 ```
