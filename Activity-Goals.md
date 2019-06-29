@@ -46,3 +46,12 @@ Example formatted JSON output:
    }
 }
 ```
+
+## Period
+A period represents the period for the goals to be set, it can be *daily* or *weekly*.
+To create a period instance either the `Period::DAILY` or `Period::WEEKLY` constants must be passed to the constructor.
+Examples:
+```php
+$period = new \Namelivia\Fitbit\Activity\Goals\Period(\Namelivia\Fitbit\Activity\Goals\Period::DAILY);
+$period = new \Namelivia\Fitbit\Activity\Goals\Period(\Namelivia\Fitbit\Activity\Goals\Period::WEEKLY);
+```
