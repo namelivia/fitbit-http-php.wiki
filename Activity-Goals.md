@@ -5,11 +5,7 @@ This function will receive a Peroid instance and will return a JSON string conta
 Only the current goals are returned.
 Floors goal only returned for users who currently or have previously paired a Fitbit device with an altimeter.
 Calories out goal represents either dynamic daily target from the Premium trainer plan or manual calorie burn goal.
-The default daily goal values are:
-
-10 floors.
-30 active minutes.
-Calories out is user specific, which accounts for BMR.
+The default daily goal values are 10 floors, 30 active minutes and calories out is user specific, which accounts for BMR.
 
 Example call:
 ```php
