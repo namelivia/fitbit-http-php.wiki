@@ -32,7 +32,7 @@ This function will receive a [Goal](https://github.com/namelivia/fitbit-http-php
 Example call:
 ```php
 $period = new \Namelivia\Fitbit\Activity\Goals\Period(\Namelivia\Fitbit\Activity\Goals\Period::DAILY);
-$newGoal = new \Namelivia\Fitbit\Activity\Goals\Goal(30, 2704, 805, 10, 8000);
+$newGoal = new \Namelivia\Fitbit\Activity\Goals\Goal(30 2704, 805, 10, 8000);
 $updated = $goals->update($period, $newGoal);
 ```
 Example formatted JSON output:
@@ -64,4 +64,5 @@ Examples:
 
 ```php
 $goal = new \Namelivia\Fitbit\Activity\Goals\Goal(30, 2704, 805, 10, 8000);
+$goal = new \Namelivia\Fitbit\Activity\Goals\Goal(30, null, 805, null, null);
 ```
