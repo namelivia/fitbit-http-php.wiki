@@ -1,4 +1,3 @@
-# Activity & Exercise Logs
 ## Get daily activity summary
 [Get daily activity summary endpoint reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#get-daily-activity-summary).
 
