@@ -59,14 +59,14 @@ $weeklyPeriod = new \Namelivia\Fitbit\Activity\Goals\Period(\Namelivia\Fitbit\Ac
 
 ## Goal
 A goal represents a set of values to be set as goals for the user activity, the values are passed to the constructor and are:
-<ul>
-  <li>`$activeMinutes`</li>
-  <li>`$caloriesOut`</li>
-  <li>`$distance`</li>
-  <li>`$floors`</li>
-  <li>`$steps`</li>
-</ul>
+`$activeMinutes`
+`$caloriesOut`
+`$distance`
+`$floors`
+`$steps`
+
 Examples:
+
 ```php
 $goal = new \Namelivia\Fitbit\Activity\Goals\Goal(30, 2704, 805, 10, 8000);
 ```
