@@ -1,7 +1,7 @@
 ## Get Activity Goals
 [Get Activity Goals reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#get-activity-goals).
 
-This function will receive a Peroid instance and will return a JSON string containing a user's current daily or weekly activity goals.
+This function will receive a [Period](https://github.com/namelivia/fitbit-http-php/wiki/Activity-Goals#period) instance and will return a JSON string containing a user's current daily or weekly activity goals.
 Only the current goals are returned.
 Floors goal only returned for users who currently or have previously paired a Fitbit device with an altimeter.
 Calories out goal represents either dynamic daily target from the Premium trainer plan or manual calorie burn goal.
@@ -27,7 +27,7 @@ Example formatted JSON output:
 ## Update Activity Goals
 [Update Activity Goals reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#update-activity-goals).
 
-This function will receive a Goal and a Period instance and creates or updates a user's daily activity goals for that period, then it will return the goals a JSON string.
+This function will receive a Goal and a [Period](https://github.com/namelivia/fitbit-http-php/wiki/Activity-Goals#period) instance and creates or updates a user's daily activity goals for that period, then it will return the goals a JSON string.
 Example call:
 ```php
 $period = new \Namelivia\Fitbit\Activity\Goals\Period(\Namelivia\Fitbit\Activity\Goals\Period::DAILY);
