@@ -35,6 +35,7 @@ Example formatted JSON output:
 [Remove Favorite Activity reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#delete-favorite-activity).
 
 This function takes an activity id integer and will remove the activity with the given ID from a user's list of favorite activities. This function will always return an empty string.
+
 Example call:
 ```php
 $favorites->remove(19010);
