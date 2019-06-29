@@ -21,20 +21,13 @@ Example formatted JSON output:
 ## Add Favorite Activity
 [Add Favorite Activity reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#add-favorite-activity).
 
-This function will return the list of a user's favorite activities as a JSON string.
+This function takes an activity id integer and will add the activity with the given ID to user's list of favorite activities. It will always return an empty JSON string.
 
 Example call:
 ```php
-$favorite = $favorites->get();
+$favorites->add(19010);
 ```
 Example formatted JSON output:
 ```json
-[
-   {
-      "activityId":19010,
-      "description":"",
-      "mets":6,
-      "name":"Moving ice house (set up/drill holes, etc.)"
-   }
-]
+{}
 ```
