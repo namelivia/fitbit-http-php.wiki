@@ -1,12 +1,12 @@
-## Get daily activity summary
-[Get daily activity summary endpoint reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#get-daily-activity-summary).
+## Get Daily Activity Summary
+[Get Daily Activity Summary endpoint reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#get-daily-activity-summary).
 
 This function takes a [Carbon](https://carbon.nesbot.com/) date input parameter returns a JSON string containing a summary and list of a user's activities and activity log entries for a given day.
 Example call:
 ```php
 $daily = $activity->getDailySummary(Carbon::yesterday());
 ```
-Example json output:
+Example formatted JSON output:
 ```json
 {
    "activities":[
@@ -93,6 +93,65 @@ Example json output:
       "sedentaryMinutes":686,
       "steps":18070,
       "veryActiveMinutes":154
+   }
+}
+```
+## Get Lifetime stats
+[Get Lifetime Stats endpoint reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#get-lifetime-stats).
+
+This function returns a JSON string containing the user's activity statistic. Activity statistics includes Lifetime and Best achievement values from the My Achievements tile on the website dashboard. Response contains both statistics from the tracker device and total numbers including tracker data and manual activity log entries as seen on the Fitbit website dashboard.
+Example call:
+```php
+$lifeTimeStats = $activity->getLifetimeStats();
+```
+Example formatted JSON output:
+```json
+{
+   "best":{
+      "total":{
+         "distance":{
+            "date":"2019-03-30",
+            "value":16.96703
+         },
+         "floors":{
+            "date":"2019-03-24",
+            "value":57.00000008664
+         },
+         "steps":{
+            "date":"2019-03-30",
+            "value":23115
+         }
+      },
+      "tracker":{
+         "distance":{
+            "date":"2019-03-30",
+            "value":16.96703
+         },
+         "floors":{
+            "date":"2019-03-24",
+            "value":57.00000008664
+         },
+         "steps":{
+            "date":"2019-03-30",
+            "value":23115
+         }
+      }
+   },
+   "lifetime":{
+      "total":{
+         "activeScore":-1,
+         "caloriesOut":-1,
+         "distance":2053.37,
+         "floors":7063,
+         "steps":2794876
+      },
+      "tracker":{
+         "activeScore":-1,
+         "caloriesOut":-1,
+         "distance":2053.37,
+         "floors":7063,
+         "steps":2794876
+      }
    }
 }
 ```
