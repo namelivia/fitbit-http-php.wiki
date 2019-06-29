@@ -61,7 +61,7 @@ $logsAfter = $logs->listAfter(
 
 ```
 Example formatted output:
-```
+```json
 {
    "activities":[
       {
@@ -728,7 +728,7 @@ $logsAfter = $logs->listBefore(
 
 ```
 Example formatted output:
-```
+```json
 {
    "activities":[
       {
