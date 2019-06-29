@@ -1,6 +1,6 @@
 # Documentation
 <ul>
-  <li>Activity & Exercise Logs
+  <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Activity-&-Exercise-Logs">Activity & Exercise Logs</a>
     <ul>
       <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Activity-Summaries">Activity Summaries</a></li>
     </ul>
