@@ -1375,3 +1375,27 @@ Example formatted output:
    }
 }
 ```
+## Get Activity TCX
+[Get Activity TCX reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#get-activity-tcx).
+
+Given a string for a log id entry this function will return an XML string with the content of the TCX file for the log entry, the TCX file contains the details of a user's location and heart rate data during a logged exercise activity.
+
+Example call:
+```php
+$tcx = $logs->getTCX("22459151012");
+```
+Example output:
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<TrainingCenterDatabase xmlns="http://www.garmin.com/xmlschemas/TrainingCenterDatabase/v2">
+    <Activities>
+        <Activity Sport="Other">
+            <Id>2019-05-30T17:49:32.000+02:00</Id>
+            <Creator xsi:type="Device_t" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+                <UnitId>0</UnitId>
+                <ProductID>0</ProductID>
+            </Creator>
+        </Activity>
+    </Activities>
+</TrainingCenterDatabase>
+```
