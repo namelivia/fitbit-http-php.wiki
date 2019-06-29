@@ -30,3 +30,16 @@ Example formatted JSON output:
    }
 }
 ```
+## Delete Activity Log
+Delete Activity Log reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#delete-activity-log).
+
+This function takes an log id string and will remove the log with the given ID from a user's list of activity logs. This function will always return an empty string.
+
+Example call:
+```php
+$logs->remove("23225308363");
+```
+Example formatted output:
+```
+""
+```
