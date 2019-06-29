@@ -4751,3 +4751,57 @@ Example formatted JSON output:
    }
 ]
 ```
+## Get Recent Activity Types
+[Get Recent Activity Types reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#get-recent-activity-types).
+
+This function will return a JSON string contaning a list of a user's recent activities types logged with some details of the last activity log of that type. The record retrieved can be used to log the activity via the Log Activity endpoint with the same or adjusted values for distance and duration.
+
+Example call:
+```php
+$recent = $types->recent();
+```
+Example formatted JSON output:
+```json
+[
+   {
+      "activityId":90013,
+      "calories":0,
+      "description":"Walking less than 2 mph, strolling very slowly",
+      "distance":0,
+      "duration":2776000,
+      "name":"Walk"
+   },
+   {
+      "activityId":43261556,
+      "calories":200,
+      "description":"",
+      "distance":0,
+      "duration":0,
+      "name":"TestActivity"
+   },
+   {
+      "activityId":15000,
+      "calories":0,
+      "description":"",
+      "distance":0,
+      "duration":9120000,
+      "name":"Sport"
+   },
+   {
+      "activityId":3001,
+      "calories":0,
+      "description":"",
+      "distance":0,
+      "duration":1046000,
+      "name":"Aerobic Workout"
+   },
+   {
+      "activityId":1071,
+      "calories":0,
+      "description":"",
+      "distance":0,
+      "duration":1629000,
+      "name":"Outdoor Bike"
+   }
+]
+```
