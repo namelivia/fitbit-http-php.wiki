@@ -28,6 +28,7 @@ Example formatted JSON output:
 [Update Activity Goals reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#update-activity-goals).
 
 This function will receive a Goal and a [Period](https://github.com/namelivia/fitbit-http-php/wiki/Activity-Goals#period) instance and creates or updates a user's daily activity goals for that period, then it will return the goals a JSON string.
+
 Example call:
 ```php
 $period = new \Namelivia\Fitbit\Activity\Goals\Period(\Namelivia\Fitbit\Activity\Goals\Period::DAILY);
