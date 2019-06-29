@@ -27,7 +27,7 @@ Example formatted JSON output:
 ## Update Activity Goals
 [Update Activity Goals reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#update-activity-goals).
 
-This function will receive a Goal and a [Period](https://github.com/namelivia/fitbit-http-php/wiki/Activity-Goals#period) instance and creates or updates a user's daily activity goals for that period, then it will return the goals a JSON string.
+This function will receive a [Goal](https://github.com/namelivia/fitbit-http-php/wiki/Activity-Goals#goal) and a [Period](https://github.com/namelivia/fitbit-http-php/wiki/Activity-Goals#period) instance and creates or updates a user's daily activity goals for that period, then it will return the goals a JSON string. If the Goal contains `null` values these won't be set.
 
 Example call:
 ```php
