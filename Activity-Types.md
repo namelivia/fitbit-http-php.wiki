@@ -4676,3 +4676,24 @@ Example formatted JSON output:
    ]
 }
 ```
+## Get Activity Type
+[Get Activity Type endpoint reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#get-activity-type).
+
+This function takes an activity id integer and will return the details of that specific activity in the Fitbit activities database. If activity has levels, also returns a list of activity level details.
+
+Example call:
+```php
+$activityType = $types->get(19010);
+```
+Example formatted JSON output:
+```json
+{
+   "activity":{
+      "accessLevel":"PUBLIC",
+      "hasSpeed":false,
+      "id":19010,
+      "mets":6,
+      "name":"Moving ice house (set up/drill holes, etc.)"
+   }
+}
+```
