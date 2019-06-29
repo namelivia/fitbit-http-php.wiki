@@ -58,7 +58,7 @@ $weeklyPeriod = new \Namelivia\Fitbit\Activity\Goals\Period(\Namelivia\Fitbit\Ac
 ```
 
 ## Goal
-A goal represents a set of values to be set as goals for the user activity, the values are passed to the constructor and are `$activeMinutes`, `$caloriesOut`, `$distance`, `$floors`, `$steps`.
+A goal represents a set of values to be set as goals for the user activity, the values are passed to the constructor are `Active Minutes`, `CaloriesOut`, `Distance`, `Floors`, `Steps` and are optional so their values can be `null`.
 
 Examples:
 
