@@ -4679,7 +4679,7 @@ Example formatted JSON output:
 ## Get Activity Type
 [Get Activity Type endpoint reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#get-activity-type).
 
-This function takes an activity id integer and will return the details of that specific activity in the Fitbit activities database. If activity has levels, also returns a list of activity level details.
+This function takes an activity id integer and will return the details of that specific activity in the Fitbit activities database as a JSON string. If activity has levels, also returns a list of activity level details.
 
 Example call:
 ```php
@@ -4698,7 +4698,7 @@ Example formatted JSON output:
 }
 ```
 ## Get Frequent Activities
-Get Frequent Activities endpoint reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#get-frequent-activities).
+[Get Frequent Activities endpoint reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#get-frequent-activities).
 
 This function will return a JSON string contaning a list of a user's frequent activities. A frequent activity record contains the distance and duration values recorded the last time the activity was logged. The record retrieved can be used to log the activity via the Log Activity endpoint with the same or adjusted values for distance and duration.
 
