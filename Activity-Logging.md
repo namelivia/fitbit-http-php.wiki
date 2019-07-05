@@ -1423,3 +1423,20 @@ Example output:
     </Activities>
 </TrainingCenterDatabase>
 ```
+## ActivityLog
+An `ActivityLog` represents a listed activity from (Fitbit's activity tree)[] to be logged on the user activity log, the values passed to the constructor are `activityId`, `startDateTime`, `durationMillis`, `manualCallores`, `distance`, `distanceUnit` and `steps`. `manualCallores`, `distance`, `distanceUnit` and `steps` are optional so their values can be `null`.
+
+Example:
+
+```php
+$newLog = new \Namelivia\Fitbit\Activity\Logs\ActivityLog(19010, Carbon\Carbon::now(), 200, null, '100', 'mile');
+```
+
+## CustomActivityLog
+A `CustomActivityLog` represents an unlisted activity on the Fitbit's activity tree but defined by the user to be logged on the user activity log, the values passed to the constructor are `activityName`, `startDateTime`, `durationMillis`, `manualCallores`, `distance` and `distanceUnit`. `distance`, `distanceUnit` are optional so their values can be `null`.
+
+Example:
+
+```php
+$newCustomLog = new \Namelivia\Fitbit\Activity\Logs\CustomActivityLog('customActivity', Carbon\Carbon::now(), 200, 200);
+```
