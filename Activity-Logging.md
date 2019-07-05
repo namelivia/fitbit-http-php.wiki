@@ -1,7 +1,7 @@
 ## Log Activity
 [Log Activity reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#log-activity).
 
-This function will receive an implementation of `Log` that can be an [ActivityLog]() or a [CustomActivityLog]() instance and will create a log entry for an activity or user's private custom activity.
+This function will receive an implementation of `Log` that can be an [ActivityLog](https://github.com/namelivia/fitbit-http-php/wiki/Activity-Logging#activitylog) or a [CustomActivityLog](https://github.com/namelivia/fitbit-http-php/wiki/Activity-Logging#customactivitylog) instance and will create a log entry for an activity or user's private custom activity.
 
 Example calls:
 ```php
@@ -1424,7 +1424,7 @@ Example output:
 </TrainingCenterDatabase>
 ```
 ## ActivityLog
-An `ActivityLog` represents a listed activity from (Fitbit's activity tree)[] to be logged on the user activity log, the values passed to the constructor are `activityId`, `startDateTime`, `durationMillis`, `manualCallores`, `distance`, `distanceUnit` and `steps`. `manualCallores`, `distance`, `distanceUnit` and `steps` are optional so their values can be `null`.
+An `ActivityLog` represents a listed activity from [Fitbit's activity tree](https://github.com/namelivia/fitbit-http-php/wiki/Activity-Types#browse-activity-types) to be logged on the user activity log, the values passed to the constructor are `activityId`, `startDateTime`, `durationMillis`, `manualCallores`, `distance`, `distanceUnit` and `steps`. `manualCallores`, `distance`, `distanceUnit` and `steps` are optional so their values can be `null`.
 
 Example:
 
