@@ -1,31 +1,55 @@
 ## Log Activity
 [Log Activity reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#log-activity).
 
-This function will receive a [Log](https://github.com/namelivia/fitbit-http-php/wiki/Activity-Logging#log) instance and will create a log entry for an activity or user's private custom activity.
+This function will receive an implementation of `Log` that can be an [ActivityLog]() or a [CustomActivityLog]() instance and will create a log entry for an activity or user's private custom activity.
 
-Example call:
+Example calls:
 ```php
-$newLog = new \Namelivia\Fitbit\Activity\Log(Carbon::now(), 200, null, 'testActivity', 200);
+$newLog = new \Namelivia\Fitbit\Activity\Logs\ActivityLog(19010, Carbon\Carbon::now(), 200, null, '100', 'mile');
 $addedLog = $logged = $logs->add($newLog);
 ```
-Example formatted JSON output:
+```php
+$newCustomLog = new \Namelivia\Fitbit\Activity\Logs\CustomActivityLog('customActivity', Carbon\Carbon::now(), 200, 200);
+$addedLog = $logged = $logs->add($newCustomLog);
+```
+Example formatted JSON outputs:
 ```json
 {
    "activityLog":{
-      "activityId":43261556,
-      "activityParentId":43261556,
-      "activityParentName":"TestActivity",
+      "activityId":19010,
+      "activityParentId":19010,
+      "activityParentName":"Moving ice house (set up/drill holes, etc.)",
+      "calories":0,
+      "description":"",
+      "duration":0,
+      "hasStartTime":true,
+      "isFavorite":false,
+      "lastModified":"2019-07-05T14:26:55.408Z",
+      "logId":23373821698,
+      "name":"Moving ice house (set up/drill holes, etc.)",
+      "startDate":"2019-07-05",
+      "startTime":"14:26",
+      "steps":0
+   }
+}
+```
+```json
+{
+   "activityLog":{
+      "activityId":43522011,
+      "activityParentId":43522011,
+      "activityParentName":"CustomActivity",
       "calories":200,
       "description":"",
       "distance":0,
       "duration":0,
       "hasStartTime":true,
       "isFavorite":false,
-      "lastModified":"2019-06-29T15:09:59.111Z",
-      "logId":23225308363,
-      "name":"TestActivity",
-      "startDate":"2019-06-29",
-      "startTime":"15:09",
+      "lastModified":"2019-07-05T14:26:54.594Z",
+      "logId":23374460560,
+      "name":"CustomActivity",
+      "startDate":"2019-07-05",
+      "startTime":"14:26",
       "steps":0
    }
 }
