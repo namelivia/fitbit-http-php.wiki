@@ -10,7 +10,7 @@ The default daily goal values are 10 floors, 30 active minutes and calories out 
 Example call:
 ```php
 $period = new \Namelivia\Fitbit\Activity\Goals\Period(\Namelivia\Fitbit\Activity\Goals\Period::DAILY);
-$goals = $fitbit->goals()->get($period);
+$goals = $fitbit->activities()->goals()->get($period);
 ```
 Example formatted JSON output:
 ```json
@@ -33,7 +33,7 @@ Example call:
 ```php
 $period = new \Namelivia\Fitbit\Activity\Goals\Period(\Namelivia\Fitbit\Activity\Goals\Period::DAILY);
 $newGoal = new \Namelivia\Fitbit\Activity\Goals\Goal(30 2704, 805, 10, 8000);
-$updated = $fitbit->goals()->update($period, $newGoal);
+$updated = $fitbit->activities()->goals()->update($period, $newGoal);
 ```
 Example formatted JSON output:
 ```json
