@@ -6,11 +6,11 @@ This function will receive an implementation of `Log` that can be an [ActivityLo
 Example calls:
 ```php
 $newLog = new \Namelivia\Fitbit\Activity\Logs\ActivityLog(19010, Carbon\Carbon::now(), 200, null, '100', 'mile');
-$addedLog = $logged = $logs->add($newLog);
+$addedLog = $fitbit->activities()->logs()->add($newLog);
 ```
 ```php
 $newCustomLog = new \Namelivia\Fitbit\Activity\Logs\CustomActivityLog('customActivity', Carbon\Carbon::now(), 200, 200);
-$addedLog = $logged = $logs->add($newCustomLog);
+$addedLog = $fitbit->activities()->logs()->add($newCustomLog);
 ```
 Example formatted JSON outputs:
 ```json
@@ -61,7 +61,7 @@ This function takes an log id string and will remove the log with the given ID f
 
 Example call:
 ```php
-$logs->remove("23225308363");
+$fitbit->activities()->logs()->remove("23225308363");
 ```
 Example formatted output:
 ```
@@ -77,7 +77,7 @@ This function will receive a [Carbon](https://carbon.nesbot.com/) date, a string
 
 Example call:
 ```php
-$logsAfter = $logs->listAfter(
+$logsAfter = $fitbit->activities()->logs()->listAfter(
   Carbon::today()->subMonths(1),
   'asc',
   10  
@@ -744,7 +744,7 @@ This function will receive a [Carbon](https://carbon.nesbot.com/) date, a string
 
 Example call:
 ```php
-$logsAfter = $logs->listBefore(
+$logsAfter = $fitbit->activities()->logs()->listBefore(
   Carbon::today(),
   'asc',
   10  
@@ -1406,7 +1406,7 @@ Given a string for a log id entry this function will return an XML string with t
 
 Example call:
 ```php
-$tcx = $logs->getTCX("22459151012");
+$tcx = $fitbit->activities()->logs()->getTCX("22459151012");
 ```
 Example output:
 ```xml
