@@ -4,7 +4,7 @@
 This function takes a [Carbon](https://carbon.nesbot.com/) date input parameter returns a JSON string containing a summary and list of a user's activities and activity log entries for a given day.
 Example call:
 ```php
-$daily = $activity->getDailySummary(Carbon::yesterday());
+$daily = $fitbit->activity()->getDailySummary(Carbon::yesterday());
 ```
 Example formatted JSON output:
 ```json
@@ -102,7 +102,7 @@ Example formatted JSON output:
 This function returns a JSON string containing the user's activity statistic. Activity statistics includes Lifetime and Best achievement values from the My Achievements tile on the website dashboard. Response contains both statistics from the tracker device and total numbers including tracker data and manual activity log entries as seen on the Fitbit website dashboard.
 Example call:
 ```php
-$lifeTimeStats = $activity->getLifetimeStats();
+$lifeTimeStats = $fitbit->activity()->getLifetimeStats();
 ```
 Example formatted JSON output:
 ```json
