@@ -7,7 +7,7 @@ Typically, an applications retrieve the complete list of activities once at star
 
 Example call:
 ```php
-$activityTypes = $fitbit->activityTypes()->browse();
+$activityTypes = $fitbit->activities()->activityTypes()->browse();
 ```
 Example formatted JSON output:
 ```json
@@ -4683,7 +4683,7 @@ This function takes an activity id integer and will return the details of that s
 
 Example call:
 ```php
-$activityType = $fitbit->activityTypes()->get(19010);
+$activityType = $fitbit->activities()->activityTypes()->get(19010);
 ```
 Example formatted JSON output:
 ```json
@@ -4704,7 +4704,7 @@ This function will return a JSON string contaning a list of a user's frequent ac
 
 Example call:
 ```php
-$frequent = $fitbit->activityTypes()->frequent();
+$frequent = $fitbit->activities()->activityTypes()->frequent();
 ```
 Example formatted JSON output:
 ```json
@@ -4758,7 +4758,7 @@ This function will return a JSON string contaning a list of a user's recent acti
 
 Example call:
 ```php
-$recent = $fitbit->activityTypes()->recent();
+$recent = $fitbit->activities()->activityTypes()->recent();
 ```
 Example formatted JSON output:
 ```json
