@@ -5,7 +5,7 @@ This function will return the list of a user's favorite activities as a JSON str
 
 Example call:
 ```php
-$favorite = $favorites->get();
+$favorite = $fitbit->favorites()->get();
 ```
 Example formatted JSON output:
 ```json
@@ -25,7 +25,7 @@ This function takes an activity id integer and will add the activity with the gi
 
 Example call:
 ```php
-$favorites->add(19010);
+$fitbit->favorites()->add(19010);
 ```
 Example formatted JSON output:
 ```json
@@ -38,7 +38,7 @@ This function takes an activity id integer and will remove the activity with the
 
 Example call:
 ```php
-$favorites->remove(19010);
+$fitbit->favorites()->remove(19010);
 ```
 Example output:
 ```json
