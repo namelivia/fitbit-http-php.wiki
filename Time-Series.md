@@ -4,7 +4,7 @@
 These two functions will get a list of resources for a defined period of time.
 
 ### getByPeriod
-This function will receive a [Resource](https://carbon.nesbot.com/), a [Carbon](https://carbon.nesbot.com/) date, and a [Carbon](https://carbon.nesbot.com/) and will return a JSON encoded list with the data for the requested resource during the provided period from the provided date.
+This function will receive a [Resource](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#resource), a [Carbon](https://carbon.nesbot.com/) date, and a [Period](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#period) and will return a JSON encoded list with the data for the requested resource during the provided period from the provided date.
 Example calls:
 ```php
 $yesterday = Carbon\Carbon::yesterday();
@@ -25,7 +25,7 @@ Example formatted JSON outputs:
 ```
 
 ### getByDateRange
-This function will receive a [Resource](https://carbon.nesbot.com/), and two [Carbon](https://carbon.nesbot.com/) dates and will return a JSON encoded list with the data for the requested resource from the first provided date to the second providen day.
+This function will receive a [Resource](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#resource), and two [Carbon](https://carbon.nesbot.com/) dates and will return a JSON encoded list with the data for the requested resource from the first provided date to the second provided day.
 Example calls:
 ```php
 $yesterday = Carbon\Carbon::yesterday();
