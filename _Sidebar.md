@@ -7,6 +7,7 @@
       <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Activity-Goals">Activity Goals</a></li>
       <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Favorites">Favorites</a></li>
       <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Activity-Logging">Activity Logging</a></li>
+      <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Time-Series">Time Series</a></li>
     </ul>
   </li>
 </ul>
