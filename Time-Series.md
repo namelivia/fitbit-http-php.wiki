@@ -161,9 +161,9 @@ Example formatted JSON outputs:
 ```
 ## Period
 A `Period` represents a valid period of time for querying series data. Possible values are:
-`` php
+```php
 ```
 ## Resource
 A `Resource` represents a valid resource to qyery series data for. Possible values are:
-`` php
+```php
 ```
