@@ -162,8 +162,27 @@ Example formatted JSON outputs:
 ## Period
 A `Period` represents a valid period of time for querying series data. Possible values are:
 ```php
+\Namelivia\Fitbit\Activity\Period::ONE_DAY
+\Namelivia\Fitbit\Activity\Period::SEVEN_DAYS
+\Namelivia\Fitbit\Activity\Period::THIRTY_DAYS
+\Namelivia\Fitbit\Activity\Period::ONE_WEEK
+\Namelivia\Fitbit\Activity\Period::ONE_MONTH
+\Namelivia\Fitbit\Activity\Period::THREE_MONTHS
+\Namelivia\Fitbit\Activity\Period::SIX_MONTHS
+\Namelivia\Fitbit\Activity\Period::ONE_YEAR
 ```
 ## Resource
-A `Resource` represents a valid resource to qyery series data for. Possible values are:
+A `Resource` represents a valid resource to qyery series data for. There are two kinds of resources, standard and tracker resources defined by its namespace whether it is `\Namelivia\Fitbit\Activity\Resource` for the standard or `\Namelivia\Fitbit\Activity\TrackerResource` for tracker resources. Possible values are:
 ```php
+\Namelivia\Fitbit\Activity\Resource::CALORIES
+\Namelivia\Fitbit\Activity\Resource::CALORIES_BMR
+\Namelivia\Fitbit\Activity\Resource::STEPS
+\Namelivia\Fitbit\Activity\Resource::DISTANCE
+\Namelivia\Fitbit\Activity\Resource::FLOORS
+\Namelivia\Fitbit\Activity\Resource::ELEVATION
+\Namelivia\Fitbit\Activity\Resource::MINUTES_SEDENTARY
+\Namelivia\Fitbit\Activity\Resource::MINUTES_LIGHTLY_ACTIVE
+\Namelivia\Fitbit\Activity\Resource::MINUTES_FAIRLY_ACTIVE
+\Namelivia\Fitbit\Activity\Resource::MINUTES_VERY_ACTIVE
+\Namelivia\Fitbit\Activity\Resource::ACTIVITY_CALORIES
 ```
