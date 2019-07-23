@@ -7,7 +7,14 @@ These set of functions are used to query the Intraday Time Series data, there ar
 This function will receive a [Resource](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#resource), a [Carbon](https://carbon.nesbot.com/) date, and a [Period](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#period) and will return a JSON encoded list with the data for the requested resource during the provided period from the provided date.
 Example call:
 ```php
-$favorite = $fitbit->activities()->favorites()->get();
+$resource = new \Namelivia\Fitbit\Activity\Resource\Resource(\Namelivia\Fitbit\Activity\Resource\Resource::CALORIES);
+$detailLevel = new \Namelivia\Fitbit\Activity\DetailLevel(\Namelivia\Fitbit\Activity\DetailLevel::ONE_MINUTE);
+
+$intraday = $fitbit->activities()->intraday()->getForOneDay(
+  $yesterday,
+  $resource,
+  $detailLevel
+);
 ```
 Example formatted JSON output:
 ```json
@@ -17,7 +24,7 @@ Example formatted JSON output:
 This function will receive a [Resource](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#resource), a [Carbon](https://carbon.nesbot.com/) date, and a [Period](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#period) and will return a JSON encoded list with the data for the requested resource during the provided period from the provided date.
 Example call:
 ```php
-$favorite = $fitbit->activities()->favorites()->get();
+
 ```
 Example formatted JSON output:
 ```json
@@ -27,7 +34,14 @@ Example formatted JSON output:
 This function will receive a [Resource](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#resource), a [Carbon](https://carbon.nesbot.com/) date, and a [Period](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#period) and will return a JSON encoded list with the data for the requested resource during the provided period from the provided date.
 Example call:
 ```php
-$favorite = $fitbit->activities()->favorites()->get();
+$resource = new \Namelivia\Fitbit\Activity\Resource\Resource(\Namelivia\Fitbit\Activity\Resource\Resource::CALORIES);
+$detailLevel = new \Namelivia\Fitbit\Activity\DetailLevel(\Namelivia\Fitbit\Activity\DetailLevel::ONE_MINUTE);
+$intraday = $fitbit->activities()->intraday()->getForADateRange(
+  Carbon\Carbon::today()->subMonths(1),
+  $yesterday,
+  $resource,
+  $detailLevel
+);
 ```
 Example formatted JSON output:
 ```json
