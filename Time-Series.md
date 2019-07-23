@@ -12,7 +12,7 @@ $resource = new \Namelivia\Fitbit\Activity\Resource\TrackerResource(\Namelivia\F
 $period = new \Namelivia\Fitbit\Activity\Period(\Namelivia\Fitbit\Activity\Period::ONE_DAY);
 $series = $fitbit->activities()->timeSeries()->getByPeriod($resource, $yesterday, $period);
 ```
-Example formatted JSON outputs:
+Example formatted JSON output:
 
 > `dataset` array abbreviated, just including first and last element.
 ```json
