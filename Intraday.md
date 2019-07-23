@@ -4,7 +4,7 @@
 These set of functions are used to query the Intraday Time Series data, there are several particularities for these set of data so reading the official reference for the endpoint on the link above is encouraged.
 
 ### getForOneDay
-This function will receive a [Carbon](https://carbon.nesbot.com/) date, a [Resource](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#resource), and a [Detail Level](https://github.com/namelivia/fitbit-http-php/wiki/Intraday#detail-level) and will return a JSON encoded list with the data for the given day with the resolution specified by the detail level.
+This function will receive a [Carbon](https://carbon.nesbot.com/) date, a [Resource](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#resource), and a [Detail Level](https://github.com/namelivia/fitbit-http-php/wiki/Intraday#detaillevel) and will return a JSON encoded list with the data for the given day with the resolution specified by the detail level.
 Example call:
 ```php
 $resource = new \Namelivia\Fitbit\Activity\Resource\Resource(\Namelivia\Fitbit\Activity\Resource\Resource::CALORIES);
@@ -50,7 +50,7 @@ Example formatted JSON output:
 ```
 
 ### getForOneDayAndTimeRange
-This function will receive three [Carbon](https://carbon.nesbot.com/) instances representing the day, the start time and the end time for the query, a [Resource](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#resource), and a [Detail Level](https://github.com/namelivia/fitbit-http-php/wiki/Intraday#detail-level) and will return a JSON encoded list with the data for the given day between the specified start time and end time with the resolution specified by the detail level.
+This function will receive three [Carbon](https://carbon.nesbot.com/) instances representing the day, the start time and the end time for the query, a [Resource](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#resource), and a [Detail Level](https://github.com/namelivia/fitbit-http-php/wiki/Intraday#detaillevel) and will return a JSON encoded list with the data for the given day between the specified start time and end time with the resolution specified by the detail level.
 Example call:
 ```php
 $resource = new \Namelivia\Fitbit\Activity\Resource\Resource(\Namelivia\Fitbit\Activity\Resource\Resource::CALORIES);
@@ -100,7 +100,7 @@ Example formatted JSON output:
 ```
 
 ### getForADateRange
-This function will receive two [Carbon](https://carbon.nesbot.com/) instances representing a start date and an end date, a [Resource](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#resource), and a [Detail Level](https://github.com/namelivia/fitbit-http-php/wiki/Intraday#detail-level) and will return a JSON encoded list with the data for the days between the specified start date and end time date the resolution specified by the detail level.
+This function will receive two [Carbon](https://carbon.nesbot.com/) instances representing a start date and an end date, a [Resource](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#resource), and a [Detail Level](https://github.com/namelivia/fitbit-http-php/wiki/Intraday#detaillevel) and will return a JSON encoded list with the data for the days between the specified start date and end time date the resolution specified by the detail level.
 Example call:
 ```php
 $resource = new \Namelivia\Fitbit\Activity\Resource\Resource(\Namelivia\Fitbit\Activity\Resource\Resource::CALORIES);
@@ -132,7 +132,7 @@ Example formatted JSON output:
 }
 ```
 ### getForADateTimeRange
-This function will receive two [Carbon](https://carbon.nesbot.com/) instances representing a start datetime and an end datetime, a [Resource](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#resource), and a [Detail Level](https://github.com/namelivia/fitbit-http-php/wiki/Intraday#detail-level) and will return a JSON encoded list with the data for the days between the specified start datetime and end time datetime the resolution specified by the detail level.
+This function will receive two [Carbon](https://carbon.nesbot.com/) instances representing a start datetime and an end datetime, a [Resource](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#resource), and a [Detail Level](https://github.com/namelivia/fitbit-http-php/wiki/Intraday#detaillevel) and will return a JSON encoded list with the data for the days between the specified start datetime and end time datetime the resolution specified by the detail level.
 Example call:
 ```php
 $resource = new \Namelivia\Fitbit\Activity\Resource\Resource(\Namelivia\Fitbit\Activity\Resource\Resource::CALORIES);
