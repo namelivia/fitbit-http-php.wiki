@@ -35,7 +35,6 @@ Example formatted JSON outputs:
             "time":"00:01:00",
             "value":1.3138799667358398
          },
-         //Repeating structure, one node per minute in a day
          {
             "level":1,
             "mets":24,
