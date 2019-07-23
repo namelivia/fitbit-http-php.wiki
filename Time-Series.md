@@ -12,7 +12,7 @@ $resource = new \Namelivia\Fitbit\Activity\Resource\TrackerResource(\Namelivia\F
 $period = new \Namelivia\Fitbit\Activity\Period(\Namelivia\Fitbit\Activity\Period::ONE_DAY);
 $series = $fitbit->activities()->timeSeries()->getByPeriod($resource, $yesterday, $period);
 ```
-Example formatted JSON outputs:
+Example formatted JSON output:
 ```json
 {
    "activities-tracker-calories":[
@@ -32,125 +32,15 @@ $yesterday = Carbon\Carbon::yesterday();
 $oneMonth = Carbon\Carbon::today()->subMonths(1);
 $range = $fitbit->activities()->timeSeries()->getByDateRange($resource, $oneMonth, $yesterday);
 ```
-Example formatted JSON outputs:
+Example formatted JSON output:
+
+> `activities-tracker-calories` array abbreviated, just including first and last element.
 ```json
 {
    "activities-tracker-calories":[
       {
          "dateTime":"2019-06-22",
          "value":"3241"
-      },
-      {
-         "dateTime":"2019-06-23",
-         "value":"2549"
-      },
-      {
-         "dateTime":"2019-06-24",
-         "value":"4796"
-      },
-      {
-         "dateTime":"2019-06-25",
-         "value":"3281"
-      },
-      {
-         "dateTime":"2019-06-26",
-         "value":"3484"
-      },
-      {
-         "dateTime":"2019-06-27",
-         "value":"3333"
-      },
-      {
-         "dateTime":"2019-06-28",
-         "value":"3406"
-      },
-      {
-         "dateTime":"2019-06-29",
-         "value":"3578"
-      },
-      {
-         "dateTime":"2019-06-30",
-         "value":"2481"
-      },
-      {
-         "dateTime":"2019-07-01",
-         "value":"1690"
-      },
-      {
-         "dateTime":"2019-07-02",
-         "value":"1586"
-      },
-      {
-         "dateTime":"2019-07-03",
-         "value":"1584"
-      },
-      {
-         "dateTime":"2019-07-04",
-         "value":"1631"
-      },
-      {
-         "dateTime":"2019-07-05",
-         "value":"3851"
-      },
-      {
-         "dateTime":"2019-07-06",
-         "value":"3358"
-      },
-      {
-         "dateTime":"2019-07-07",
-         "value":"3138"
-      },
-      {
-         "dateTime":"2019-07-08",
-         "value":"2770"
-      },
-      {
-         "dateTime":"2019-07-09",
-         "value":"1620"
-      },
-      {
-         "dateTime":"2019-07-10",
-         "value":"3385"
-      },
-      {
-         "dateTime":"2019-07-11",
-         "value":"2501"
-      },
-      {
-         "dateTime":"2019-07-12",
-         "value":"3109"
-      },
-      {
-         "dateTime":"2019-07-13",
-         "value":"3326"
-      },
-      {
-         "dateTime":"2019-07-14",
-         "value":"3842"
-      },
-      {
-         "dateTime":"2019-07-15",
-         "value":"3010"
-      },
-      {
-         "dateTime":"2019-07-16",
-         "value":"2707"
-      },
-      {
-         "dateTime":"2019-07-17",
-         "value":"2154"
-      },
-      {
-         "dateTime":"2019-07-18",
-         "value":"2763"
-      },
-      {
-         "dateTime":"2019-07-19",
-         "value":"1870"
-      },
-      {
-         "dateTime":"2019-07-20",
-         "value":"2620"
       },
       {
          "dateTime":"2019-07-21",
