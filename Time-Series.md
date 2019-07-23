@@ -13,6 +13,8 @@ $period = new \Namelivia\Fitbit\Activity\Period(\Namelivia\Fitbit\Activity\Perio
 $series = $fitbit->activities()->timeSeries()->getByPeriod($resource, $yesterday, $period);
 ```
 Example formatted JSON outputs:
+
+> `dataset` array abbreviated, just including first and last element.
 ```json
 {
    "activities-calories":[
