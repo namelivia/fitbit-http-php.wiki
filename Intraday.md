@@ -37,12 +37,6 @@ Example formatted JSON output:
             "value":3.0657200813293457
          },
          {
-            "level":0,
-            "mets":12,
-            "time":"00:01:00",
-            "value":1.3138799667358398
-         },
-         {
             "level":1,
             "mets":24,
             "time":"23:59:00",
