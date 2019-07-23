@@ -9,6 +9,7 @@ Example call:
 ```php
 $resource = new \Namelivia\Fitbit\Activity\Resource\Resource(\Namelivia\Fitbit\Activity\Resource\Resource::CALORIES);
 $detailLevel = new \Namelivia\Fitbit\Activity\DetailLevel(\Namelivia\Fitbit\Activity\DetailLevel::ONE_MINUTE);
+$yesterday = Carbon\Carbon::yesterday();
 
 $intraday = $fitbit->activities()->intraday()->getForOneDay(
   $yesterday,
@@ -26,8 +27,10 @@ Example call:
 ```php
 $resource = new \Namelivia\Fitbit\Activity\Resource\Resource(\Namelivia\Fitbit\Activity\Resource\Resource::CALORIES);
 $detailLevel = new \Namelivia\Fitbit\Activity\DetailLevel(\Namelivia\Fitbit\Activity\DetailLevel::ONE_MINUTE);
+$yesterday = Carbon\Carbon::yesterday();
 $oneHourAgo = Carbon\Carbon::now()->subHours(1);
 $twoHoursAgo = Carbon\Carbon::now()->subHours(2);
+
 $intraday = $fitbit->activities()->intraday()->getForOneDayAndTimeRange(
   $yesterday,
   $twoHoursAgo,
@@ -46,6 +49,8 @@ Example call:
 ```php
 $resource = new \Namelivia\Fitbit\Activity\Resource\Resource(\Namelivia\Fitbit\Activity\Resource\Resource::CALORIES);
 $detailLevel = new \Namelivia\Fitbit\Activity\DetailLevel(\Namelivia\Fitbit\Activity\DetailLevel::ONE_MINUTE);
+$yesterday = Carbon\Carbon::yesterday();
+
 $intraday = $fitbit->activities()->intraday()->getForADateRange(
   Carbon\Carbon::today()->subMonths(1),
   $yesterday,
@@ -64,6 +69,7 @@ Example call:
 ```php
 $resource = new \Namelivia\Fitbit\Activity\Resource\Resource(\Namelivia\Fitbit\Activity\Resource\Resource::CALORIES);
 $detailLevel = new \Namelivia\Fitbit\Activity\DetailLevel(\Namelivia\Fitbit\Activity\DetailLevel::ONE_MINUTE);
+
 $intraday = $fitbit->activities()->intraday()->getForADateTimeRange(
   Carbon\Carbon::today()->addHours(2),
   Carbon\Carbon::now(),
