@@ -28,7 +28,7 @@ $resource = new \Namelivia\Fitbit\Activity\Resource\Resource(\Namelivia\Fitbit\A
 $detailLevel = new \Namelivia\Fitbit\Activity\DetailLevel(\Namelivia\Fitbit\Activity\DetailLevel::ONE_MINUTE);
 $oneHourAgo = Carbon\Carbon::now()->subHours(1);
 $twoHoursAgo = Carbon\Carbon::now()->subHours(2);
-$intraday1 = $fitbit->activities()->intraday()->getForOneDayAndTimeRange(
+$intraday = $fitbit->activities()->intraday()->getForOneDayAndTimeRange(
   $yesterday,
   $twoHoursAgo,
   $oneHourAgo,
@@ -62,7 +62,15 @@ Example formatted JSON output:
 This function will receive a [Resource](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#resource), a [Carbon](https://carbon.nesbot.com/) date, and a [Period](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#period) and will return a JSON encoded list with the data for the requested resource during the provided period from the provided date.
 Example call:
 ```php
-$favorite = $fitbit->activities()->favorites()->get();
+$resource = new \Namelivia\Fitbit\Activity\Resource\Resource(\Namelivia\Fitbit\Activity\Resource\Resource::CALORIES);
+$detailLevel = new \Namelivia\Fitbit\Activity\DetailLevel(\Namelivia\Fitbit\Activity\DetailLevel::ONE_MINUTE);
+$intraday = $fitbit->activities()->intraday()->getForADateTimeRange(
+  Carbon\Carbon::today()->addHours(2),
+  Carbon\Carbon::now(),
+  $resource,
+  $detailLevel
+);
+
 ```
 Example formatted JSON output:
 ```json
