@@ -18,7 +18,41 @@ $intraday = $fitbit->activities()->intraday()->getForOneDay(
 );
 ```
 Example formatted JSON output:
+
+> `dataset` array abbreviated, just including first and last element.
 ```json
+{
+   "activities-calories":[
+      {
+         "dateTime":"2019-07-22",
+         "value":"2985"
+      }
+   ],
+   "activities-calories-intraday":{
+      "dataset":[
+         {
+            "level":1,
+            "mets":28,
+            "time":"00:00:00",
+            "value":3.0657200813293457
+         },
+         {
+            "level":0,
+            "mets":12,
+            "time":"00:01:00",
+            "value":1.3138799667358398
+         },
+         {
+            "level":1,
+            "mets":24,
+            "time":"23:59:00",
+            "value":2.6277599334716797
+         }
+      ],
+      "datasetInterval":1,
+      "datasetType":"minute"
+   }
+}
 ```
 
 ### getForOneDayAndTimeRange
