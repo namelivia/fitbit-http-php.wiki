@@ -1,1 +1,4 @@
-Welcome to the fitbit-http-php wiki!
+![Fitbit http php](https://user-images.githubusercontent.com/1571416/58320709-9675d700-7e1c-11e9-8a4f-c082d68a7499.png)
+# Welcome to the fitbit-http-php wiki!
+Check the sections on the menu on the right or select one of the sections from this list:
+- [Activity & Exercise Logs](https://github.com/namelivia/fitbit-http-php/wiki/Activity-&-Exercise-Logs)
