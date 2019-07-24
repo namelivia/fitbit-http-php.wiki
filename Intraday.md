@@ -100,18 +100,16 @@ Example formatted JSON output:
 ```
 
 ### getForADateRange
-This function will receive two [Carbon](https://carbon.nesbot.com/) instances representing a start date and an end date, a [Resource](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#resource), and a [Detail Level](https://github.com/namelivia/fitbit-http-php/wiki/Intraday#detaillevel) and will return a JSON encoded list with the data for the days between the specified start date and end time date the resolution specified by the detail level.
+This function will receive two [Carbon](https://carbon.nesbot.com/) instances representing a start date and an end date and a [Resource](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#resource) and will return a JSON encoded list with the data for the days between the specified start date and end time date.
 Example call:
 ```php
 $resource = new \Namelivia\Fitbit\Activity\Resource\Resource(\Namelivia\Fitbit\Activity\Resource\Resource::CALORIES);
-$detailLevel = new \Namelivia\Fitbit\Activity\DetailLevel(\Namelivia\Fitbit\Activity\DetailLevel::ONE_MINUTE);
 $yesterday = Carbon\Carbon::yesterday();
 
 $intraday = $fitbit->activities()->intraday()->getForADateRange(
   Carbon\Carbon::today()->subMonths(1),
   $yesterday,
-  $resource,
-  $detailLevel
+  $resource
 );
 ```
 Example formatted JSON output:
