@@ -11,4 +11,5 @@
       <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Time-Series">Time Series</a></li>
     </ul>
   </li>
+  <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/User">User</a></li>
 </ul>
