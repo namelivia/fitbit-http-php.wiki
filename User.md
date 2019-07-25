@@ -90,12 +90,11 @@ Example formatted JSON output:
 ## Get Badges
 [Get Badges reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/user/#get-badges).
 
-This function will receive a [Resource](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#resource), and two [Carbon](https://carbon.nesbot.com/) dates and will return a JSON encoded list with the data for the requested resource from the first provided date to the second provided day.
+This function will return a JSON encoded string containing the badges obtained by the current user.
+
 Example calls:
 ```php
-$yesterday = Carbon\Carbon::yesterday();
-$oneMonth = Carbon\Carbon::today()->subMonths(1);
-$range = $fitbit->activities()->timeSeries()->getByDateRange($resource, $oneMonth, $yesterday);
+$badges = $fitbit->user()->user()->getBadges();
 ```
 Example formatted JSON output:
 
