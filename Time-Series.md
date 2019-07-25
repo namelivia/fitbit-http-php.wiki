@@ -50,7 +50,8 @@ Example formatted JSON output:
 }
 ```
 ## Period
-A `Period` represents a valid period of time for querying series data. Possible values are:
+A `Period` represents a valid period of time for querying series data.
+Possible values are:
 ```php
 \Namelivia\Fitbit\Activity\Period::ONE_DAY
 \Namelivia\Fitbit\Activity\Period::SEVEN_DAYS
@@ -62,7 +63,8 @@ A `Period` represents a valid period of time for querying series data. Possible 
 \Namelivia\Fitbit\Activity\Period::ONE_YEAR
 ```
 ## Resource
-A `Resource` represents a valid resource to qyery series data for. There are two kinds of resources, standard and tracker resources defined by its namespace whether it is `\Namelivia\Fitbit\Activity\Resource` for the standard or `\Namelivia\Fitbit\Activity\TrackerResource` for tracker resources. Possible values are:
+A `Resource` represents a valid resource to qyery series data for. There are two kinds of resources, standard and tracker resources defined by its namespace whether it is `\Namelivia\Fitbit\Activity\Resource` for the standard or `\Namelivia\Fitbit\Activity\TrackerResource` for tracker resources.
+Possible values are:
 ```php
 \Namelivia\Fitbit\Activity\Resource::CALORIES
 \Namelivia\Fitbit\Activity\Resource::CALORIES_BMR
