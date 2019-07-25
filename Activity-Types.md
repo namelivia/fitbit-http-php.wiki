@@ -12,6 +12,7 @@ $activityTypes = $fitbit->activities()->activityTypes()->browse();
 Example formatted JSON output:
 
 > `categories` array abbreviated, just including the first and last elements.
+
 > `activities` array abbreviated, just including the first and last elements.
 ```json
 {
