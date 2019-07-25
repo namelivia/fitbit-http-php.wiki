@@ -2,3 +2,4 @@
 # Welcome to the fitbit-http-php wiki!
 Check the sections on the menu on the right or select one of the sections from this list:
 - [Activity & Exercise Logs](https://github.com/namelivia/fitbit-http-php/wiki/Activity-&-Exercise-Logs)
+- [User](https://github.com/namelivia/fitbit-http-php/wiki/User)
