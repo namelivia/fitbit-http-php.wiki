@@ -34,7 +34,7 @@ $range = $fitbit->activities()->timeSeries()->getByDateRange($resource, $oneMont
 ```
 Example formatted JSON output:
 
-> `activities-tracker-calories` array abbreviated, just including first and last element.
+> `activities-tracker-calories` array abbreviated, just including the first and last elements.
 ```json
 {
    "activities-tracker-calories":[
