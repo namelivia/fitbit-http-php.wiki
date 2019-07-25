@@ -2,6 +2,7 @@
 [Get Daily Activity Summary endpoint reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#get-daily-activity-summary).
 
 This function takes a [Carbon](https://carbon.nesbot.com/) date input parameter returns a JSON string containing a summary and list of a user's activities and activity log entries for a given day.
+
 Example call:
 ```php
 $daily = $fitbit->activities()->activity()->getDailySummary(Carbon::yesterday());
@@ -100,6 +101,7 @@ Example formatted JSON output:
 [Get Lifetime Stats endpoint reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#get-lifetime-stats).
 
 This function returns a JSON string containing the user's activity statistic. Activity statistics includes Lifetime and Best achievement values from the My Achievements tile on the website dashboard. Response contains both statistics from the tracker device and total numbers including tracker data and manual activity log entries as seen on the Fitbit website dashboard.
+
 Example call:
 ```php
 $lifeTimeStats = $fitbit->activities()->activity()->getLifetimeStats();
