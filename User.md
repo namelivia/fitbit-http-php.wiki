@@ -2,13 +2,14 @@
 [Get Profile reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/user/#get-profile).
 
 This function will return a JSON encoded string containing the data for the current user.
+
 Example calls:
 ```php
 $profile = $fitbit->user()->user()->getProfile();
 ```
 Example formatted JSON output:
 
-> `topBadges` array abbreviated, just including firstelement.
+> `topBadges` array abbreviated, just including first element.
 ```json
 {
    "user":{
