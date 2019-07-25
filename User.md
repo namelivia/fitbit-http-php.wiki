@@ -98,17 +98,36 @@ $badges = $fitbit->user()->user()->getBadges();
 ```
 Example formatted JSON output:
 
-> `activities-tracker-calories` array abbreviated, just including first and last element.
+> `badges` array abbreviated, just including the first element.
 ```json
 {
-   "activities-tracker-calories":[
+   "badges":[
       {
-         "dateTime":"2019-06-22",
-         "value":"3241"
-      },
-      {
-         "dateTime":"2019-07-21",
-         "value":"3097"
+         "badgeGradientEndColor":"00D3D6",
+         "badgeGradientStartColor":"007273",
+         "badgeType":"DAILY_STEPS",
+         "category":"Daily Steps",
+         "cheers":[
+
+         ],
+         "dateTime":"2019-05-15",
+         "description":"30,000 steps in a day",
+         "earnedMessage":"Congrats on earning your first Trail Shoe badge!",
+         "encodedId":"228TM5",
+         "image100px":"https://static0.fitbit.com/images/badges_new/100px/badge_daily_steps30k.png",
+         "image125px":"https://static0.fitbit.com/images/badges_new/125px/badge_daily_steps30k.png",
+         "image300px":"https://static0.fitbit.com/images/badges_new/300px/badge_daily_steps30k.png",
+         "image50px":"https://static0.fitbit.com/images/badges_new/badge_daily_steps30k.png",
+         "image75px":"https://static0.fitbit.com/images/badges_new/75px/badge_daily_steps30k.png",
+         "marketingDescription":"You've walked 30,000 steps  And earned the Trail Shoe badge!",
+         "mobileDescription":"On the path to fitness, you're gaining some serious ground!",
+         "name":"Trail Shoe (30,000 steps in a day)",
+         "shareImage640px":"https://static0.fitbit.com/images/badges_new/386px/shareLocalized/en_US/badge_daily_steps30k.png",
+         "shareText":"I took 30,000 steps and earned the Trail Shoe badge! #Fitbit",
+         "shortDescription":"30,000 steps",
+         "shortName":"Trail Shoe",
+         "timesAchieved":1,
+         "value":30000
       }
    ]
 }
