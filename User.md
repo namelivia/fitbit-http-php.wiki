@@ -9,7 +9,7 @@ $profile = $fitbit->user()->user()->getProfile();
 ```
 Example formatted JSON output:
 
-> `topBadges` array abbreviated, just including first element.
+> `topBadges` array abbreviated, just including the first element.
 ```json
 {
    "user":{
