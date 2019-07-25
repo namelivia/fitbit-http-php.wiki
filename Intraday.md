@@ -19,7 +19,7 @@ $intraday = $fitbit->activities()->intraday()->getForOneDay(
 ```
 Example formatted JSON output:
 
-> `dataset` array abbreviated, just including first and last element.
+> `dataset` array abbreviated, just including the first and last elements.
 ```json
 {
    "activities-calories":[
@@ -69,7 +69,7 @@ $intraday = $fitbit->activities()->intraday()->getForOneDayAndTimeRange(
 ```
 Example formatted JSON output:
 
-> `dataset` array abbreviated, just including first and last element.
+> `dataset` array abbreviated, just including the first and last elements.
 ```json
 {
    "activities-calories":[
@@ -114,7 +114,7 @@ $intraday = $fitbit->activities()->intraday()->getForADateRange(
 ```
 Example formatted JSON output:
 
-> `dataset` array abbreviated, just including first and last element.
+> `dataset` array abbreviated, just including the first and last elements.
 ```json
 {
    "activities-calories":[
@@ -146,7 +146,7 @@ $intraday = $fitbit->activities()->intraday()->getForADateTimeRange(
 ```
 Example formatted JSON output:
 
-> `dataset` array abbreviated, just including first and last element.
+> `dataset` array abbreviated, just including the first and last elements.
 ```json
 {
    "activities-calories":[
