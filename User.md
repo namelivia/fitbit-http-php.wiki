@@ -3,7 +3,7 @@
 
 This function will return a JSON encoded string containing the data for the current user.
 
-Example calls:
+Example call:
 ```php
 $profile = $fitbit->user()->user()->getProfile();
 ```
@@ -92,7 +92,7 @@ Example formatted JSON output:
 
 This function will return a JSON encoded string containing the badges obtained by the current user.
 
-Example calls:
+Example call:
 ```php
 $badges = $fitbit->user()->user()->getBadges();
 ```
