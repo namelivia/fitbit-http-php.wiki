@@ -227,7 +227,7 @@ Example formatted JSON output:
 ```
 
 ## Profile
-A `Profile` represents a user profile to be updated. Only the fields that are set will be updated when calling the [updateProfile]() function.
+A `Profile` represents a user profile to be updated. Only the fields that are set will be updated when calling the [updateProfile](https://github.com/namelivia/fitbit-http-php/wiki/User#updateprofile) function.
 
 Example:
 
