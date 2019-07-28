@@ -368,8 +368,29 @@ Receives a [TimeFormat](https://github.com/namelivia/fitbit-http-php/wiki/User#t
 (new Profile($this->profile))->setClockTimeDisplayFormat(new \Namelivia\Fitbit\User\TimeFormat(\Namelivia\Fitbit\User\TimeFormat::TWELVE_HOUR);
 ```
 ## Gender
+Represents the user's gender.
+To create a gender instance either the `Gender::MALE`, `Gender::FEMALE` or `Gender::OTHER` constants must be passed to the constructor.
+Examples:
+```php
+$male = new \Namelivia\Fitbit\User\Gender(\Namelivia\Fitbit\User\Gender::MALE);
+$female = new \Namelivia\Fitbit\User\Gender(\Namelivia\Fitbit\User\Gender::FEMALE);
+$other = new \Namelivia\Fitbit\User\Gender(\Namelivia\Fitbit\User\Gender::OTHER);
+```
 ## WeightUnit
+Represents one of the available weight untis.
+To create a WeightUnit instance either the `WeightUnit::GREAT_BRITAN`, `WeightUnit::UNITED_STATES` or `WeightUnit::INTERATIONAL` constants must be passed to the constructor.
+```php
+$greatBritain = new \Namelivia\Fitbit\User\WeightUnit(\Namelivia\Fitbit\User\WeightUnit::GREAT_BRITAIN);
+$unitedStates = new \Namelivia\Fitbit\User\WeightUnit(\Namelivia\Fitbit\User\WeightUnit::UNITED_STATES);
+$international = new \Namelivia\Fitbit\User\WeightUnit(\Namelivia\Fitbit\User\WeightUnit::INTERNATIONAL);
+```
 ## HeightUnit
+Represents one of the available height untis.
+To create a HeightUnit instance either the `HeightUnit::UNITED_STATES` or `HeightUnit::INTERATIONAL` constants must be passed to the constructor.
+```php
+$unitedStates = new \Namelivia\Fitbit\User\HeightUnit(\Namelivia\Fitbit\User\HeightUnit::UNITED_STATES);
+$international = new \Namelivia\Fitbit\User\HeightUnit(\Namelivia\Fitbit\User\HeightUnit::INTERNATIONAL);
+```
 ## WaterUnit
 ## GlucoseUnit
 ## Language
