@@ -1,4 +1,4 @@
-## Get Profile
+## getProfile
 [Get Profile reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/user/#get-profile).
 
 This function will return a JSON encoded string containing the data for the current user.
@@ -87,7 +87,7 @@ Example formatted JSON output:
 }
 ```
 
-## Get Badges
+## getBadges
 [Get Badges reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/user/#get-badges).
 
 This function will return a JSON encoded string containing the badges obtained by the current user.
@@ -133,10 +133,10 @@ Example formatted JSON output:
 }
 ```
 
-## Update Profile
+## updateProfile
 [Update Profile reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/user/#update-profile).
 
-The Update Profile function receives a [Profile] instance containing the data to be updated, updates a user's profile, to finally return the updated profile. 
+The Update Profile function receives a [Profile](https://dev.fitbit.com/build/reference/web-api/user/#profile) instance containing the data to be updated, updates a user's profile, to finally return the updated profile. 
 
 Example call:
 ```php
