@@ -241,7 +241,7 @@ $profile = (new \Namelivia\Fitbit\User\Profile())
 These are the setter functions for setting each of its fields:
 
 ### setGender
-Receives a [Gender](https://dev.fitbit.com/build/reference/web-api/user/#gender) instance as the input and sets the gender.
+Receives a [Gender](https://github.com/namelivia/fitbit-http-php/wiki/User#gender) instance as the input and sets the gender.
 ```php
 (new Profile($this->profile))->setGender(new \Namelivia\Fitbit\User\Gender(\Namelivia\Fitbit\User\Gender::MALE));
 ```
@@ -301,25 +301,25 @@ Receives an integer and representing the runnig stride length in centimeters and
 ```
 
 ### setWeightUnit
-Receives a [WeightUnit](https://dev.fitbit.com/build/reference/web-api/user/#weight-unit) instance as the input and sets the user's weight unit on the website. Doesn't affect API.
+Receives a [WeightUnit](https://github.com/namelivia/fitbit-http-php/wiki/User#weightunit) instance as the input and sets the user's weight unit on the website. Doesn't affect API.
 ```php
 (new Profile($this->profile))->setWeightUnit(new \Namelivia\Fitbit\User\WeightUnit(new \Namelivia\Fitbit\User\WeightUnit::GREAT_BRITAIN));
 ```
 
 ### setHeightUnit
-Receives a [HeightUnit](https://dev.fitbit.com/build/reference/web-api/user/#height-unit) instance as the input and sets the user's weight unit on the website. Doesn't affect API.
+Receives a [HeightUnit](https://github.com/namelivia/fitbit-http-php/wiki/User#heightunit) instance as the input and sets the user's weight unit on the website. Doesn't affect API.
 ```php
 (new Profile($this->profile))->setHeightUnit(new \Namelivia\Fitbit\User\HeightUnit(\Namelivia\Fitbit\User\HeightUnit::UNITED_STATES));
 ```
 
 ### setWaterUnit
-Receives a [WaterUnit](https://dev.fitbit.com/build/reference/web-api/user/#water-unit) instance as the input and sets the user's water unit on the website. Doesn't affect API.
+Receives a [WaterUnit](https://github.com/namelivia/fitbit-http-php/wiki/User#waterunit) instance as the input and sets the user's water unit on the website. Doesn't affect API.
 ```php
 (new Profile($this->profile))->setWaterUnit(new \Namelivia\Fitbit\User\WaterUnit(\Namelivia\Fitbit\User\WaterUnit::INTERNATIONAL));
 ```
 
 ### setGlucoseUnit
-Receives a [GlucoseUnit](https://dev.fitbit.com/build/reference/web-api/user/#glucose-unit) instance as the input and sets the user's glucose unit on the website. Doesn't affect API.
+Receives a [GlucoseUnit](https://github.com/namelivia/fitbit-http-php/wiki/User#glucoseunit) instance as the input and sets the user's glucose unit on the website. Doesn't affect API.
 ```php
 (new Profile($this->profile))->setGlucoseUnit(new \Namelivia\Fitbit\User\GlucoseUnit(new \Namelivia\Fitbit\User\GlucoseUnit::INTERNATIONAL);
 ```
@@ -337,7 +337,7 @@ Receives a string in the format "xx_XX" and sets the user's food database locale
 ```
 
 ### setLocale
-Receives a [Language](https://dev.fitbit.com/build/reference/web-api/user/#language) instance as the input and sets the locale of website (country/language) for the user.
+Receives a [Language](https://github.com/namelivia/fitbit-http-php/wiki/User#language) instance as the input and sets the locale of website (country/language) for the user.
 ```php
 (new Profile($this->profile))->setLocale(new \Namelivia\Fitbit\User\Language(\Namelivia\Fitbit\User\Language::JA_JP));
 ```
@@ -356,14 +356,22 @@ Receives a string in in the format "XX" and sets the user's locale country. You 
 ```
 
 ### setStartDayOfWeek
-Receives a [StartDay](https://dev.fitbit.com/build/reference/web-api/user/#start-day) instance as the input and sets  what day the week should start on for the user.
+Receives a [StartDay](https://github.com/namelivia/fitbit-http-php/wiki/User#startday) instance as the input and sets  what day the week should start on for the user.
 
 ```php
 (new Profile($this->profile))->setStartDayOfWeek(new \Namelivia\Fitbit\User\StartDay(\Namelivia\Fitbit\User\StartDay::MONDAY);
 ```
 
 ### setClockTimeDisplayFormat
-Receives a [TimeFormat](https://dev.fitbit.com/build/reference/web-api/user/#time-format) instance as the input and sets how the user's trackers with a clock should display the time.
+Receives a [TimeFormat](https://github.com/namelivia/fitbit-http-php/wiki/User#timeformat) instance as the input and sets how the user's trackers with a clock should display the time.
 ```php
 (new Profile($this->profile))->setClockTimeDisplayFormat(new \Namelivia\Fitbit\User\TimeFormat(\Namelivia\Fitbit\User\TimeFormat::TWELVE_HOUR);
 ```
+## Gender
+## WeightUnit
+## HeightUnit
+## WaterUnit
+## GlucoseUnit
+## Language
+## StartDay
+## TimeFormat
