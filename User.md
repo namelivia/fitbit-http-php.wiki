@@ -238,4 +238,68 @@ $profile = (new \Namelivia\Fitbit\User\Profile())
   ->setAboutMe('About me edited while testing my php library');
 ```
 
-It comes with a bunch of setter functions in 
+These are the setter functions for setting each of its fields:
+
+### setGender
+Sets gender, more accurately, sex; (MALE/FEMALE/NA).
+
+### setBirthday
+Sets the date of birth.
+
+### setHeight
+Sets the height in centimeters.
+
+### setAboutMe
+Sets the about me string.
+
+### setFullname
+Sets the full name.
+
+### setCountry
+Sets the country, accepts a two character code.
+
+### setState
+Sets the US State, two-character code, valid only if country was or being set to US.
+
+### setCity
+Sets the city.
+
+### setStrideLengthWalking
+Sets the walking stride length in centimeters.
+
+### setStrideLengthRunning
+Sets the running stride length in centimeters.
+
+### setWeightUnit
+Sets the default weight unit on website (doesn't affect API)
+One of (en_US, en_GB, "any" for METRIC).
+
+### setHeightUnit
+Sets the default height/distance unit on website (doesn't affect API).One of (en_US, "any" for METRIC).
+
+### setWaterUnit
+Sets the default water unit on website (doesn't affect API). One of (en_US, "any" for METRIC).
+
+### setGlucoseUnit
+Sets the default glucose unit on website (doesn't affect API). One of (en_US, "any" for METRIC).
+
+### setTimezone
+Sets the timezone in the format "America/Los_Angeles".
+
+### setFoodsLocale
+Sets the food database locale; in the format "xx_XX".
+
+### setLocale
+Sets the ocale of website (country/language). One of the locales, currently – (en_US, fr_FR, de_DE, es_ES, en_GB, en_AU, en_NZ, ja_JP).
+
+### setLocaleLang
+Sets the language in the format "xx". You should specify either locale or both - localeLang and localeCountry (locale is higher priority).
+
+### setLocaleCountry
+Sets the country; in the format "XX", You should specify either locale or both - localeLang and localeCountry (locale is higher priority).
+
+### setStartDayOfWeek
+Sets what day the week should start on. Either Sunday or Monday.
+
+### setClockTimeDisplayFormat
+Sets how trackers with a clock should display the time. Either 12hour or 24hour.
