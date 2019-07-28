@@ -241,128 +241,129 @@ $profile = (new \Namelivia\Fitbit\User\Profile())
 These are the setter functions for setting each of its fields:
 
 ### setGender
-Sets gender, more accurately, sex; (MALE/FEMALE/NA).
+Receives a [Gender](https://dev.fitbit.com/build/reference/web-api/user/#gender) instance as the input and sets the gender.
 ```php
 (new Profile($this->profile))->setGender(new \Namelivia\Fitbit\User\Gender(\Namelivia\Fitbit\User\Gender::MALE));
 ```
 
 ### setBirthday
-Sets the date of birth.
+Receives a [Carbon](https://carbon.nesbot.com/docs/) date as input and sets the date of birth.
 ```php
 (new Profile($this->profile))->setBirthday(new Carbon('2016-01-23'));
 ```
 
 ### setHeight
-Sets the height in centimeters.
+Receives an integer representing the height in centimeters and sets the user's height.
 ```php
 (new Profile($this->profile))->setHeight(157);
 ```
 
 ### setAboutMe
-Sets the about me string.
+Receives a string and sets the user's about me text.
 ```php
-(new Profile($this->profile))->setAboutMe('foobar');
+(new Profile($this->profile))->setAboutMe('Some about me text');
 ```
 
 ### setFullname
-Sets the full name.
+Receives a string and sets the user's full name.
 ```php
 (new Profile($this->profile))->setFullName('Mike Peterson');
 ```
 
 ### setCountry
-Sets the country, accepts a two character code.
+Receives a two character string code for the country and sets the user's country.
 ```php
 (new Profile($this->profile))->setCountry('AU');
 ```
 
 ### setState
-Sets the US State, two-character code, valid only if country was or being set to US.
+Receives a two character string code for the state and sets the user's state, valid only if country was or being set to US.
 ```php
 (new Profile($this->profile))->setState('AZ');
 ```
 
 ### setCity
-Sets the city.
+Receives a string with the city name, sets the user's city.
 ```php
 (new Profile($this->profile))->setCity('Barcelona');
 ```
 
 ### setStrideLengthWalking
-Sets the walking stride length in centimeters.
+Receives an integer and representing the walking stride length in centimeters and sets it.
 ```php
 (new Profile($this->profile))->setStrideLengthWalking(99);
 ```
 
 ### setStrideLengthRunning
-Sets the running stride length in centimeters.
+Receives an integer and representing the runnig stride length in centimeters and sets it.
 ```php
 (new Profile($this->profile))->setStrideLengthRunning(129);
 ```
 
 ### setWeightUnit
-Sets the default weight unit on website (doesn't affect API)
-One of (en_US, en_GB, "any" for METRIC).
+Receives a [WeightUnit](https://dev.fitbit.com/build/reference/web-api/user/#weight-unit) instance as the input and sets the user's weight unit on the website. Doesn't affect API.
 ```php
 (new Profile($this->profile))->setWeightUnit(new \Namelivia\Fitbit\User\WeightUnit(new \Namelivia\Fitbit\User\WeightUnit::GREAT_BRITAIN));
 ```
 
 ### setHeightUnit
-Sets the default height/distance unit on website (doesn't affect API).One of (en_US, "any" for METRIC).
+Receives a [HeightUnit](https://dev.fitbit.com/build/reference/web-api/user/#height-unit) instance as the input and sets the user's weight unit on the website. Doesn't affect API.
 ```php
 (new Profile($this->profile))->setHeightUnit(new \Namelivia\Fitbit\User\HeightUnit(\Namelivia\Fitbit\User\HeightUnit::UNITED_STATES));
 ```
 
 ### setWaterUnit
-Sets the default water unit on website (doesn't affect API). One of (en_US, "any" for METRIC).
+Receives a [WaterUnit](https://dev.fitbit.com/build/reference/web-api/user/#water-unit) instance as the input and sets the user's water unit on the website. Doesn't affect API.
 ```php
 (new Profile($this->profile))->setWaterUnit(new \Namelivia\Fitbit\User\WaterUnit(\Namelivia\Fitbit\User\WaterUnit::INTERNATIONAL));
 ```
 
 ### setGlucoseUnit
-Sets the default glucose unit on website (doesn't affect API). One of (en_US, "any" for METRIC).
+Receives a [GlucoseUnit](https://dev.fitbit.com/build/reference/web-api/user/#glucose-unit) instance as the input and sets the user's glucose unit on the website. Doesn't affect API.
 ```php
 (new Profile($this->profile))->setGlucoseUnit(new \Namelivia\Fitbit\User\GlucoseUnit(new \Namelivia\Fitbit\User\GlucoseUnit::INTERNATIONAL);
 ```
 
 ### setTimezone
-Sets the timezone in the format "America/Los_Angeles".
+Receives a string in the format "America/Los_Angeles" and sets the user's timezone.
 ```php
 (new Profile($this->profile))->setTimezone('Europe\Madrid');
 ```
 
 ### setFoodsLocale
-Sets the food database locale; in the format "xx_XX".
+Receives a string in the format "xx_XX" and sets the user's food database locale.
 ```php
 (new Profile($this->profile))->setFoodsLocale('es_ES');
 ```
 
 ### setLocale
-Sets the ocale of website (country/language). One of the locales, currently – (en_US, fr_FR, de_DE, es_ES, en_GB, en_AU, en_NZ, ja_JP).
+Receives a [Language](https://dev.fitbit.com/build/reference/web-api/user/#language) instance as the input and sets the locale of website (country/language) for the user.
 ```php
-(new Profile($this->profile))->setLocaleLang('es_AR');
+(new Profile($this->profile))->setLocale(new \Namelivia\Fitbit\User\Language(\Namelivia\Fitbit\User\Language::JA_JP));
 ```
 
 ### setLocaleLang
-Sets the language in the format "xx". You should specify either locale or both - localeLang and localeCountry (locale is higher priority).
+Receives a string in in the format "xx" and sets the user's locale language. You should specify either locale or both - localeLang and localeCountry (locale is higher priority).
 ```php
-(new Profile($this->profile))->setLocaleLang('es_AR');
+(new Profile($this->profile))->setLocaleLang('es');
 ```
 
 ### setLocaleCountry
-Sets the country; in the format "XX", You should specify either locale or both - localeLang and localeCountry (locale is higher priority).
+Receives a string in in the format "XX" and sets the user's locale country. You should specify either locale or both - localeLang and localeCountry (locale is higher priority).
+
 ```php
 (new Profile($this->profile))->setLocaleCountry('AR');
 ```
 
 ### setStartDayOfWeek
-Sets what day the week should start on. Either Sunday or Monday.
+Receives a [StartDay](https://dev.fitbit.com/build/reference/web-api/user/#start-day) instance as the input and sets  what day the week should start on for the user.
+
 ```php
 (new Profile($this->profile))->setStartDayOfWeek(new \Namelivia\Fitbit\User\StartDay(\Namelivia\Fitbit\User\StartDay::MONDAY);
 ```
 
 ### setClockTimeDisplayFormat
-Sets how trackers with a clock should display the time. Either 12hour or 24hour.
+Receives a [TimeFormat](https://dev.fitbit.com/build/reference/web-api/user/#time-format) instance as the input and sets how the user's trackers with a clock should display the time.
 ```php
 (new Profile($this->profile))->setClockTimeDisplayFormat(new \Namelivia\Fitbit\User\TimeFormat(\Namelivia\Fitbit\User\TimeFormat::TWELVE_HOUR);
 ```
