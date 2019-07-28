@@ -406,5 +406,26 @@ $unitedStates = new \Namelivia\Fitbit\User\GlucoseUnit(\Namelivia\Fitbit\User\Gl
 $international = new \Namelivia\Fitbit\User\GlucoseUnit(\Namelivia\Fitbit\User\GlucoseUnit::INTERNATIONAL);
 ```
 ## Language
+A Language represents a valid language to select on Fitbit.
+
+The currently available values are:
+```
+\Namelivia\Fitbit\User\Language\EN_US
+\Namelivia\Fitbit\User\Language\FR_FR
+\Namelivia\Fitbit\User\Language\DE_DE
+\Namelivia\Fitbit\User\Language\ES_ES
+\Namelivia\Fitbit\User\Language\EN_GB
+\Namelivia\Fitbit\User\Language\EN_AU
+\Namelivia\Fitbit\User\Language\EN_NZ
+\Namelivia\Fitbit\User\Language\JA_JP
+```
 ## StartDay
+Represents the user's start day of the week.
+To create a gender instance either the `StartDay::MONDAY` or `StartDay::SUNDAY` constants must be passed to the constructor.
+$monday = new \Namelivia\Fitbit\User\StartDay(\Namelivia\Fitbit\User\StartDay::MONDAY);
+$sunday = new \Namelivia\Fitbit\User\StartDay(\Namelivia\Fitbit\User\StartDay::SUNDAY);
 ## TimeFormat
+Represents the user's tracker selected time format.
+To create a gender instance either the `TimeFormat::TWELVE_HOUR` or `TimeFormat::TWENTYFOUR_HOUR` constants must be passed to the constructor.
+$12hour = new \Namelivia\Fitbit\User\TimeFormat(\Namelivia\Fitbit\User\TimeFormat::TWELVE_HOUR);
+$24hour = new \Namelivia\Fitbit\User\TimeFormat(\Namelivia\Fitbit\User\TimeFormat::TWENTYFOUR_HOUR);
