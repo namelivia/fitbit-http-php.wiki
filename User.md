@@ -225,3 +225,15 @@ Example formatted JSON output:
    }
 }
 ```
+
+## Profile
+A `Profile` represents a user profile to be updated. Only the fields that are set will be updated when calling the [updateProfile]() function.
+
+Example:
+
+```php
+$startDay = new \Namelivia\Fitbit\User\StartDay(\Namelivia\Fitbit\User\StartDay::MONDAY);
+$profile = (new \Namelivia\Fitbit\User\Profile())
+  ->setStartDayOfWeek($startDay)
+  ->setAboutMe('About me edited while testing my php library');
+```
