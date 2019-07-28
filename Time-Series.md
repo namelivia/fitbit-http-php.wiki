@@ -64,7 +64,7 @@ Possible values are:
 \Namelivia\Fitbit\Activity\Period::ONE_YEAR
 ```
 ## Resource
-A `Resource` represents a valid resource to qyery series data for. There are two kinds of resources, standard and tracker resources defined by its namespace whether it is `\Namelivia\Fitbit\Activity\Resource` for the standard or `\Namelivia\Fitbit\Activity\TrackerResource` for tracker resources.
+A `Resource` represents a valid resource to query series data for. There are two kinds of resources, standard and tracker resources defined by its namespace whether it is `\Namelivia\Fitbit\Activity\Resource` for the standard or `\Namelivia\Fitbit\Activity\TrackerResource` for tracker resources.
 
 Possible values are:
 ```php
