@@ -392,7 +392,19 @@ $unitedStates = new \Namelivia\Fitbit\User\HeightUnit(\Namelivia\Fitbit\User\Hei
 $international = new \Namelivia\Fitbit\User\HeightUnit(\Namelivia\Fitbit\User\HeightUnit::INTERNATIONAL);
 ```
 ## WaterUnit
+Represents one of the available water untis.
+To create a WaterUnit instance either the `WaterUnit::UNITED_STATES` or `WaterUnit::INTERATIONAL` constants must be passed to the constructor.
+```php
+$unitedStates = new \Namelivia\Fitbit\User\WaterUnit(\Namelivia\Fitbit\User\WaterUnit::UNITED_STATES);
+$international = new \Namelivia\Fitbit\User\WaterUnit(\Namelivia\Fitbit\User\WaterUnit::INTERNATIONAL);
+```
 ## GlucoseUnit
+Represents one of the available glucose untis.
+To create a GlucoseUnit instance either the `GlucoseUnit::UNITED_STATES` or `GlucoseUnit::INTERATIONAL` constants must be passed to the constructor.
+```php
+$unitedStates = new \Namelivia\Fitbit\User\GlucoseUnit(\Namelivia\Fitbit\User\GlucoseUnit::UNITED_STATES);
+$international = new \Namelivia\Fitbit\User\GlucoseUnit(\Namelivia\Fitbit\User\GlucoseUnit::INTERNATIONAL);
+```
 ## Language
 ## StartDay
 ## TimeFormat
