@@ -227,7 +227,7 @@ Example formatted JSON output:
 ```
 
 ## Profile
-A `Profile` represents a user profile to be updated. Only the fields that are set will be updated when calling the [updateProfile](https://github.com/namelivia/fitbit-http-php/wiki/User#updateprofile) function.
+A `Profile` represents a user profile to be updated, it is instantiated empty and only the fields that are set by calling the setter functions will be updated when calling the [updateProfile](https://github.com/namelivia/fitbit-http-php/wiki/User#updateprofile) function.
 
 Example:
 
@@ -237,3 +237,5 @@ $profile = (new \Namelivia\Fitbit\User\Profile())
   ->setStartDayOfWeek($startDay)
   ->setAboutMe('About me edited while testing my php library');
 ```
+
+It comes with a bunch of setter functions in 
