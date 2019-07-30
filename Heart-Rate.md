@@ -7,10 +7,8 @@ These two functions will get a list of resources for a defined period of time.
 This function will receive a [Resource](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#resource), a [Carbon](https://carbon.nesbot.com/) date, and a [Period](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#period) and will return a JSON encoded list with the data for the requested resource during the provided period from the provided date.
 Example calls:
 ```php
-$yesterday = Carbon\Carbon::yesterday();
-$resource = new \Namelivia\Fitbit\Activity\Resource\TrackerResource(\Namelivia\Fitbit\Activity\Resource\TrackerResource::CALORIES);
-$period = new \Namelivia\Fitbit\Activity\Period(\Namelivia\Fitbit\Activity\Period::ONE_DAY);
-$series = $fitbit->activities()->timeSeries()->getByPeriod($resource, $yesterday, $period);
+$period = new \Namelivia\Fitbit\HeartRate\Period(\Namelivia\Fitbit\HeartRate\Period::ONE_WEEK);
+$series = $fitbit->heartRate()->heartRate()->getByPeriod($yesterday, $period);
 ```
 Example formatted JSON output:
 > `activities-heart` array abbreviated, just including the first and last elements.
