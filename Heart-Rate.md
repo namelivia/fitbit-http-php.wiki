@@ -1,7 +1,7 @@
 ## Get Activity Time Series
 [Get Activity Time Series reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#get-activity-time-series).
 
-These two functions will get a list of resources for a defined period of time.
+These two functions will get a list of heart rate measurements for a defined period of time.
 
 ### getByPeriod
 This function will receive a [Resource](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#resource), a [Carbon](https://carbon.nesbot.com/) date, and a [Period](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#period) and will return a JSON encoded list with the data for the requested resource during the provided period from the provided date.
