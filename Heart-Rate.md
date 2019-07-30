@@ -13,16 +13,65 @@ $period = new \Namelivia\Fitbit\Activity\Period(\Namelivia\Fitbit\Activity\Perio
 $series = $fitbit->activities()->timeSeries()->getByPeriod($resource, $yesterday, $period);
 ```
 Example formatted JSON output:
+> `activities-heart` array abbreviated, just including the first and last elements.
+> `heartRateZones` array abbreviated, just including the first and last elements.
 ```json
 {
-   "activities-tracker-calories":[
+   "activities-heart":[
       {
-         "dateTime":"2019-07-21",
-         "value":"3097"
+         "dateTime":"2019-07-22",
+         "value":{
+            "customHeartRateZones":[
+
+            ],
+            "heartRateZones":[
+               {
+                  "caloriesOut":2040.86878,
+                  "max":94,
+                  "min":30,
+                  "minutes":1297,
+                  "name":"Out of Range"
+               },
+               {
+                  "caloriesOut":0,
+                  "max":220,
+                  "min":160,
+                  "minutes":0,
+                  "name":"Peak"
+               }
+            ],
+            "restingHeartRate":49
+         }
+      },
+      {
+         "dateTime":"2019-07-28",
+         "value":{
+            "customHeartRateZones":[
+
+            ],
+            "heartRateZones":[
+               {
+                  "caloriesOut":2279.51402,
+                  "max":94,
+                  "min":30,
+                  "minutes":1197,
+                  "name":"Out of Range"
+               },
+               {
+                  "caloriesOut":0,
+                  "max":220,
+                  "min":160,
+                  "minutes":0,
+                  "name":"Peak"
+               }
+            ],
+            "restingHeartRate":48
+         }
       }
    ]
 }
 ```
+
 
 ### getByDateRange
 This function will receive a [Resource](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#resource), and two [Carbon](https://carbon.nesbot.com/) dates and will return a JSON encoded list with the data for the requested resource from the first provided date to the second provided day.
