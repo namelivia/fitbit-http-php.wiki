@@ -13,60 +13,12 @@ $period = new \Namelivia\Fitbit\Activity\Period(\Namelivia\Fitbit\Activity\Perio
 $series = $fitbit->activities()->timeSeries()->getByPeriod($resource, $yesterday, $period);
 ```
 Example formatted JSON output:
-> `activities-heart` array abbreviated, just including the first and last elements.
-> `heartRateZones` array abbreviated, just including the first and last elements.
 ```json
 {
-   "activities-heart":[
+   "activities-tracker-calories":[
       {
-         "dateTime":"2019-07-22",
-         "value":{
-            "customHeartRateZones":[
-
-            ],
-            "heartRateZones":[
-               {
-                  "caloriesOut":2040.86878,
-                  "max":94,
-                  "min":30,
-                  "minutes":1297,
-                  "name":"Out of Range"
-               },
-               {
-                  "caloriesOut":0,
-                  "max":220,
-                  "min":160,
-                  "minutes":0,
-                  "name":"Peak"
-               }
-            ],
-            "restingHeartRate":49
-         }
-      },
-      {
-         "dateTime":"2019-07-28",
-         "value":{
-            "customHeartRateZones":[
-
-            ],
-            "heartRateZones":[
-               {
-                  "caloriesOut":2279.51402,
-                  "max":94,
-                  "min":30,
-                  "minutes":1197,
-                  "name":"Out of Range"
-               },
-               {
-                  "caloriesOut":0,
-                  "max":220,
-                  "min":160,
-                  "minutes":0,
-                  "name":"Peak"
-               }
-            ],
-            "restingHeartRate":48
-         }
+         "dateTime":"2019-07-21",
+         "value":"3097"
       }
    ]
 }
