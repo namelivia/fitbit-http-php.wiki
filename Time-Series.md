@@ -13,6 +13,8 @@ $period = new \Namelivia\Fitbit\Activity\Period(\Namelivia\Fitbit\Activity\Perio
 $series = $fitbit->activities()->timeSeries()->getByPeriod($resource, $yesterday, $period);
 ```
 Example formatted JSON output:
+> `activities-heart` array abbreviated, just including the first and last elements.
+> `heartRateZones` array abbreviated, just including the first and last elements.
 ```json
 {
    "activities-heart":[
@@ -31,20 +33,6 @@ Example formatted JSON output:
                   "name":"Out of Range"
                },
                {
-                  "caloriesOut":852.36414,
-                  "max":132,
-                  "min":94,
-                  "minutes":112,
-                  "name":"Fat Burn"
-               },
-               {
-                  "caloriesOut":64.58306,
-                  "max":160,
-                  "min":132,
-                  "minutes":7,
-                  "name":"Cardio"
-               },
-               {
                   "caloriesOut":0,
                   "max":220,
                   "min":160,
@@ -53,200 +41,6 @@ Example formatted JSON output:
                }
             ],
             "restingHeartRate":49
-         }
-      },
-      {
-         "dateTime":"2019-07-23",
-         "value":{
-            "customHeartRateZones":[
-
-            ],
-            "heartRateZones":[
-               {
-                  "caloriesOut":1930.98338,
-                  "max":94,
-                  "min":30,
-                  "minutes":1090,
-                  "name":"Out of Range"
-               },
-               {
-                  "caloriesOut":192.29344,
-                  "max":132,
-                  "min":94,
-                  "minutes":25,
-                  "name":"Fat Burn"
-               },
-               {
-                  "caloriesOut":0,
-                  "max":160,
-                  "min":132,
-                  "minutes":0,
-                  "name":"Cardio"
-               },
-               {
-                  "caloriesOut":0,
-                  "max":220,
-                  "min":160,
-                  "minutes":0,
-                  "name":"Peak"
-               }
-            ],
-            "restingHeartRate":49
-         }
-      },
-      {
-         "dateTime":"2019-07-24",
-         "value":{
-            "customHeartRateZones":[
-
-            ],
-            "heartRateZones":[
-               {
-                  "caloriesOut":2189.53812,
-                  "max":94,
-                  "min":30,
-                  "minutes":1318,
-                  "name":"Out of Range"
-               },
-               {
-                  "caloriesOut":712.13562,
-                  "max":132,
-                  "min":94,
-                  "minutes":95,
-                  "name":"Fat Burn"
-               },
-               {
-                  "caloriesOut":9.27864,
-                  "max":160,
-                  "min":132,
-                  "minutes":1,
-                  "name":"Cardio"
-               },
-               {
-                  "caloriesOut":0,
-                  "max":220,
-                  "min":160,
-                  "minutes":0,
-                  "name":"Peak"
-               }
-            ],
-            "restingHeartRate":48
-         }
-      },
-      {
-         "dateTime":"2019-07-25",
-         "value":{
-            "customHeartRateZones":[
-
-            ],
-            "heartRateZones":[
-               {
-                  "caloriesOut":1944.12612,
-                  "max":94,
-                  "min":30,
-                  "minutes":1308,
-                  "name":"Out of Range"
-               },
-               {
-                  "caloriesOut":974.21352,
-                  "max":132,
-                  "min":94,
-                  "minutes":127,
-                  "name":"Fat Burn"
-               },
-               {
-                  "caloriesOut":0,
-                  "max":160,
-                  "min":132,
-                  "minutes":0,
-                  "name":"Cardio"
-               },
-               {
-                  "caloriesOut":0,
-                  "max":220,
-                  "min":160,
-                  "minutes":0,
-                  "name":"Peak"
-               }
-            ],
-            "restingHeartRate":48
-         }
-      },
-      {
-         "dateTime":"2019-07-26",
-         "value":{
-            "customHeartRateZones":[
-
-            ],
-            "heartRateZones":[
-               {
-                  "caloriesOut":2412.82447,
-                  "max":94,
-                  "min":30,
-                  "minutes":1357,
-                  "name":"Out of Range"
-               },
-               {
-                  "caloriesOut":367.72728,
-                  "max":132,
-                  "min":94,
-                  "minutes":52,
-                  "name":"Fat Burn"
-               },
-               {
-                  "caloriesOut":86.86124,
-                  "max":160,
-                  "min":132,
-                  "minutes":9,
-                  "name":"Cardio"
-               },
-               {
-                  "caloriesOut":0,
-                  "max":220,
-                  "min":160,
-                  "minutes":0,
-                  "name":"Peak"
-               }
-            ],
-            "restingHeartRate":48
-         }
-      },
-      {
-         "dateTime":"2019-07-27",
-         "value":{
-            "customHeartRateZones":[
-
-            ],
-            "heartRateZones":[
-               {
-                  "caloriesOut":605.1082,
-                  "max":94,
-                  "min":30,
-                  "minutes":450,
-                  "name":"Out of Range"
-               },
-               {
-                  "caloriesOut":0,
-                  "max":132,
-                  "min":94,
-                  "minutes":0,
-                  "name":"Fat Burn"
-               },
-               {
-                  "caloriesOut":0,
-                  "max":160,
-                  "min":132,
-                  "minutes":0,
-                  "name":"Cardio"
-               },
-               {
-                  "caloriesOut":0,
-                  "max":220,
-                  "min":160,
-                  "minutes":0,
-                  "name":"Peak"
-               }
-            ]
          }
       },
       {
@@ -262,20 +56,6 @@ Example formatted JSON output:
                   "min":30,
                   "minutes":1197,
                   "name":"Out of Range"
-               },
-               {
-                  "caloriesOut":786.35466,
-                  "max":132,
-                  "min":94,
-                  "minutes":107,
-                  "name":"Fat Burn"
-               },
-               {
-                  "caloriesOut":40.10552,
-                  "max":160,
-                  "min":132,
-                  "minutes":4,
-                  "name":"Cardio"
                },
                {
                   "caloriesOut":0,
