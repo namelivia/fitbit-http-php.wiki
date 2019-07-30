@@ -4,7 +4,7 @@
 These two functions will get a list of heart rate measurements for a defined period of time.
 
 ### getByPeriod
-This function will receive a [Resource](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#resource), a [Carbon](https://carbon.nesbot.com/) date, and a [Period](https://github.com/namelivia/fitbit-http-php/wiki/Time-Series#period) and will return a JSON encoded list with the data for the requested resource during the provided period from the provided date.
+This function will receive a [Carbon](https://carbon.nesbot.com/) date, and a [Period](https://github.com/namelivia/fitbit-http-php/wiki/Heart-Rate#period) and will return a JSON encoded list with the data for heart rate activity during the provided period from the provided date.
 Example calls:
 ```php
 $period = new \Namelivia\Fitbit\HeartRate\Period(\Namelivia\Fitbit\HeartRate\Period::ONE_WEEK);
