@@ -1,68 +1,43 @@
-## Get Activity Goals
-[Get Activity Goals reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#get-activity-goals).
+## Get Sleep Goals
+[Get Sleep Goals reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/sleep/#get-sleep-goal).
 
-This function will receive a [Period](https://github.com/namelivia/fitbit-http-php/wiki/Activity-Goals#period) instance and will return a JSON string containing a user's current daily or weekly activity goals.
-Only the current goals are returned.
-Floors goal only returned for users who currently or have previously paired a Fitbit device with an altimeter.
-Calories out goal represents either dynamic daily target from the Premium trainer plan or manual calorie burn goal.
-The default daily goal values are 10 floors, 30 active minutes and calories out is user specific, which accounts for BMR.
+This function will return a JSON string containing a user's current sleep goals.
 
 Example call:
 ```php
-$period = new \Namelivia\Fitbit\Activity\Goals\Period(\Namelivia\Fitbit\Activity\Goals\Period::DAILY);
-$goals = $fitbit->activities()->goals()->get($period);
+$goals = $fitbit->sleepLogs()->goals()->get();
 ```
 Example formatted JSON output:
 ```json
 {
-   "goals":{
-      "activeMinutes":30,
-      "caloriesOut":2000,
-      "distance":5,
-      "floors":3,
-      "steps":2000
+   "consistency":{
+      "awakeRestlessPercentage":0.07212970642119872,
+      "flowId":3,
+      "recommendedSleepGoal":510,
+      "typicalDuration":487,
+      "typicalWakeupTime":"08:07"
+   },
+   "goal":{
+      "minDuration":480,
+      "updatedOn":"2019-07-31T17:19:44.616Z"
    }
 }
 ```
-## Update Activity Goals
-[Update Activity Goals reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#update-activity-goals).
+## Update Sleep Goals
+[Update Sleep Goals reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#update-activity-goals).
 
-This function will receive a [Goal](https://github.com/namelivia/fitbit-http-php/wiki/Activity-Goals#goal) and a [Period](https://github.com/namelivia/fitbit-http-php/wiki/Activity-Goals#period) instance and creates or updates a user's daily activity goals for that period, then it will return the goals a JSON string. If the Goal contains `null` values these will not be set.
+This function will receive a the number of minutes sleeping to be set as goal and creates or updates a user's sleep goal, then it will return the goals a JSON string.
 
 Example call:
 ```php
-$period = new \Namelivia\Fitbit\Activity\Goals\Period(\Namelivia\Fitbit\Activity\Goals\Period::DAILY);
-$newGoal = new \Namelivia\Fitbit\Activity\Goals\Goal(30 2704, 805, 10, 8000);
-$updated = $fitbit->activities()->goals()->update($period, $newGoal);
+$updated = $fitbit->sleepLogs()->goals()->update(480);
 ```
 Example formatted JSON output:
 ```json
 {
-   "goals":{
-      "activeMinutes":30,
-      "caloriesOut":2704,
-      "distance":8.05,
-      "floors":10,
-      "steps":8000
+   "goal":{
+      "minDuration":480,
+      "updatedOn":"2019-07-31T17:20:32.568Z"
    }
 }
-```
-
-## Period
-A period represents the period for the goals to be set, it can be *daily* or *weekly*.
-To create a period instance either the `Period::DAILY` or `Period::WEEKLY` constants must be passed to the constructor.
-Examples:
-```php
-$dailyPeriod = new \Namelivia\Fitbit\Activity\Goals\Period(\Namelivia\Fitbit\Activity\Goals\Period::DAILY);
-$weeklyPeriod = new \Namelivia\Fitbit\Activity\Goals\Period(\Namelivia\Fitbit\Activity\Goals\Period::WEEKLY);
-```
-
-## Goal
-A goal represents a set of values to be set as goals for the user activity, the values are passed to the constructor are `Active Minutes`, `CaloriesOut`, `Distance`, `Floors`, `Steps` and are optional so their values can be `null`.
-
-Examples:
-
-```php
-$goal = new \Namelivia\Fitbit\Activity\Goals\Goal(30, 2704, 805, 10, 8000);
-$goal = new \Namelivia\Fitbit\Activity\Goals\Goal(30, null, 805, null, null);
 ```
