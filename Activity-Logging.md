@@ -74,7 +74,7 @@ Example formatted output:
 These two functions will retrieve a list of a user's activity log entries before or after a given day.
 
 ### listAfter
-This function will receive a [Carbon](https://carbon.nesbot.com/) date, a string contaning `asc` or `desc` for the ordering direction and a number of results and will return a JSON string containing a list of activities after the given date.
+This function will receive a [Carbon](https://carbon.nesbot.com/) date, a string containing `asc` or `desc` for the ordering direction and a number of results and will return a JSON string containing a list of activities after the given date.
 
 Example call:
 ```php
