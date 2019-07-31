@@ -12,5 +12,6 @@
     </ul>
   </li>
   <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Heart-Rate">Heart Rate</a></li>
+  <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Sleep">Sleep</a></li>
   <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/User">User</a></li>
 </ul>
