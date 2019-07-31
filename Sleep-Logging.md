@@ -3,16 +3,12 @@
 
 This function will receive a [SleepLog](https://github.com/namelivia/fitbit-http-php/wiki/Sleep-Logging#sleepLog) and will create a log entry for a sleep event.
 
-Example calls:
-```php
-$newLog = new \Namelivia\Fitbit\Activity\Logs\ActivityLog(19010, Carbon\Carbon::now(), 200, null, '100', 'mile');
-$addedLog = $fitbit->activities()->logs()->add($newLog);
-```
+Example call:
 ```php
 $newSleepLog = new \Namelivia\Fitbit\SleepLogs\Log(Carbon\Carbon::now(), 7200000);
 $log = $fitbit->sleepLogs()->sleepLogs()->add($newSleepLog);
 ```
-Example formatted JSON outputs:
+Example formatted JSON output:
 
 > `minuteData` array abbreviated, just including first element.
 ```json
