@@ -13,7 +13,9 @@
   </li>
   <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Heart-Rate">Heart Rate</a></li>
   <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Sleep">Sleep</a></li>
+    <ul>
       <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Sleep-Goals">Sleep Goals</a></li>
       <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Sleep-Logging">Sleep Logging</a></li>
+    </ul>
   <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/User">User</a></li>
 </ul>
