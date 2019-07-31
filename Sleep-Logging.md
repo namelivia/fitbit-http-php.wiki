@@ -73,86 +73,106 @@ $logsAfter = $fitbit->sleepLogs()->sleepLogs()->listAfter(
 ```
 Example formatted JSON output:
 
-> `activities` array abbreviated, just including first element.
+> `sleep` array abbreviated, just including first and last element.
+> `sleep` array abbreviated, just including first and last element.
 ```json
 {
-   "activities":[
-      {
-         "activeDuration":1835000,
-         "activityLevel":[
-            {
-               "minutes":0,
-               "name":"sedentary"
-            },
-            {
-               "minutes":0,
-               "name":"lightly"
-            },
-            {
-               "minutes":0,
-               "name":"fairly"
-            },
-            {
-               "minutes":30,
-               "name":"very"
-            }
-         ],
-         "activityName":"Walk",
-         "activityTypeId":90013,
-         "averageHeartRate":114,
-         "calories":244,
-         "duration":1835000,
-         "elevationGain":18.288,
-         "heartRateLink":"https://api.fitbit.com/1/user/-/activities/heart/date/2019-05-30/2019-05-30/1sec/time/17:49:32/18:20:07.json",
-         "heartRateZones":[
-            {
-               "max":94,
-               "min":30,
-               "minutes":1,
-               "name":"Out of Range"
-            },
-            {
-               "max":132,
-               "min":94,
-               "minutes":30,
-               "name":"Fat Burn"
-            },
-            {
-               "max":160,
-               "min":132,
-               "minutes":0,
-               "name":"Cardio"
-            },
-            {
-               "max":220,
-               "min":160,
-               "minutes":0,
-               "name":"Peak"
-            }
-         ],
-         "lastModified":"2019-05-30T16:46:27.000Z",
-         "logId":22459151012,
-         "logType":"auto_detected",
-         "manualValuesSpecified":{
-            "calories":false,
-            "distance":false,
-            "steps":false
-         },
-         "originalDuration":1835000,
-         "originalStartTime":"2019-05-30T17:49:32.000+02:00",
-         "startTime":"2019-05-30T17:49:32.000+02:00",
-         "steps":3215,
-         "tcxLink":"https://api.fitbit.com/1/user/-/activities/22459151012.tcx"
-      }
-   ],
    "pagination":{
-      "afterDate":"2019-05-29",
+      "afterDate":"2019-06-30",
       "limit":10,
-      "next":"https://api.fitbit.com/1/user/-/activities/list.json?offset=10&limit=10&sort=asc&afterDate=2019-05-29",
+      "next":"https://api.fitbit.com/1.2/user/-/sleep/list.json?offset=10&limit=10&sort=asc&afterDate=2019-06-30",
       "offset":0,
       "previous":"",
       "sort":"asc"
-   }
+   },
+   "sleep":[
+      {
+         "dateOfSleep":"2019-06-30",
+         "duration":7500000,
+         "efficiency":92,
+         "endTime":"2019-06-30T06:07:30.000",
+         "infoCode":0,
+         "levels":{
+            "data":[
+               {
+                  "dateTime":"2019-06-30T04:02:00.000",
+                  "level":"restless",
+                  "seconds":60
+               },
+               {
+                  "dateTime":"2019-06-30T06:03:00.000",
+                  "level":"asleep",
+                  "seconds":240
+               }
+            ],
+            "summary":{
+               "asleep":{
+                  "count":0,
+                  "minutes":115
+               },
+               "awake":{
+                  "count":2,
+                  "minutes":2
+               },
+               "restless":{
+                  "count":4,
+                  "minutes":8
+               }
+            }
+         },
+         "logId":22968700764,
+         "minutesAfterWakeup":0,
+         "minutesAsleep":115,
+         "minutesAwake":10,
+         "minutesToFallAsleep":0,
+         "startTime":"2019-06-30T04:02:00.000",
+         "timeInBed":125,
+         "type":"classic"
+      },
+      {
+         "dateOfSleep":"2019-07-13",
+         "duration":39900000,
+         "efficiency":95,
+         "endTime":"2019-07-13T11:07:30.000",
+         "infoCode":0,
+         "levels":{
+            "data":[
+               {
+                  "dateTime":"2019-07-13T00:02:00.000",
+                  "level":"asleep",
+                  "seconds":5160
+               },
+               {
+                  "dateTime":"2019-07-13T11:06:00.000",
+                  "level":"restless",
+                  "seconds":60
+               }
+            ],
+            "summary":{
+               "asleep":{
+                  "count":0,
+                  "minutes":632
+               },
+               "awake":{
+                  "count":1,
+                  "minutes":10
+               },
+               "restless":{
+                  "count":18,
+                  "minutes":23
+               }
+            }
+         },
+         "logId":23076125078,
+         "minutesAfterWakeup":1,
+         "minutesAsleep":632,
+         "minutesAwake":32,
+         "minutesToFallAsleep":0,
+         "startTime":"2019-07-13T00:02:00.000",
+         "timeInBed":665,
+         "type":"classic"
+      }
+   ]
 }
 ```
 
