@@ -1,7 +1,7 @@
 ## Log Activity
-[Log Activity reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#log-activity).
+[Log Sleep reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/sleep/#log-sleep).
 
-This function will receive an implementation of `Log` that can be an [ActivityLog](https://github.com/namelivia/fitbit-http-php/wiki/Activity-Logging#activitylog) or a [CustomActivityLog](https://github.com/namelivia/fitbit-http-php/wiki/Activity-Logging#customactivitylog) instance and will create a log entry for an activity or user's private custom activity.
+This function will receive a [SleepLog](https://github.com/namelivia/fitbit-http-php/wiki/Sleep-Logging#sleepLog) and will create a log entry for a sleep event.
 
 Example calls:
 ```php
@@ -9,72 +9,62 @@ $newLog = new \Namelivia\Fitbit\Activity\Logs\ActivityLog(19010, Carbon\Carbon::
 $addedLog = $fitbit->activities()->logs()->add($newLog);
 ```
 ```php
-$newCustomLog = new \Namelivia\Fitbit\Activity\Logs\CustomActivityLog('customActivity', Carbon\Carbon::now(), 200, 200);
-$addedLog = $fitbit->activities()->logs()->add($newCustomLog);
+$newSleepLog = new \Namelivia\Fitbit\SleepLogs\Log(Carbon\Carbon::now(), 7200000);
+$log = $fitbit->sleepLogs()->sleepLogs()->add($newSleepLog);
 ```
 Example formatted JSON outputs:
-```json
-{
-   "activityLog":{
-      "activityId":19010,
-      "activityParentId":19010,
-      "activityParentName":"Moving ice house (set up/drill holes, etc.)",
-      "calories":0,
-      "description":"",
-      "duration":0,
-      "hasStartTime":true,
-      "isFavorite":false,
-      "lastModified":"2019-07-05T14:26:55.408Z",
-      "logId":23373821698,
-      "name":"Moving ice house (set up/drill holes, etc.)",
-      "startDate":"2019-07-05",
-      "startTime":"14:26",
-      "steps":0
-   }
-}
-```
-```json
-{
-   "activityLog":{
-      "activityId":43522011,
-      "activityParentId":43522011,
-      "activityParentName":"CustomActivity",
-      "calories":200,
-      "description":"",
-      "distance":0,
-      "duration":0,
-      "hasStartTime":true,
-      "isFavorite":false,
-      "lastModified":"2019-07-05T14:26:54.594Z",
-      "logId":23374460560,
-      "name":"CustomActivity",
-      "startDate":"2019-07-05",
-      "startTime":"14:26",
-      "steps":0
-   }
-}
-```
-## Delete Activity Log
-[Delete Activity Log reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#delete-activity-log).
 
-This function takes an log id string and will remove the log with the given ID from a user's list of activity logs. This function will always return an empty string.
+> `minuteData` array abbreviated, just including first element.
+```json
+{
+   "sleep":{
+      "awakeCount":0,
+      "awakeDuration":0,
+      "awakeningsCount":0,
+      "dateOfSleep":"2019-07-31",
+      "duration":7200000,
+      "efficiency":100,
+      "endTime":"2019-07-31T19:20:00.000",
+      "isMainSleep":false,
+      "logId":23289193103,
+      "minuteData":[
+         {
+            "dateTime":"17:20:00",
+            "value":"1"
+         }
+      ],
+      "minutesAfterWakeup":0,
+      "minutesAsleep":120,
+      "minutesAwake":0,
+      "minutesToFallAsleep":0,
+      "restlessCount":0,
+      "restlessDuration":0,
+      "startTime":"2019-07-31T17:20:00.000",
+      "timeInBed":120
+   }
+}
+```
+## Delete Sleep Log
+[Delete Sleep Log reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/sleep/#delete-sleep-log).
+
+This function takes an log id string and will remove the log with the given ID from a user's list of sleep logs. This function will always return an empty string.
 
 Example call:
 ```php
-$fitbit->activities()->logs()->remove("23225308363");
+$fitbit->sleepLogs()->sleepLogs()->remove("23225308363");
 ```
 Example formatted output:
 ```
 ""
 ```
 
-## Get Activity Logs List
-[Get Activity Logs List reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#get-activity-logs-list).
+## Get Sleep Logs List
+[Get Sleep Logs List reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/sleep/#get-sleep-logs-list).
 
-These two functions will retrieve a list of a user's activity log entries before or after a given day.
+These two functions will retrieve a list of a user's sleep log entries before or after a given day.
 
 ### listAfter
-This function will receive a [Carbon](https://carbon.nesbot.com/) date, a string contaning `asc` or `desc` for the ordering direction and a number of results and will return a JSON string containing a list of activities after the given date.
+This function will receive a [Carbon](https://carbon.nesbot.com/) date, a string containing `asc` or `desc` for the ordering direction and a number of results and will return a JSON string containing a list of activities after the given date.
 
 Example call:
 ```php
