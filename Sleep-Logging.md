@@ -74,6 +74,7 @@ $logsAfter = $fitbit->sleepLogs()->sleepLogs()->listAfter(
 Example formatted JSON output:
 
 > `sleep` array abbreviated, just including first and last element.
+
 > `data` array abbreviated, just including first and last element.
 ```json
 {
@@ -191,6 +192,7 @@ $logsAfter = $fitbit->sleepLogs()->sleepLogs()->listBefore(
 Example formatted JSON output:
 
 > `sleep` array abbreviated, just including first and last element.
+
 > `data` array abbreviated, just including first and last element.
 ```json
 {
