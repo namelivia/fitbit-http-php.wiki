@@ -157,11 +157,11 @@ Example formatted JSON output:
 ```
 
 ### listBefore
-This function will receive a [Carbon](https://carbon.nesbot.com/) date, a string contaning `asc` or `desc` for the ordering direction and a number of results and will return a JSON string containing a list of activities before the given date.
+This function will receive a [Carbon](https://carbon.nesbot.com/) date, a string contaning `asc` or `desc` for the ordering direction and a number of results and will return a JSON string containing a list of sleep events before the given date.
 
 Example call:
 ```php
-$logsAfter = $fitbit->activities()->logs()->listBefore(
+$logsAfter = $fitbit->sleepLogs()->sleepLogs()->listBefore(
   Carbon::today(),
   'asc',
   10  
