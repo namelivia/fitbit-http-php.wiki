@@ -276,20 +276,11 @@ Example output:
     </Activities>
 </TrainingCenterDatabase>
 ```
-## ActivityLog
-An `ActivityLog` represents a listed activity from [Fitbit's activity tree](https://github.com/namelivia/fitbit-http-php/wiki/Activity-Types#browse-activity-types) to be logged on the user activity log, the values passed to the constructor are `activityId`, `startDateTime`, `durationMillis`, `manualCallores`, `distance`, `distanceUnit` and `steps`. `manualCallores`, `distance`, `distanceUnit` and `steps` are optional so their values can be `null`.
+## SleepLog
+A `SleepLog` represents sleep event to be logged on the user sleep log, the values passed to the constructor are  `startDateTime` and `durationMillis`.
 
 Example:
 
 ```php
-$newLog = new \Namelivia\Fitbit\Activity\Logs\ActivityLog(19010, Carbon\Carbon::now(), 200, null, '100', 'mile');
-```
-
-## CustomActivityLog
-A `CustomActivityLog` represents an unlisted activity on the Fitbit's activity tree but defined by the user to be logged on the user activity log, the values passed to the constructor are `activityName`, `startDateTime`, `durationMillis`, `manualCallores`, `distance` and `distanceUnit`. `distance`, `distanceUnit` are optional so their values can be `null`.
-
-Example:
-
-```php
-$newCustomLog = new \Namelivia\Fitbit\Activity\Logs\CustomActivityLog('customActivity', Carbon\Carbon::now(), 200, 200);
+$newLog = new \Namelivia\Fitbit\SleepLogs\Log(Carbon\Carbon::now(), 70000);
 ```
