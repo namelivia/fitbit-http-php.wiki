@@ -1,4 +1,4 @@
-## Log Activity
+## Log Sleep
 [Log Sleep reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/sleep/#log-sleep).
 
 This function will receive a [SleepLog](https://github.com/namelivia/fitbit-http-php/wiki/Sleep-Logging#sleepLog) and will create a log entry for a sleep event.
