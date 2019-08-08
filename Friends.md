@@ -9,58 +9,30 @@ $friends = $fitbit->friends()->friends()->get();
 ```
 Example formatted JSON output:
 ```json
+
+
 {
-   "activities-heart":[
-      {
-         "dateTime":"2019-07-22",
-         "value":{
-            "customHeartRateZones":[
-
-            ],
-            "heartRateZones":[
-               {
-                  "caloriesOut":2040.86878,
-                  "max":94,
-                  "min":30,
-                  "minutes":1297,
-                  "name":"Out of Range"
-               },
-               {
-                  "caloriesOut":0,
-                  "max":220,
-                  "min":160,
-                  "minutes":0,
-                  "name":"Peak"
-               }
-            ],
-            "restingHeartRate":49
-         }
-      },
-      {
-         "dateTime":"2019-07-28",
-         "value":{
-            "customHeartRateZones":[
-
-            ],
-            "heartRateZones":[
-               {
-                  "caloriesOut":2279.51402,
-                  "max":94,
-                  "min":30,
-                  "minutes":1197,
-                  "name":"Out of Range"
-               },
-               {
-                  "caloriesOut":0,
-                  "max":220,
-                  "min":160,
-                  "minutes":0,
-                  "name":"Peak"
-               }
-            ],
-            "restingHeartRate":48
-         }
-      }
-   ]
+ "data": [
+   {
+     "type": "person",
+     "id": "1236K9",
+     "attributes": {
+       "avatar": "https://static0.fitbit.com/images/profile/defaultProfile_150.png",
+       "child": false,
+       "friend": true,
+       "name": "Nick"
+     }
+   },
+  {
+     "type": "person",
+     "id": "GGNJL9",
+     "attributes": {
+       "avatar": "https://static0.fitbit.com/images/profile/defaultProfile_150.png",
+       "child": false,
+       "friend": true,
+       "name": "Alan"
+     }
+   }
+ ]
 }
 ```
