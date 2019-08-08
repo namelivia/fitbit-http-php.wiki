@@ -133,24 +133,33 @@ Example formatted JSON output:
 ## Invite Friends
 [Invite Friends reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/friends/#invite-friend).
 
-These two functions create an invitation to become friends with the authorized user. A successful request returns a 201 status code and an empty response body.
+These two functions create an invitation to become friends with the authorized user. This function will always return an empty string.
 Invitations can be accepted or rejected via the Accept/Reject invitation functions described below.
 
 ### Invite by Id
+
+This function will get a user id as a string and will send an invitation that is created silently and can only be fetched through the Get Invitations endpoint.
 
 Example call:
 ```php
 $invited = $fitbit->friends()->friends()->inviteById('6Y4RCW');
 ```
 
+Example output:
+```json
+""
+```
+
 ### Invite by Email
+
+This function will get a email id as a string and will create an invitation email that will be sent to the specified recipient to be accepted or rejected later.
 
 Example call:
 ```php
 $invited = $fitbit->friends()->friends()->inviteById('foo@bar.com');
 ```
 
-Example formatted JSON output:
+Example output:
 ```json
-
+""
 ```
