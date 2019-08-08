@@ -37,8 +37,8 @@ Example formatted JSON output:
 
 ## Get Friends Leaderboard
 [Get Friends Leaderboard reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/friends/#get-friends-leaderboard).
-Gets the user's friends leaderboard in the format requested using units in the unit system which corresponds to the Accept-Language header provided.
 
+Gets the user's friends leaderboard.
 Authorized user (self) is also included in the response. Leaderboard has last seven (7) days worth of data (including data from the previous six days plus today's data in real time).
 
 Example call:
