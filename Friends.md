@@ -163,3 +163,82 @@ Example output:
 ```json
 ""
 ```
+## Get Friend Invitations
+[Get Friend Invitations on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/friends/#get-friend-invitations).
+
+This function will return a JSON encoded list with the a list of invitations to become friends.
+
+Example call:
+```php
+$invitations = $fitbit->friends()->friends()->getInvitations();
+```
+Example formatted JSON output:
+```json
+{
+ "data": [
+   {
+     "type": "inbox-invitation",
+     "id": "1550258161302",
+     "attributes": {
+       "dateTime": "2019-02-14T14:23:04.010",
+       "source": "PROFILE_INVITATION"
+     },
+     "relationships": {
+       "user": {
+         "data": {
+           "type": "person",
+           "id": "GGNJLD"
+         }
+       }
+     }
+   },
+   {
+     "type": "sent-invitation",
+     "id": "1550258161321",
+     "attributes": {
+       "dateTime": "2019-02-15T19:16:01.321",
+       "email": "notauser@mail.com",
+       "source": "PROFILE_INVITATION"
+     }
+   },
+   {
+     "type": "sent-invitation",
+     "id": "1550258161286",
+     "attributes": {
+       "dateTime": "2019-02-13T12:44:32.344",
+       "source": "PROFILE_INVITATION"
+     },
+     "relationships": {
+       "user": {
+         "data": {
+           "type": "person",
+           "id": "GGNJL7"
+         }
+       }
+     }
+   }
+ ],
+ "included": [
+   {
+     "type": "person",
+     "id": "GGNJLD",
+     "attributes": {
+       "avatar": "https://static0.fitbit.com/images/profile/defaultProfile_150.png",
+       "child": false,
+       "friend": false,
+       "name": "Alexandra"
+     }
+   },
+   {
+     "type": "person",
+     "id": "GGNJL7",
+     "attributes": {
+       "avatar": "https://static0.fitbit.com/images/profile/defaultProfile_150.png",
+       "child": false,
+       "friend": false,
+       "name": "Arnold"
+     }
+   }
+ ]
+}
+```
