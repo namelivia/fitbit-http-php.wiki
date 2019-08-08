@@ -132,6 +132,7 @@ Example formatted JSON output:
 ```
 ## Invite Friends
 [Invite Friends reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/friends/#invite-friend).
+
 These two functions create an invitation to become friends with the authorized user. A successful request returns a 201 status code and an empty response body.
 Invitations can be accepted or rejected via the Accept/Reject invitation functions described below.
 
