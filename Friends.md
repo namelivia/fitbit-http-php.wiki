@@ -136,13 +136,15 @@ Example formatted JSON output:
 These two functions create an invitation to become friends with the authorized user. A successful request returns a 201 status code and an empty response body.
 Invitations can be accepted or rejected via the Accept/Reject invitation functions described below.
 
-###Invite by Id
+### Invite by Id
+
 Example call:
 ```php
 $invited = $fitbit->friends()->friends()->inviteById('6Y4RCW');
 ```
 
-###Invite by Email
+### Invite by Email
+
 Example call:
 ```php
 $invited = $fitbit->friends()->friends()->inviteById('foo@bar.com');
