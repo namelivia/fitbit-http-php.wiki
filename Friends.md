@@ -242,3 +242,34 @@ Example formatted JSON output:
  ]
 }
 ```
+
+## Respond to Friend Invitation
+[Respond to Friend Invitation reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/friends/#respond-to-friend-invitation).
+
+These two functions will accept or reject a user invitation.
+
+### acceptInvitation
+
+This function given a user id string will accept the invitation sent by that user.
+
+Example call:
+```php
+$fitbit->friends()->friends()->acceptInvitation('6Y4RCW');
+```
+Example output:
+```json
+""
+```
+
+### rejectInvitation
+
+This function given a user id string will reject the invitation sent by that user.
+
+Example call:
+```php
+$fitbit->friends()->friends()->rejectInvitation('6Y4RCW');
+```
+Example output:
+```json
+""
+```
