@@ -9,8 +9,6 @@ $friends = $fitbit->friends()->friends()->get();
 ```
 Example formatted JSON output:
 ```json
-
-
 {
  "data": [
    {
