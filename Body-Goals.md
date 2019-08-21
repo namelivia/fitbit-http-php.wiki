@@ -5,19 +5,17 @@ This function will receive a [Goal Type](https://github.com/namelivia/fitbit-htt
 
 Example call:
 ```php
-$period = new \Namelivia\Fitbit\Activity\Goals\Period(\Namelivia\Fitbit\Activity\Goals\Period::DAILY);
-$goals = $fitbit->activities()->goals()->get($period);
+$goalType = new \Namelivia\Fitbit\Activity\Goals\Period(\Namelivia\Fitbit\Activity\Goals\Period::DAILY);
+$goals = $fitbit->body()->goals()->get($goalType);
 ```
 Example formatted JSON output:
 ```json
 {
-   "goals":{
-      "activeMinutes":30,
-      "caloriesOut":2000,
-      "distance":5,
-      "floors":3,
-      "steps":2000
-   }
+    "goal":{
+        "startDate": "2015-01-15",
+        "startWeight": "150";,
+        "weight": "140";
+    }
 }
 ```
 ## Update Activity Goals
