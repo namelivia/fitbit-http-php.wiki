@@ -21,7 +21,7 @@ Example formatted JSON output:
 ## Update Body Fat Goal
 [Update Body Fat Goal reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/body/#update-body-fat-goal).
 
-This function creates or updates the user's fat percentage goal receives an integer representing the percentage multiplied by 100, a value of 800 will set the percentage to 8%, a value of 1254 will set it to 12.55%, it will return the updated goa.
+This function receives an integer representing the percentage multiplied by 100, a value of 800 will set the percentage to 8%, a value of 1254 will set it to 12.55%, and will create or update the user's fat percentage goal, it will return the updated goal. 
 
 Example call:
 ```php
@@ -33,6 +33,27 @@ Example formatted JSON output:
   "goal":{
     "fat":12
   }
+}
+```
+
+## Update Weight Goal
+This function receives a [Weight Goal](https://github.com/namelivia/fitbit-http-php/wiki/Body-Goals#weightgoal) instance and will create or update the user's weight goal, it will return the updated goal.
+
+Example call:
+```php
+$goal = new \Namelivia\Fitbit\Body\Goals\WeightGoal(Carbon::now(), 6370, 6300);
+$updatedWeight = $fitbit->body()->goals()->updateWeight($goal);
+```
+Example formatted JSON output:
+```json
+{
+   "goal":{
+      "goalType":"LOSE",
+      "startDate":"2019-08-21",
+      "startWeight":63.7,
+      "weight":63,
+      "weightThreshold":0.05
+   }
 }
 ```
 
