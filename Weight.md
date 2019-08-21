@@ -13,6 +13,19 @@ $series = $fitbit->body()->weight()->getByPeriod($yesterday, $period);
 ```
 Example formatted JSON output:
 ```json
+{
+   "weight":[
+      {
+         "bmi":20.8,
+         "date":"2019-08-18",
+         "fat":12.399999618530273,
+         "logId":1566172799000,
+         "source":"API",
+         "time":"23:59:59",
+         "weight":63.7
+      }
+   ]
+}
 ```
 ### getByDateRange
 This function will receive two [Carbon](https://carbon.nesbot.com/) dates and will return a JSON encoded list with the data for body weight logs from the first provided date to the second provided day.
@@ -24,6 +37,64 @@ $range = $fitbit->body()->weight()->getByDateRange($oneMonth, $yesterday);
 ```
 Example formatted JSON output:
 ```json
+{
+   "weight":[
+      {
+         "bmi":21.06,
+         "date":"2019-07-24",
+         "fat":12.899999618530273,
+         "logId":1564012799000,
+         "source":"API",
+         "time":"23:59:59",
+         "weight":64.5
+      },
+      {
+         "bmi":20.9,
+         "date":"2019-07-29",
+         "fat":12.699999809265137,
+         "logId":1564444799000,
+         "source":"API",
+         "time":"23:59:59",
+         "weight":64
+      },
+      {
+         "bmi":20.64,
+         "date":"2019-08-01",
+         "fat":12.100000381469727,
+         "logId":1564703999000,
+         "source":"API",
+         "time":"23:59:59",
+         "weight":63.2
+      },
+      {
+         "bmi":21.06,
+         "date":"2019-08-05",
+         "fat":13,
+         "logId":1565049599000,
+         "source":"API",
+         "time":"23:59:59",
+         "weight":64.5
+      },
+      {
+         "bmi":20.83,
+         "date":"2019-08-08",
+         "fat":12.399999618530273,
+         "logId":1565308799000,
+         "source":"API",
+         "time":"23:59:59",
+         "weight":63.8
+      },
+      {
+         "bmi":20.8,
+         "date":"2019-08-18",
+         "fat":12.399999618530273,
+         "logId":1566172799000,
+         "source":"API",
+         "time":"23:59:59",
+         "weight":63.7
+      }
+   ]
+}
 ```
 ## Period
 A `Period` represents a valid period of time for querying series data.
