@@ -96,6 +96,20 @@ Example formatted JSON output:
    ]
 }
 ```
+## Delete Body Weight Log
+[Delete Body Weight Log reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/body/#delete-body-weight-log).
+
+This function takes an log id string and will remove the log with the given ID from a user's list of body weight logs. This function will always return an empty string.
+
+Example call:
+```php
+$fitbit->body()->fat()->remove("23225308363");
+```
+Example formatted output:
+```
+""
+```
+
 ## Period
 A `Period` represents a valid period of time for querying series data.
 
