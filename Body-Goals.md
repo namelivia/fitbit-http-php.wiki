@@ -1,7 +1,7 @@
 ## Get Body Goals
 [Get Body Goals reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/body/#get-body-goals).
 
-This function will receive a [Goal Type](https://github.com/namelivia/fitbit-http-php/wiki/Body-Goals#Goal-Type) instance and will return a JSON string containing a user's current goal for the type requested.
+This function will receive a [Goal Type](https://github.com/namelivia/fitbit-http-php/wiki/Body-Goals#goaltype) instance and will return a JSON string containing a user's current goal for the type requested.
 
 Example call:
 ```php
@@ -36,7 +36,7 @@ Example formatted JSON output:
 }
 ```
 
-## GoalType
+## Goal Type
 A goal type represents the type for the goals to be set, it can be *weight* or *fat*.
 To create a period instance either the `GoalType::WEIGHT` or `GoalType::FAT` constants must be passed to the constructor.
 Examples:
