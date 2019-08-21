@@ -1,7 +1,7 @@
 ## Get Body Goals
 [Get Body Goals reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/body/#get-body-goals).
 
-This function will receive a [Goal Type](https://github.com/namelivia/fitbit-http-php/wiki/Body-Goals#goaltype) instance and will return a JSON string containing a user's current goal for the type requested.
+This function will receive a [Goal Type](https://github.com/namelivia/fitbit-http-php/wiki/Body-Goals#goal-type) instance and will return a JSON string containing a user's current goal for the type requested.
 
 Example call:
 ```php
@@ -37,7 +37,7 @@ Example formatted JSON output:
 ```
 
 ## Update Weight Goal
-This function receives a [Weight Goal](https://github.com/namelivia/fitbit-http-php/wiki/Body-Goals#weightgoal) instance and will create or update the user's weight goal, it will return the updated goal.
+This function receives a [Weight Goal](https://github.com/namelivia/fitbit-http-php/wiki/Body-Goals#weight-goal) instance and will create or update the user's weight goal, it will return the updated goal.
 
 Example call:
 ```php
