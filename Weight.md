@@ -125,3 +125,11 @@ Possible values are:
 \Namelivia\Fitbit\Body\Period::ONE_YEAR
 \Namelivia\Fitbit\Body\Period::MAX_PERIOD
 ```
+
+## Log
+Represents a body weight measurement to be logged on the user's body weight log, the values passed to the constructor are `weight` and `dateTime`.
+Example:
+
+```php
+$newLog = new \Namelivia\Fitbit\Body\Weight\Log(6250, Carbon\Carbon::now();
+```
