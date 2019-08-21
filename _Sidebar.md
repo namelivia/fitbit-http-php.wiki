@@ -13,7 +13,10 @@
   </li>
   <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Body-&-Weight">Body & Weight</a>
     <ul>
+      <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Body-Goals">Body-Goals</a></li>
+      <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Fat">Fat</a></li>
       <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Body-Time-Series">Time Series</a></li>
+      <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Weight">Weight</a></li>
     </ul>
   </li>
   <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Devices">Devices</a></li>
