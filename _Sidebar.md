@@ -11,6 +11,11 @@
       <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Time-Series">Time Series</a></li>
     </ul>
   </li>
+  <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Body-&-Weight">Body & Weight</a>
+    <ul>
+      <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Body-Time-Series">Time Series</a></li>
+    </ul>
+  </li>
   <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Devices">Devices</a></li>
     <ul>
       <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Alarms">Alarms</a></li>
