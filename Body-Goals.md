@@ -1,11 +1,7 @@
-## Get Activity Goals
-[Get Activity Goals reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#get-activity-goals).
+## Get Body Goals
+[Get Body Goals reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/body/#get-body-goals).
 
-This function will receive a [Period](https://github.com/namelivia/fitbit-http-php/wiki/Activity-Goals#period) instance and will return a JSON string containing a user's current daily or weekly activity goals.
-Only the current goals are returned.
-Floors goal only returned for users who currently or have previously paired a Fitbit device with an altimeter.
-Calories out goal represents either dynamic daily target from the Premium trainer plan or manual calorie burn goal.
-The default daily goal values are 10 floors, 30 active minutes and calories out is user specific, which accounts for BMR.
+This function will receive a [Goal Type](https://github.com/namelivia/fitbit-http-php/wiki/Body-Goals#Goal-Type) instance and will return a JSON string containing a user's current goal for the type requested.
 
 Example call:
 ```php
