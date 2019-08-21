@@ -66,7 +66,7 @@ $fatGoal = new \Namelivia\Fitbit\Body\Goals\GoalType(\Namelivia\Fitbit\Body\Goal
 $weightGoal = new \Namelivia\Fitbit\Body\Goals\GoalType(\Namelivia\Fitbit\Body\Goals\GoalType::WEIGHT);
 ```
 
-## Goal
+## Weight Goal
 A goal represents a set of values to be set as goals for the user activity, the values are passed to the constructor are `Active Minutes`, `CaloriesOut`, `Distance`, `Floors`, `Steps` and are optional so their values can be `null`.
 
 Examples:
