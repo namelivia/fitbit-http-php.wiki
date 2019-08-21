@@ -36,13 +36,13 @@ Example formatted JSON output:
 }
 ```
 
-## Period
-A period represents the period for the goals to be set, it can be *daily* or *weekly*.
-To create a period instance either the `Period::DAILY` or `Period::WEEKLY` constants must be passed to the constructor.
+## GoalType
+A goal type represents the type for the goals to be set, it can be *weight* or *fat*.
+To create a period instance either the `GoalType::WEIGHT` or `GoalType::FAT` constants must be passed to the constructor.
 Examples:
 ```php
-$dailyPeriod = new \Namelivia\Fitbit\Activity\Goals\Period(\Namelivia\Fitbit\Activity\Goals\Period::DAILY);
-$weeklyPeriod = new \Namelivia\Fitbit\Activity\Goals\Period(\Namelivia\Fitbit\Activity\Goals\Period::WEEKLY);
+$fatGoal = new \Namelivia\Fitbit\Body\Goals\GoalType(\Namelivia\Fitbit\Body\Goals\GoalType::FAT);
+$weightGoal = new \Namelivia\Fitbit\Body\Goals\GoalType(\Namelivia\Fitbit\Body\Goals\GoalType::WEIGHT);
 ```
 
 ## Goal
