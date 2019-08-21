@@ -18,27 +18,21 @@ Example formatted JSON output:
     }
 }
 ```
-## Update Activity Goals
-[Update Activity Goals reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/activity/#update-activity-goals).
+## Update Body Fat Goal
+[Update Body Fat Goal reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/body/#update-body-fat-goal).
 
-This function will receive a [Goal](https://github.com/namelivia/fitbit-http-php/wiki/Activity-Goals#goal) and a [Period](https://github.com/namelivia/fitbit-http-php/wiki/Activity-Goals#period) instance and creates or updates a user's daily activity goals for that period, then it will return the goals a JSON string. If the Goal contains `null` values these will not be set.
+This function creates or updates the user's fat percentage goal receives an integer representing the percentage multiplied by 100, a value of 800 will set the percentage to 8%, a value of 1254 will set it to 12.55%, it will return the updated goa.
 
 Example call:
 ```php
-$period = new \Namelivia\Fitbit\Activity\Goals\Period(\Namelivia\Fitbit\Activity\Goals\Period::DAILY);
-$newGoal = new \Namelivia\Fitbit\Activity\Goals\Goal(30 2704, 805, 10, 8000);
-$updated = $fitbit->activities()->goals()->update($period, $newGoal);
+$updatedFatGoal = $fitbit->body()->goals()->updateFat(1200);
 ```
 Example formatted JSON output:
 ```json
 {
-   "goals":{
-      "activeMinutes":30,
-      "caloriesOut":2704,
-      "distance":8.05,
-      "floors":10,
-      "steps":8000
-   }
+  "goal":{
+    "fat":12
+  }
 }
 ```
 
