@@ -13,9 +13,18 @@ $series = $fitbit->body()->fat()->getByPeriod($yesterday, $period);
 ```
 Example formatted JSON output:
 ```json
+{
+   "fat":[
+      {
+         "date":"2019-08-18",
+         "fat":12.4,
+         "logId":1566172799000,
+         "source":"API",
+         "time":"23:59:59"
+      }
+   ]
+}
 ```
-
-
 ### getByDateRange
 This function will receive two [Carbon](https://carbon.nesbot.com/) dates and will return a JSON encoded list with the data for body fat logs from the first provided date to the second provided day.
 Example calls:
