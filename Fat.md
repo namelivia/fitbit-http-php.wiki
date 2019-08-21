@@ -35,6 +35,52 @@ $range = $fitbit->body()->fat()->getByDateRange($oneMonth, $yesterday);
 ```
 Example formatted JSON output:
 ```json
+{
+   "fat":[
+      {
+         "date":"2019-07-24",
+         "fat":12.9,
+         "logId":1564012799000,
+         "source":"API",
+         "time":"23:59:59"
+      },
+      {
+         "date":"2019-07-29",
+         "fat":12.7,
+         "logId":1564444799000,
+         "source":"API",
+         "time":"23:59:59"
+      },
+      {
+         "date":"2019-08-01",
+         "fat":12.1,
+         "logId":1564703999000,
+         "source":"API",
+         "time":"23:59:59"
+      },
+      {
+         "date":"2019-08-05",
+         "fat":13,
+         "logId":1565049599000,
+         "source":"API",
+         "time":"23:59:59"
+      },
+      {
+         "date":"2019-08-08",
+         "fat":12.4,
+         "logId":1565308799000,
+         "source":"API",
+         "time":"23:59:59"
+      },
+      {
+         "date":"2019-08-18",
+         "fat":12.4,
+         "logId":1566172799000,
+         "source":"API",
+         "time":"23:59:59"
+      }
+   ]
+}
 ```
 ## Period
 A `Period` represents a valid period of time for querying series data.
