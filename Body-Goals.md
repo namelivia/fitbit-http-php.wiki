@@ -67,11 +67,10 @@ $weightGoal = new \Namelivia\Fitbit\Body\Goals\GoalType(\Namelivia\Fitbit\Body\G
 ```
 
 ## Weight Goal
-A goal represents a set of values to be set as goals for the user activity, the values are passed to the constructor are `Active Minutes`, `CaloriesOut`, `Distance`, `Floors`, `Steps` and are optional so their values can be `null`.
+An `WeightGoal` represents a goal for the user's weight to be achieved, it is composed by the following values that are passed to the constructor `startDate`, `startWeight`, `weight`.  Weight values are integer representing the weight multiplied by 100, a value of 6000 will set the weight to 60, a value of 6012 will set it to 60.12.
 
-Examples:
+Example:
 
 ```php
-$goal = new \Namelivia\Fitbit\Activity\Goals\Goal(30, 2704, 805, 10, 8000);
-$goal = new \Namelivia\Fitbit\Activity\Goals\Goal(30, null, 805, null, null);
+$goal = new \Namelivia\Fitbit\Body\Goals\WeightGoal(Carbon\Carbon::now(), 6370, 6300);
 ```
