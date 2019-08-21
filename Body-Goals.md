@@ -13,8 +13,8 @@ Example formatted JSON output:
 {
     "goal":{
         "startDate": "2015-01-15",
-        "startWeight": "150";,
-        "weight": "140";
+        "startWeight": "150",
+        "weight": "140"
     }
 }
 ```
