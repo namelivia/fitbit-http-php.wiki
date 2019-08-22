@@ -82,6 +82,19 @@ Example formatted JSON output:
    ]
 }
 ```
+## Log Body Fat
+[Log Body Fat reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/body/#log-body-fat).
+
+This function will receive a [Log](https://github.com/namelivia/fitbit-http-php/wiki/Fat#log) instance and will create a log entry on the user's body fat logs.
+
+Example call:
+```php
+$newLog = new \Namelivia\Fitbit\Activity\Logs\ActivityLog(19010, Carbon\Carbon::now(), 200, null, '100', 'mile');
+$addedLog = $fitbit->activities()->logs()->add($newLog);
+```
+Example formatted JSON output:
+```json
+```
 ## Delete Body Fat Log
 [Delete Body Fat Log reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/body/#delete-body-fat-log).
 
