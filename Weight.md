@@ -116,7 +116,7 @@ This function takes an log id string and will remove the log with the given ID f
 
 Example call:
 ```php
-$fitbit->body()->fat()->remove("23225308363");
+$fitbit->body()->weight()->remove("23225308363");
 ```
 Example formatted output:
 ```
