@@ -144,5 +144,5 @@ Represents a body weight measurement to be logged on the user's body weight log,
 Example:
 
 ```php
-$newLog = new \Namelivia\Fitbit\Body\Weight\Log(6250, Carbon\Carbon::now();
+$newLog = new \Namelivia\Fitbit\Body\Weight\Log(6250, Carbon\Carbon::now());
 ```
