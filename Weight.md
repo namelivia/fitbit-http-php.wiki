@@ -96,6 +96,19 @@ Example formatted JSON output:
    ]
 }
 ```
+## Log Weight
+[Log Weight reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/body/#log-weight).
+
+This function will receive a [Log](https://github.com/namelivia/fitbit-http-php/wiki/Weight#log) instance and will create a log entry on the user's body weight logs.
+
+Example call:
+```php
+$newLog = new \Namelivia\Fitbit\Activity\Logs\ActivityLog(19010, Carbon\Carbon::now(), 200, null, '100', 'mile');
+$addedLog = $fitbit->activities()->logs()->add($newLog);
+```
+Example formatted JSON output:
+```json
+```
 ## Delete Body Weight Log
 [Delete Body Weight Log reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/body/#delete-body-weight-log).
 
