@@ -103,11 +103,21 @@ This function will receive a [Log](https://github.com/namelivia/fitbit-http-php/
 
 Example call:
 ```php
-$newLog = new \Namelivia\Fitbit\Activity\Logs\ActivityLog(19010, Carbon\Carbon::now(), 200, null, '100', 'mile');
-$addedLog = $fitbit->activities()->logs()->add($newLog);
+$newLog = new \Namelivia\Fitbit\Body\Weight\Log(6250, Carbon\Carbon::now());
+$addedLog = $fitbit->body()->weight()->add($newLog);
 ```
 Example formatted JSON output:
 ```json
+{
+   "weightLog":{
+      "bmi":20.41,
+      "date":"2019-08-22",
+      "logId":1566462457000,
+      "source":"api",
+      "time":"08:27:37",
+      "weight":62.5
+   }
+}
 ```
 ## Delete Body Weight Log
 [Delete Body Weight Log reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/body/#delete-body-weight-log).
