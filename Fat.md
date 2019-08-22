@@ -129,5 +129,5 @@ Represents a body fat measurement to be logged on the user's body fat log, the v
 Example:
 
 ```php
-$newLog = new \Namelivia\Fitbit\Body\Fat\Log(1250, Carbon\Carbon::now();
+$newLog = new \Namelivia\Fitbit\Body\Fat\Log(1250, Carbon\Carbon::now());
 ```
