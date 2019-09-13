@@ -5,6 +5,7 @@ Check the sections on the menu on the right or select one of the sections from t
 - [Body & Weight](https://github.com/namelivia/fitbit-http-php/wiki/Body-&-Weight)
 - [Devices](https://github.com/namelivia/fitbit-http-php/wiki/Devices)
 - [Friends](https://github.com/namelivia/fitbit-http-php/wiki/Friends)
+- [Food and Water](https://github.com/namelivia/fitbit-http-php/wiki/Food-and-Water)
 - [Heart Rate](https://github.com/namelivia/fitbit-http-php/wiki/Heart-Rate)
 - [Sleep](https://github.com/namelivia/fitbit-http-php/wiki/Sleep)
 - [User](https://github.com/namelivia/fitbit-http-php/wiki/User)
