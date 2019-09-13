@@ -26,6 +26,7 @@
     </ul>
   </li>
   <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Friends">Friends</a></li>
+  <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Food-and-Water">Food and Water</a></li>
   <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Heart-Rate">Heart Rate</a></li>
   <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Sleep">Sleep</a></li>
     <ul>
