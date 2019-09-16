@@ -1,7 +1,7 @@
 Food & Water Logs operations are grouped in the following categories:
 
 <ul>
-  <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Foods>Foods</a></li>
+  <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Foods">Foods</a></li>
   <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Food-Favorites">Food Favorites</a></li>
   <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Food-Goals">Food Goals</a></li>
   <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs">Food Logs</a></li>
