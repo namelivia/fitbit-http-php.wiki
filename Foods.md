@@ -475,3 +475,10 @@ new \Namelivia\Fitbit\Food\Foods\Food(
   'This is just a test food'
 );
 ```
+## FromType
+A `FormType` represents the valid form types a custom food can have. There are just two types of them.
+Possible values are:
+```php
+\Namelivia\Fitbit\Food\Foods\FormType::DRY
+\Namelivia\Fitbit\Food\Foods\FormType::LIQUID
+```
