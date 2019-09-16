@@ -461,7 +461,7 @@ Example formatted JSON output:
 }
 ```
 ## Food
-A `Food` represents a custom user added Food the values passed to the constructor are `name`, `defaultFoodMeasurementUnitId`, `defaultServingSize` and `calories`. `formType` and `description` are optional so their values can be `null`. `formType` is an instance of [FormType](https://github.com/namelivia/fitbit-http-php/wiki/Foods#formType).
+A `Food` represents a custom user added Food the values passed to the constructor are `name`, `defaultFoodMeasurementUnitId`, `defaultServingSize` and `calories`. `formType` and `description` are optional so their values can be `null`. `formType` is an instance of [FormType](https://github.com/namelivia/fitbit-http-php/wiki/Foods#formtype).
 
 Example:
 
@@ -475,7 +475,7 @@ new \Namelivia\Fitbit\Food\Foods\Food(
   'This is just a test food'
 );
 ```
-## FromType
+## FormType
 A `FormType` represents the valid form types a custom food can have. There are just two types of them.
 Possible values are:
 ```php
