@@ -20,8 +20,8 @@ Example formatted JSON output:
    }
 }
 ```
-## Update Food Goals
-[Update Food Goals reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#update-food-goal).
+## Update Food Goal
+[Update Food Goal reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#update-food-goal).
 
 Description.
 
