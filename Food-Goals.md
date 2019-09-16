@@ -23,7 +23,7 @@ Example formatted JSON output:
 ## Update Food Goal
 [Update Food Goal reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#update-food-goal).
 
-Description.
+This function gets an implementation of FoodGoal that can be either an [IntensityGoal]() or a [CaloriesGoal]() .
 
 Example call:
 ```php
@@ -46,3 +46,6 @@ Example formatted JSON output:
    }
 }
 ```
+## Intensity Goal
+
+## Calories Goal
