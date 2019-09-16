@@ -1,0 +1,122 @@
+## Get Locales
+[Get Locales reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#get-food-locales).
+
+This function will return the food locales that the user may choose to search, log, and create food in.
+
+Example call:
+```php
+$fitbit->food()->foods()->getLocales();
+```
+Example formatted JSON output:
+```json
+[
+   {
+      "barcode":true,
+      "imageUpload":true,
+      "label":"United States",
+      "value":"en_US"
+   },
+   {
+      "barcode":true,
+      "imageUpload":false,
+      "label":"United Kingdom",
+      "value":"en_GB"
+   },
+   {
+      "barcode":true,
+      "imageUpload":false,
+      "label":"Deutschland",
+      "value":"de_DE"
+   },
+   {
+      "barcode":true,
+      "imageUpload":false,
+      "label":"España",
+      "value":"es_ES"
+   },
+   {
+      "barcode":true,
+      "imageUpload":false,
+      "label":"France",
+      "value":"fr_FR"
+   },
+   {
+      "barcode":true,
+      "imageUpload":false,
+      "label":"中国",
+      "value":"zh_CN"
+   },
+   {
+      "barcode":false,
+      "imageUpload":false,
+      "label":"台灣",
+      "value":"zh_TW"
+   },
+   {
+      "barcode":false,
+      "imageUpload":false,
+      "label":"日本",
+      "value":"ja_JP"
+   },
+   {
+      "barcode":true,
+      "imageUpload":false,
+      "label":"Australia",
+      "value":"en_AU"
+   },
+   {
+      "barcode":true,
+      "imageUpload":false,
+      "label":"Canada",
+      "value":"en_CA"
+   },
+   {
+      "barcode":true,
+      "imageUpload":false,
+      "label":"Italia",
+      "value":"it_IT"
+   },
+   {
+      "barcode":true,
+      "imageUpload":false,
+      "label":"한국",
+      "value":"ko_KR"
+   },
+   {
+      "barcode":true,
+      "imageUpload":false,
+      "label":"México",
+      "value":"es_MX"
+   },
+   {
+      "barcode":true,
+      "imageUpload":false,
+      "label":"India",
+      "value":"en_IN"
+   },
+   {
+      "barcode":true,
+      "imageUpload":false,
+      "label":"Singapore",
+      "value":"en_SG"
+   },
+   {
+      "barcode":true,
+      "imageUpload":false,
+      "label":"Philippines",
+      "value":"en_PH"
+   },
+   {
+      "barcode":false,
+      "imageUpload":false,
+      "label":"Ireland",
+      "value":"en_IE"
+   },
+   {
+      "barcode":true,
+      "imageUpload":false,
+      "label":"Canada (Français)",
+      "value":"fr_CA"
+   }
+]
+```
