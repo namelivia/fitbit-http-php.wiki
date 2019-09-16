@@ -115,7 +115,6 @@ Example call:
 $fitbit->food()->foods()->recent();
 ```
 Example formatted JSON output:
-> array abbreviated, just including the first and last elements.
 ```json[
    {
       "accessLevel":"PRIVATE",
@@ -178,6 +177,7 @@ Example call:
 $fitbit->food()->foods()->frequent();
 ```
 Example formatted JSON output:
+```
 [
    {
       "accessLevel":"PRIVATE",
