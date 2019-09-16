@@ -460,3 +460,18 @@ Example formatted JSON output:
    }
 }
 ```
+## Food
+A `Food` represents ... the values passed to the constructor are `name`, `defaultFoodMeasurementUnitId`, `defaultServingSize` and `calories`. `formType` and `description` are optional so their values can be `null`.
+
+Example:
+
+```php
+new \Namelivia\Fitbit\Food\Foods\Food(
+  'testFood',
+  '123',
+  '1',
+  2500,
+  new \Namelivia\Fitbit\Food\Foods\FormType(\Namelivia\Fitbit\Food\Foods\FormType::DRY),
+  'This is just a test food'
+);
+```
