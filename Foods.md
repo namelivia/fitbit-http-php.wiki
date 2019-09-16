@@ -378,7 +378,7 @@ Example formatted JSON output:
 ## Create Food
 [Create Food reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#create-food).
 
-This function recieves an instance of Food, creates a new private food for a user and returns a response in the format requested.
+This function recieves an instance of [Food](https://github.com/namelivia/fitbit-http-php/wiki/Foods#food), creates a new private food for a user and returns a response in the format requested.
 
 Example call:
 ```php
