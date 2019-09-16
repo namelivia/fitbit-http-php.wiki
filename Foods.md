@@ -178,7 +178,7 @@ Example call:
 $fitbit->food()->foods()->frequent();
 ```
 Example formatted JSON output:
-```
+```json
 [
    {
       "accessLevel":"PRIVATE",
