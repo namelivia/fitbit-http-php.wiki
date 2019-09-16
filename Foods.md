@@ -460,6 +460,19 @@ Example formatted JSON output:
    }
 }
 ```
+## Delete Food
+[Delete Food reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#delete-custom-food).
+
+This function receives a custom food id and deletes it for a user and returns an empty string.
+
+Example call:
+```php
+$fitbit->food()->foods()->remove('759447733');
+```
+Example output:
+```
+""
+```
 ## Food
 A `Food` represents a custom user added Food the values passed to the constructor are `name`, `defaultFoodMeasurementUnitId`, `defaultServingSize` and `calories`. `formType` and `description` are optional so their values can be `null`. `formType` is an instance of [FormType](https://github.com/namelivia/fitbit-http-php/wiki/Foods#formtype).
 
