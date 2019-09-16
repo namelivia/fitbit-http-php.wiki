@@ -106,3 +106,146 @@ Example formatted JSON output:
    ]
 }
 ```
+## Get Food
+[Get Food reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#get-food).
+
+This function recieves a string value and returns the details of a specific food in the Fitbit food database or a private food the authorized user has entered in the format requested.
+
+Example call:
+```php
+$fitbit->food()->foods()->get('536870130');
+```
+Example formatted JSON output:
+```json
+{
+   "food":{
+      "accessLevel":"PUBLIC",
+      "brand":"Don simon",
+      "calories":22,
+      "defaultServingSize":1,
+      "defaultUnit":{
+         "id":16053,
+         "name":"porción",
+         "plural":"porción"
+      },
+      "foodId":536870130,
+      "isGeneric":false,
+      "locale":"es_ES",
+      "name":"Zumo de Mango y Manzana",
+      "servings":[
+         {
+            "multiplier":1,
+            "servingSize":1,
+            "unit":{
+               "id":16053,
+               "name":"porción",
+               "plural":"porción"
+            },
+            "unitId":16053
+         },
+         {
+            "multiplier":1,
+            "servingSize":100,
+            "unit":{
+               "id":209,
+               "name":"ml",
+               "plural":"ml"
+            },
+            "unitId":209
+         },
+         {
+            "multiplier":10,
+            "servingSize":1,
+            "unit":{
+               "id":189,
+               "name":"litro",
+               "plural":"litros"
+            },
+            "unitId":189
+         },
+         {
+            "multiplier":0.29573529958724976,
+            "servingSize":1,
+            "unit":{
+               "id":128,
+               "name":"fl oz",
+               "plural":"fl oz"
+            },
+            "unitId":128
+         },
+         {
+            "multiplier":0.049289215356111526,
+            "servingSize":1,
+            "unit":{
+               "id":364,
+               "name":"cucharadita",
+               "plural":"cucharaditas"
+            },
+            "unitId":364
+         },
+         {
+            "multiplier":0.14786764979362488,
+            "servingSize":1,
+            "unit":{
+               "id":349,
+               "name":"cuch. sop.",
+               "plural":"cuch. sop."
+            },
+            "unitId":349
+         },
+         {
+            "multiplier":2.365882396697998,
+            "servingSize":1,
+            "unit":{
+               "id":91,
+               "name":"taza",
+               "plural":"tazas"
+            },
+            "unitId":91
+         },
+         {
+            "multiplier":4.731764793395996,
+            "servingSize":1,
+            "unit":{
+               "id":256,
+               "name":"pinta",
+               "plural":"pintas"
+            },
+            "unitId":256
+         },
+         {
+            "multiplier":9.463529586791992,
+            "servingSize":1,
+            "unit":{
+               "id":279,
+               "name":"cuarto de galón",
+               "plural":"cuartos de galón"
+            },
+            "unitId":279
+         },
+         {
+            "multiplier":0.10000000149011612,
+            "servingSize":1,
+            "unit":{
+               "id":401,
+               "name":"cl",
+               "plural":"cl"
+            },
+            "unitId":401
+         }
+      ],
+      "units":[
+         16053,
+         209,
+         189,
+         128,
+         364,
+         349,
+         91,
+         256,
+         279,
+         401
+      ]
+   }
+}
+```
