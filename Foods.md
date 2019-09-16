@@ -375,3 +375,30 @@ Example formatted JSON output:
    }
 }
 ```
+## Create Food
+[Create Food reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#create-food).
+
+This function returns the food locales that the user may choose to search, log, and create food in.
+
+Example call:
+```php
+$fitbit->food()->foods()->getLocales();
+```
+Example formatted JSON output:
+> array abbreviated, just including the first and last elements.
+```json
+[
+   {
+      "barcode":true,
+      "imageUpload":true,
+      "label":"United States",
+      "value":"en_US"
+   },
+   {
+      "barcode":true,
+      "imageUpload":false,
+      "label":"Canada (Français)",
+      "value":"fr_CA"
+   }
+]
+```
