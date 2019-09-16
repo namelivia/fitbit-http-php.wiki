@@ -10,65 +10,57 @@ Example call:
 Example formatted JSON output:
 ```json
 [
-    {
-        "accessLevel":"PRIVATE",
-        "brand":"Philadelphia Brand",
-        "calories":60,
-        "defaultServingSize":2,
-        "defaultUnit":{"id":349,"name":"tbsp","plural":"tbsp"},
-        "foodId":12323,
-        "name":"Cream Cheese, Ranch, Whipped",
-        "servings":[
-            {
-                "multiplier":1,
-                "servingSize":2,
-                "unitId":349
-                "unit":{"id":349,"name":"tbsp","plural":"tbsp"},
-            },
-            {
-                "multiplier":1,
-                "servingSize":0.7400000095367432,
-                "unitId":226
-            }
-        ],
-        "units":[349,364,226,180,147,389],
-        "nutritionalValues":
-                {
-                    "biotin":0,
-                    "calcium":0,
-                    "calories":60,
-                    "caloriesFromFat":52,
-                    "cholesterol":15,
-                    "copper":0,
-                    "dietaryFiber":0,
-                    "folicAcid":0,
-                    "iodine":0,
-                    "iron":0,
-                    "magnesium":0,
-                    "niacin":0,
-                    "pantothenicAcid":0,
-                    "phosphorus":0,
-                    "potassium":0,
-                    "protein":1,
-                    "riboflavin":0,
-                    "saturatedFat":3.5,
-                    "sodium":150,
-                    "sugars":1,
-                    "thiamin":0,
-                    "totalCarbohydrate":1,
-                    "totalFat":6,
-                    "transFat":0,
-                    "vitaminA":300,
-                    "vitaminB12":0,
-                    "vitaminB6":0,
-                    "vitaminC":0,
-                    "vitaminD":0,
-                    "vitaminE":0,
-                    "zinc":0
-                }
-    }
+   {
+      "accessLevel":"PRIVATE",
+      "amount":1,
+      "brand":"",
+      "calories":59,
+      "foodId":25868,
+      "mealTypeId":7,
+      "name":"Papaya, Raw",
+      "unit":{
+         "id":319,
+         "name":"small",
+         "plural":"smalls"
+      },
+      "units":[
+         319,
+         204,
+         179,
+         91,
+         256,
+         279,
+         226,
+         180,
+         147,
+         389
+      ]
+   },
+   {
+      "accessLevel":"PUBLIC",
+      "amount":1,
+      "brand":"",
+      "calories":154,
+      "foodId":1182,
+      "mealTypeId":7,
+      "locale":"en_US",
+      "name":"Yogurt, Lowfat",
+      "unit":{
+         "id":91,
+         "name":"cup",
+         "plural":"cups"
+      },
+      "units":[
+         91,
+         256,
+         279,
+         226,
+         180,
+         147,
+         389
+      ]
+   }
 ]
-
 ```
 ## Add Favorite Food
 [Add Favorite Food reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#add-favorite-food).
