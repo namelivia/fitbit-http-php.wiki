@@ -1,5 +1,5 @@
 ## Get Favorite Foods
-[Get Favorite Activities reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#get-favorite-foods).
+[Get Favorite Foods reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#get-favorite-foods).
 
 This function will return  list of a user's favorite foods in the format requested as a JSON string.
 
