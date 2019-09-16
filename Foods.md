@@ -115,7 +115,8 @@ Example call:
 $fitbit->food()->foods()->recent();
 ```
 Example formatted JSON output:
-```json[
+```json
+[
    {
       "accessLevel":"PRIVATE",
       "amount":1,
