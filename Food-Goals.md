@@ -65,3 +65,14 @@ Example:
 ```php
 new \Namelivia\Fitbit\Food\Foods\CaloriesGoal(2500, true);
 ```
+
+## Intensity
+An `Intensity` represents a valid intensity level to be set for the food plan goal.
+Possible values are:
+```php
+\Namelivia\Fitbit\Food\Foods\Intensity::MAINTENANCE
+\Namelivia\Fitbit\Food\Foods\Intensity::EASIER
+\Namelivia\Fitbit\Food\Foods\Intensity::MEDIUM
+\Namelivia\Fitbit\Food\Foods\Intensity::KINDAHARD
+\Namelivia\Fitbit\Food\Foods\Intensity::HARDER
+```
