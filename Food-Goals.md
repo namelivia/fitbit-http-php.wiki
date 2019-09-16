@@ -47,5 +47,21 @@ Example formatted JSON output:
 }
 ```
 ## Intensity Goal
+An `IntensityGoal` represents a food plan intensity goal, `intensity` and `personalized` values are required. `intensity` is an instance of [Intensity](https://github.com/namelivia/fitbit-http-php/wiki/Food-Goals#intensity)
 
+Example:
+
+```php
+new \Namelivia\Fitbit\Food\Foods\IntensityGoal(
+  new \Namelivia\Fitbit\Food\Foods\Intensity(\Namelivia\Fitbit\Food\Foods\Intensity::KINDAHARD),
+  true
+);
+```
 ## Calories Goal
+An `CaloriesGoal` represents a food plan calories goal, `calories` and `personalized` values are required.
+
+Example:
+
+```php
+new \Namelivia\Fitbit\Food\Foods\CaloriesGoal(2500, true);
+```
