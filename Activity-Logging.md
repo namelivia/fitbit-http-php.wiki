@@ -300,7 +300,7 @@ $newLog = new \Namelivia\Fitbit\Activity\Logs\ActivityLog(19010, Carbon\Carbon::
 ```
 
 ## CustomActivityLog
-A `CustomActivityLog` represents an unlisted activity on the Fitbit's activity tree but defined by the user to be logged on the user activity log, the values passed to the constructor are `activityName`, `startDateTime`, `durationMillis`, `manualCallores`, `distance` and `distanceUnit`. `distance`, `distanceUnit` are optional so their values can be `null`.
+A `CustomActivityLog` represents an unlisted activity on the Fitbit's activity tree but defined by the user to be logged on the user activity log, the values passed to the constructor are `activityName`, `startDateTime`, `durationMillis`, `manualCalories`, `distance` and `distanceUnit`. `distance`, `distanceUnit` are optional so their values can be `null`.
 
 Example:
 
