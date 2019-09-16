@@ -378,27 +378,85 @@ Example formatted JSON output:
 ## Create Food
 [Create Food reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#create-food).
 
-This function returns the food locales that the user may choose to search, log, and create food in.
+This function recieves an instance of Food, creates a new private food for a user and returns a response in the format requested.
 
 Example call:
 ```php
-$fitbit->food()->foods()->getLocales();
+$newFood = new \Namelivia\Fitbit\Food\Foods\Food(
+  'testFood',
+  '123',
+  '1',
+  2500,
+  new \Namelivia\Fitbit\Food\Foods\FormType(\Namelivia\Fitbit\Food\Foods\FormType::DRY),
+  'This is just a test food'
+);
+$fitbit->food()->foods()->create($newFood);
 ```
 Example formatted JSON output:
-> array abbreviated, just including the first and last elements.
 ```json
-[
-   {
-      "barcode":true,
-      "imageUpload":true,
-      "label":"United States",
-      "value":"en_US"
-   },
-   {
-      "barcode":true,
-      "imageUpload":false,
-      "label":"Canada (Français)",
-      "value":"fr_CA"
+{
+   "food":{
+      "accessLevel":"PRIVATE",
+      "brand":"",
+      "calories":2500,
+      "creatorEncodedId":"6Y4RCW",
+      "defaultServingSize":1,
+      "defaultUnit":{
+         "id":123,
+         "name":"fan-fillet",
+         "plural":"fan-fillets"
+      },
+      "foodId":759447733,
+      "isGeneric":false,
+      "name":"testFood",
+      "nutritionalValues":{
+         "biotin":0,
+         "calcium":0,
+         "calories":2500,
+         "caloriesFromFat":0,
+         "cholesterol":0,
+         "copper":0,
+         "dietaryFiber":0,
+         "folicAcid":0,
+         "iodine":0,
+         "iron":0,
+         "magnesium":0,
+         "niacin":0,
+         "pantothenicAcid":0,
+         "phosphorus":0,
+         "potassium":0,
+         "protein":0,
+         "riboflavin":0,
+         "saturatedFat":0,
+         "sodium":0,
+         "sugars":0,
+         "thiamin":0,
+         "totalCarbohydrate":0,
+         "totalFat":0,
+         "transFat":0,
+         "vitaminA":0,
+         "vitaminB12":0,
+         "vitaminB6":0,
+         "vitaminC":0,
+         "vitaminD":0,
+         "vitaminE":0,
+         "zinc":0
+      },
+      "servings":[
+         {
+            "multiplier":1,
+            "servingSize":1,
+            "unit":{
+               "id":123,
+               "name":"fan-fillet",
+               "plural":"fan-fillets"
+            },
+            "unitId":123
+         }
+      ],
+      "units":[
+         123
+      ]
    }
-]
+}
 ```
