@@ -1,7 +1,7 @@
 ## Get Food Goals
 [Get Food Goals reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#get-food-goals).
 
-This function returns a user's current daily calorie consumption goal and/or food Plan in the format requested..
+This function returns a user's current daily calorie consumption goal and/or food Plan in the format requested.
 
 Example call:
 ```php
