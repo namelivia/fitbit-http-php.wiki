@@ -106,6 +106,131 @@ Example formatted JSON output:
    ]
 }
 ```
+## Get Recent Foods
+[Get Recent Foods reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#get-recent-foods).
+
+This function returns the a list of a user's recent foods in the format requested. A recent food provides a quick way to log the food.
+Example call:
+```php
+$fitbit->food()->foods()->recent();
+```
+Example formatted JSON output:
+> array abbreviated, just including the first and last elements.
+```json[
+   {
+      "accessLevel":"PRIVATE",
+      "amount":1,
+      "brand":"",
+      "calories":59,
+      "foodId":25868,
+      "mealTypeId":7,
+      "name":"Papaya, Raw",
+      "unit":{
+         "id":319,
+         "name":"small",
+         "plural":"smalls"
+      },
+      "units":[
+         319,
+         204,
+         179,
+         91,
+         256,
+         279,
+         226,
+         180,
+         147,
+         389
+      ]
+   },
+   {
+      "accessLevel":"PUBLIC",
+      "amount":1,
+      "brand":"",
+      "calories":154,
+      "foodId":1182,
+      "mealTypeId":7,
+      "locale":"en_US",
+      "name":"Yogurt, Lowfat",
+      "unit":{
+         "id":91,
+         "name":"cup",
+         "plural":"cups"
+      },
+      "units":[
+         91,
+         256,
+         279,
+         226,
+         180,
+         147,
+         389
+      ]
+   }
+]
+```
+## Get Frequent Foods
+[Get Recent Foods reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#get-recent-foods).
+
+This function returns a list of a user's frequent foods in the format requested. A frequent food in the list provides a quick way to log the food.
+Example call:
+```php
+$fitbit->food()->foods()->frequent();
+```
+Example formatted JSON output:
+[
+   {
+      "accessLevel":"PRIVATE",
+      "amount":1,
+      "brand":"",
+      "calories":59,
+      "foodId":25868,
+      "mealTypeId":7,
+      "name":"Papaya, Raw",
+      "unit":{
+         "id":319,
+         "name":"small",
+         "plural":"smalls"
+      },
+      "units":[
+         319,
+         204,
+         179,
+         91,
+         256,
+         279,
+         226,
+         180,
+         147,
+         389
+      ]
+   },
+   {
+      "accessLevel":"PUBLIC",
+      "amount":1,
+      "brand":"",
+      "calories":154,
+      "foodId":1182,
+      "mealTypeId":7,
+      "locale":"en_US",
+      "name":"Yogurt, Lowfat",
+      "unit":{
+         "id":91,
+         "name":"cup",
+         "plural":"cups"
+      },
+      "units":[
+         91,
+         256,
+         279,
+         226,
+         180,
+         147,
+         389
+      ]
+   }
+]
+```
 ## Get Food
 [Get Food reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#get-food).
 
