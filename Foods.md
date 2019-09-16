@@ -1,7 +1,7 @@
 ## Get Locales
 [Get Locales reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#get-food-locales).
 
-This function will return the food locales that the user may choose to search, log, and create food in.
+This function returns the food locales that the user may choose to search, log, and create food in.
 
 Example call:
 ```php
@@ -28,7 +28,7 @@ Example formatted JSON output:
 ## Get Units
 [Get Units reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#get-food-units).
 
-This function will  returns a list of all valid Fitbit food units in the format requested.
+This function returns a list of all valid Fitbit food units in the format requested.
 
 Example call:
 ```php
