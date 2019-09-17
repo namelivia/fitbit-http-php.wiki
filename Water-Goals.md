@@ -19,7 +19,7 @@ Example formatted JSON output:
 ## Update Water Goal
 [Update Water Goal reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#update-water-goal).
 
-This function gets an implementation of [WaterGoal](https://dev.fitbit.com/build/reference/web-api/food-logging/#update-water-goal), updates or creates a user's water consumption goal, and returns a response in the format requested.
+This function gets an implementation of [WaterGoal](https://github.com/namelivia/fitbit-http-php/wiki/Water-Goals#water-goal), updates or creates a user's water consumption goal, and returns a response in the format requested.
 
 Example call:
 ```php
