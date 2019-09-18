@@ -29,22 +29,75 @@ Example formatted JSON output:
 ## Log Food
 [Log Food reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#approaches-to-logging-food).
 
-This function gets a [Log](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#log) instance and creates a food log entry on the users food log records.
+This function gets an implementation of a food Log can can be either a [PublicFood](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#log) or a [Private Food]() instance and creates a food log entry on the users food log records.
 
 Example call:
 ```php
-$newLog = new Namelivia\Fitbit\Food\Log(
-  Carbon\Carbon::now(),
-  12
+$publicLog = new \Namelivia\Fitbit\Food\Foods\PublicFoodLog(
+  $foodId,
+  new \Namelivia\Fitbit\Food\Foods\MealType(\Namelivia\Fitbit\Food\Foods\MealType::LUNCH),
+  $unitId,
+  200,
+  Carbon\Carbon::today(),
+  false,
+  2000
 );
-$fitbit->food()->logs()->add($newLog);
+$fitbit->food()->logs()->add($publicLog);
 ```
 Example formatted JSON output:
 ```json
 {
-   "waterLog":{
-      "amount":1.2000000476837158,
-      "logId":6614459529
+   "foodDay":{
+      "date":"2019-09-18",
+      "summary":{
+         "calories":44,
+         "carbs":10.8,
+         "fat":0,
+         "fiber":0.2,
+         "protein":0.4,
+         "sodium":20,
+         "water":2.4000000953674316
+      }
+   },
+   "foodLog":{
+      "isFavorite":false,
+      "logDate":"2019-09-18",
+      "logId":19248009524,
+      "loggedFood":{
+         "accessLevel":"PUBLIC",
+         "amount":2,
+         "brand":"Don simon",
+         "calories":44,
+         "foodId":536870130,
+         "locale":"es_ES",
+         "mealTypeId":3,
+         "name":"Zumo de Mango y Manzana",
+         "unit":{
+            "id":16053,
+            "name":"porción",
+            "plural":"porción"
+         },
+         "units":[
+            16053,
+            209,
+            189,
+            128,
+            364,
+            349,
+            91,
+            256,
+            279,
+            401
+         ]
+      },
+      "nutritionalValues":{
+         "calories":44,
+         "carbs":10.8,
+         "fat":0,
+         "fiber":0.2,
+         "protein":0.4,
+         "sodium":20
+      }
    }
 }
 ```
