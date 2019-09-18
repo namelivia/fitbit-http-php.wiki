@@ -139,7 +139,7 @@ Example formatted JSON output:
 ```
 
 ## PublicFoodLog
-A `PublicFoodLog` represents the consumption log of a public food type stored on Fitbit's foot database. The values passed to the constructor are `foodId`, `mealType`,`unitId`, `amount` and `date`, `amount` optionally `favorite` and `calories` values can be passed as well. `mealType` has to be an instance of [MealType]()
+A `PublicFoodLog` represents the consumption log of a public food type stored on Fitbit's foot database. The values passed to the constructor are `foodId`, `mealType`,`unitId`, `amount` and `date`, `amount` optionally `favorite` and `calories` values can be passed as well. `mealType` has to be an instance of [MealType](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#mealtype)
 
 Example:
 
