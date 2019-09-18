@@ -33,6 +33,7 @@
       <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Food-Goals">Food Goals</a></li>
       <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs">Food Logs</a></li>
       <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Meals">Meals</a></li>
+      <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Nutritional-Values">Nutritional Values</a></li>
       <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Food-Time-Series">Time Series</a></li>
       <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Water-Goals">Water Goals</a></li>
       <li><a href="https://github.com/namelivia/fitbit-http-php/wiki/Water-Logs">Water Logs</a></li>
