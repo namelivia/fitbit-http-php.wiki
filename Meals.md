@@ -57,9 +57,9 @@ This function creates a meal with the given food.
 Example call:
 ```php
 $newMeal = (new \Namelivia\Fitbit\Food\Meals\Meal('myMeal', 'This is a test meal'))->addFood(
-  new \Namelivia\Fitbit\Food\Meals\MealFood($foodId, $unitId, 210)
+  new \Namelivia\Fitbit\Food\Meals\MealFood('536870130', '16053', 210)
 );
-$meal = $fitbit->food()->meals()->create($newMeal);
+= $fitbit->food()->meals()->create($newMeal);
 ```
 Example formatted JSON output:
 ```json
