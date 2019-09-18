@@ -43,6 +43,20 @@ Example formatted JSON output:
 }
 ```
 
+## Delete Water Log
+[Delete Water Log reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#delete-water-log).
+
+This function gets the water log id and deletes the log entry from the users water log records.
+
+Example call:
+```php
+$fitbit->food()->waterLogs()->remove('6613588938');
+```
+Example formatted JSON output:
+```json
+""
+```
+
 ## Log
 
 ## Unit
