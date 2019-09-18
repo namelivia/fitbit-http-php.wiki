@@ -474,7 +474,7 @@ Example output:
 ""
 ```
 ## Food
-A `Food` represents a custom user added Food the values passed to the constructor are `name`, `defaultFoodMeasurementUnitId`, `defaultServingSize` and `calories`. `formType` and `description` are optional so their values can be `null`. `formType` is an instance of [FormType](https://github.com/namelivia/fitbit-http-php/wiki/Foods#formtype). A Food instance [NutritionalValues]() can also be set by calling the `setNutritionalValues` method.
+A `Food` represents a custom user added Food the values passed to the constructor are `name`, `defaultFoodMeasurementUnitId`, `defaultServingSize` and `calories`. `formType` and `description` are optional so their values can be `null`. `formType` is an instance of [FormType](https://github.com/namelivia/fitbit-http-php/wiki/Foods#formtype). A Food instance [NutritionalValues](https://github.com/namelivia/fitbit-http-php/wiki/Nutritional-Values) can also be set by calling the `setNutritionalValues` method.
 
 Example:
 
