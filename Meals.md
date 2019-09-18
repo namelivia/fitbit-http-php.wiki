@@ -96,7 +96,6 @@ Example formatted JSON output:
    }
 }
 ```
-
 ## Create Meal
 [Create Meal reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#create-meal).
 
@@ -148,6 +147,59 @@ Example formatted JSON output:
    }
 }
 ```
+## Edit Meal
+[Edit Meal reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#edit-meal).
+
+This function gets a string with the id of the meal that will be edited and an instance of [Meal](https://github.com/namelivia/fitbit-http-php/wiki/Meals#meal) and will edit the meal entry with the new meal information provided.
+
+Example call:
+```php
+$editedMeal = (new \Namelivia\Fitbit\Food\Meals\Meal('editedMeal', 'This is a test meal'))->addFood(
+  new \Namelivia\Fitbit\Food\Meals\MealFood($foodId, $unitId, 210)
+);
+$fitbit->food()->meals()->edit('274698387', $editedMeal);
+
+```
+Example formatted JSON output:
+```json
+{
+   "meal":{
+      "description":"This is a test meal",
+      "id":274698387,
+      "mealFoods":[
+         {
+            "accessLevel":"PUBLIC",
+            "amount":2.1,
+            "brand":"Don simon",
+            "calories":46,
+            "foodId":536870130,
+            "locale":"es_ES",
+            "mealTypeId":7,
+            "name":"Zumo de Mango y Manzana",
+            "unit":{
+               "id":16053,
+               "name":"porción",
+               "plural":"porción"
+            },
+            "units":[
+               16053,
+               209,
+               189,
+               128,
+               364,
+               349,
+               91,
+               256,
+               279,
+               401
+            ]
+         }
+      ],
+      "name":"editedMeal"
+   }
+}
+```
+
 ## Delete Meal
 [Delete Meal reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#delete-meal).
 
