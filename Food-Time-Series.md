@@ -8,17 +8,17 @@ This function will receive a [Resource](https://github.com/namelivia/fitbit-http
 Example calls:
 ```php
 $yesterday = Carbon\Carbon::yesterday();
-$resource = new \Namelivia\Fitbit\Activity\Resource\TrackerResource(\Namelivia\Fitbit\Activity\Resource\TrackerResource::CALORIES);
-$period = new \Namelivia\Fitbit\Activity\Period(\Namelivia\Fitbit\Activity\Period::ONE_DAY);
-$series = $fitbit->activities()->timeSeries()->getByPeriod($resource, $yesterday, $period);
+$resource = new \Namelivia\Fitbit\Food\Resource(\Namelivia\Fitbit\Food\Resource::CALORIES_IN);
+$period = new \Namelivia\Fitbit\Food\Period(\Namelivia\Fitbit\Food\Period::ONE_DAY);
+$series = $fitbit->food()->timeSeries()->getByPeriod($resource, $yesterday, $period);
 ```
 Example formatted JSON output:
 ```json
 {
-   "activities-tracker-calories":[
+   "foods-log-caloriesIn":[
       {
-         "dateTime":"2019-07-21",
-         "value":"3097"
+         "dateTime":"2019-09-17",
+         "value":"0"
       }
    ]
 }
@@ -30,21 +30,16 @@ Example calls:
 ```php
 $yesterday = Carbon\Carbon::yesterday();
 $oneMonth = Carbon\Carbon::today()->subMonths(1);
-$range = $fitbit->activities()->timeSeries()->getByDateRange($resource, $oneMonth, $yesterday);
+$range = $fitbit->food()->timeSeries()->getByDateRange($resource, $oneMonth, $yesterday);
 ```
 Example formatted JSON output:
 
-> `activities-tracker-calories` array abbreviated, just including the first and last elements.
 ```json
 {
-   "activities-tracker-calories":[
+   "foods-log-caloriesIn":[
       {
-         "dateTime":"2019-06-22",
-         "value":"3241"
-      },
-      {
-         "dateTime":"2019-07-21",
-         "value":"3097"
+         "dateTime":"2019-09-17",
+         "value":"0"
       }
    ]
 }
