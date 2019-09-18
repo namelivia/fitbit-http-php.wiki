@@ -11,12 +11,18 @@ $fitbit->food()->foodLogs()->get($yesterday);
 Example formatted JSON output:
 ```json
 {
-   "summary":{
-      "water":0
-   },
-   "water":[
+   "foods":[
 
-   ]
+   ],
+   "summary":{
+      "calories":0,
+      "carbs":0,
+      "fat":0,
+      "fiber":0,
+      "protein":0,
+      "sodium":0,
+      "water":0
+   }
 }
 ```
 
