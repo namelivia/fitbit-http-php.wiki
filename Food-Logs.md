@@ -163,7 +163,7 @@ Example formatted JSON outputs:
 ## Update Food Log
 [Update Food Log reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#update-food-log).
 
-This function gets a string representing the log id and an [UpdatedFoodLog](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#updated-food-log) instance and updates the corresponding a food log entry with the updated log information.
+This function gets a string representing the log id and an [UpdatedFoodLog](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#updatedfoodlog) instance and updates the corresponding a food log entry with the updated log information.
 
 Example call:
 ```php
@@ -268,20 +268,16 @@ new \Namelivia\Fitbit\Food\Foods\PrivateFoodLog(
   2000
 ```
 
-## Updated Log
-An `UpdatedLog` represents a water consumption log data update for an entry on the water consumption log, the value passed to the constructor is `amount`, optionally a [Unit](https://github.com/namelivia/fitbit-http-php/wiki/Water-Logs#unit) value can be passed as well.
-
+## UpdatedFoodLog
+An `UpdatedFoodLog` represents food consumption log data update for an entry on the food consumption log. The values passed to the constructor are `mealType`,`unitId` and `amount`, optionally `calories` value can be passed as well. `mealType` has to be an instance of [MealType](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#mealtype)
 Example:
 
 ```php
-new \Namelivia\Fitbit\Food\Foods\PublicFoodLog(
-  '536870130',
+new Namelivia\Fitbit\Food\Foods\UpdatedFoodLog(
   new \Namelivia\Fitbit\Food\Foods\MealType(\Namelivia\Fitbit\Food\Foods\MealType::LUNCH),
   '16053',
-  200,
-  Carbon\Carbon::today(),
-  false,
-  2000
+  50,
+  100
 );
 ```
 ## MealType
