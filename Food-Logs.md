@@ -202,11 +202,31 @@ A `PublicFoodLog` represents the consumption log of a public food type stored on
 Example:
 
 ```php
-$newLog = new Namelivia\Fitbit\Food\Water\Log(
-  Carbon\Carbon::now(),
-  12,
-  new Namelivia\Fitbit\Food\Water\Unit(\Namelivia\Fitbit\Food\Water\Unit::CUP)
+new \Namelivia\Fitbit\Food\Foods\PublicFoodLog(
+  '536870130',
+  new \Namelivia\Fitbit\Food\Foods\MealType(\Namelivia\Fitbit\Food\Foods\MealType::LUNCH),
+  '16053',
+  200,
+  Carbon\Carbon::today(),
+  false,
+  2000
 );
+```
+
+## PrivateFoodLog
+A `PrivateFoodLog` represents the consumption log of a public food type stored on Fitbit's foot database. The values passed to the constructor are `foodId`, `mealType`,`unitId`, `amount` and `date`, `amount` optionally `favorite` and `calories` values can be passed as well. `mealType` has to be an instance of [MealType](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#mealtype)
+
+Example:
+
+```php
+new \Namelivia\Fitbit\Food\Foods\PrivateFoodLog(
+  'exampleFood',
+  new \Namelivia\Fitbit\Food\Foods\MealType(\Namelivia\Fitbit\Food\Foods\MealType::LUNCH),
+  $unitId,
+  200,
+  Carbon\Carbon::today(),
+  'someBrandName',
+  2000
 ```
 
 ## Updated Log
