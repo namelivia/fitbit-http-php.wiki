@@ -93,7 +93,7 @@ $newLog = new Namelivia\Fitbit\Food\Water\Log(
 ```
 
 ## Updated Log
-An `UpdatedLog` represents a water consumption log data update for an entry on the , the value passed to the constructor is `amount`, optionally a [Unit](https://github.com/namelivia/fitbit-http-php/wiki/Water-Logs#unit) value can be passed as well.
+An `UpdatedLog` represents a water consumption log data update for an entry on the water consumption log, the value passed to the constructor is `amount`, optionally a [Unit](https://github.com/namelivia/fitbit-http-php/wiki/Water-Logs#unit) value can be passed as well.
 
 Example:
 
