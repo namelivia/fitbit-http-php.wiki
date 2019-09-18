@@ -59,7 +59,7 @@ Example call:
 $newMeal = (new \Namelivia\Fitbit\Food\Meals\Meal('myMeal', 'This is a test meal'))->addFood(
   new \Namelivia\Fitbit\Food\Meals\MealFood('536870130', '16053', 210)
 );
-= $fitbit->food()->meals()->create($newMeal);
+$fitbit->food()->meals()->create($newMeal);
 ```
 Example formatted JSON output:
 ```json
