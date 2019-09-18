@@ -163,21 +163,60 @@ Example formatted JSON outputs:
 ## Update Food Log
 [Update Food Log reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#update-food-log).
 
-This function gets a string representing the log id and an [UpdatedLog](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#updated-log) instance and updates the corresponding a food log entry with the updated log information.
+This function gets a string representing the log id and an [UpdatedFoodLog](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#updated-food-log) instance and updates the corresponding a food log entry with the updated log information.
 
 Example call:
 ```php
-$updatedLog = new Namelivia\Fitbit\Food\Log\UpdatedLog(
-  36
+$updatedLog = new Namelivia\Fitbit\Food\Foods\UpdatedFoodLog(
+  new \Namelivia\Fitbit\Food\Foods\MealType(\Namelivia\Fitbit\Food\Foods\MealType::LUNCH),
+  '16053',
+  50,
+  100
 );
-$fitbit->food()->logs()->update('6613588966', $updatedLog);
+$fitbit->food()->logs()->update('19248587821', $updatedLog);
 ```
 Example formatted JSON output:
 ```json
 {
-   "waterLog":{
-      "amount":3.5999999046325684,
-      "logId":6613588966
+   "foodLog":{
+      "isFavorite":false,
+      "logDate":"2019-09-18",
+      "logId":19248587821,
+      "loggedFood":{
+         "accessLevel":"PUBLIC",
+         "amount":0.5,
+         "brand":"Don simon",
+         "calories":11,
+         "foodId":536870130,
+         "locale":"es_ES",
+         "mealTypeId":3,
+         "name":"Zumo de Mango y Manzana",
+         "unit":{
+            "id":16053,
+            "name":"porción",
+            "plural":"porción"
+         },
+         "units":[
+            16053,
+            209,
+            189,
+            128,
+            364,
+            349,
+            91,
+            256,
+            279,
+            401
+         ]
+      },
+      "nutritionalValues":{
+         "calories":11,
+         "carbs":2.7,
+         "fat":0,
+         "fiber":0.05,
+         "protein":0.1,
+         "sodium":5
+      }
    }
 }
 ```
