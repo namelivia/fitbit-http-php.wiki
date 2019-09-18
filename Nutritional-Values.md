@@ -1,7 +1,7 @@
 For both [Food](https://github.com/namelivia/fitbit-http-php/wiki/Foods#food) and [PrivateFoodLog](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#privatefoodlog) instances a `NutritionalValues` instance can be passed using their `setNutritionalValues` method, however Fitbit's API would ignore some specific nutritional values for the `PrivateFoodLog`.
 
 `NutritionalValues` represents a list of available nutritional values that can be set by calling it's setter functions for every available nutritional value, these functions are:
-``php
+```php
  public function setCaloriesFromFat(int $caloriesFromFat)
  public function setTotalFat(int $totalFat)
  public function setTransFat(int $transFat)
