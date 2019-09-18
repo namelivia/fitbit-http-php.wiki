@@ -23,7 +23,7 @@ Example formatted JSON output:
 ## Log Water
 [Log Water reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#log-water).
 
-This function gets a [Log]() instance and creates a water log entry on the users water log records.
+This function gets a [Log](https://github.com/namelivia/fitbit-http-php/wiki/Water-Logs#log) instance and creates a water log entry on the users water log records.
 
 Example call:
 ```php
@@ -42,3 +42,7 @@ Example formatted JSON output:
    }
 }
 ```
+
+## Log
+
+## Unit
