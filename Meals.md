@@ -163,7 +163,7 @@ Example formatted JSON output:
 ```
 
 ## Meal
-A `Meal` represents a meal a user had, the constructor needed parameters are `name` and `description` it can contain zero or more [MealFood]() instances that can be added by calling the `addFood` method on the meal instance. In the following example we will create a meal with just one [MealFood]()
+A `Meal` represents a meal a user had, the constructor needed parameters are `name` and `description` it can contain zero or more [MealFood](https://github.com/namelivia/fitbit-http-php/wiki/Meals#mealfood) instances that can be added by calling the `addFood` method on the meal instance. In the following example we will create a meal with just one [MealFood](https://github.com/namelivia/fitbit-http-php/wiki/Meals#mealfood).
 
 Example:
 
