@@ -163,15 +163,14 @@ Example formatted JSON outputs:
 ## Update Food Log
 [Update Food Log reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#update-food-log).
 
-This function gets a string representing the log id and an [UpdatedFoodLog](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#updatedfoodlog) instance and updates the corresponding a food log entry with the updated log information.
+This function gets a string representing the log id and an implementation of UpdateFoodLog that can either be a [UpdatedPublicFoodLog](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#updatedpublicfoodlog) instance oa a [UpdatedPrivateFoodLog](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#updatedprivatefoodlog) and updates the corresponding a food log entry with the updated log information.
 
 Example call:
 ```php
-$updatedLog = new Namelivia\Fitbit\Food\Foods\UpdatedFoodLog(
+$updatedLog = new Namelivia\Fitbit\Food\Foods\UpdatedPublicFoodLog(
   new \Namelivia\Fitbit\Food\Foods\MealType(\Namelivia\Fitbit\Food\Foods\MealType::LUNCH),
   '16053',
-  50,
-  100
+  50
 );
 $fitbit->food()->logs()->update('19248587821', $updatedLog);
 ```
@@ -268,18 +267,28 @@ new \Namelivia\Fitbit\Food\Foods\PrivateFoodLog(
   2000
 ```
 
-## UpdatedFoodLog
-An `UpdatedFoodLog` represents food consumption log data update for an entry on the food consumption log. The values passed to the constructor are `mealType`,`unitId` and `amount`, optionally `calories` value can be passed as well. `mealType` has to be an instance of [MealType](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#mealtype)
+## UpdatedPublicFoodLog
+An `UpdatedPublicFoodLog` represents food consumption log data update for an entry that holds a public food (a food that is on Fitbit's database) on the food consumption log. The values passed to the constructor are `mealType`,`unitId` and `amount`. `mealType` has to be an instance of [MealType](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#mealtype)
 Example:
 
 ```php
-new Namelivia\Fitbit\Food\Foods\UpdatedFoodLog(
+new Namelivia\Fitbit\Food\Foods\UpdatedPublicFoodLog(
   new \Namelivia\Fitbit\Food\Foods\MealType(\Namelivia\Fitbit\Food\Foods\MealType::LUNCH),
   '16053',
-  50,
-  100
+  50
 );
 ```
+## UpdatedPrivateFoodLog
+An `UpdatedPrivateFoodLog` represents food consumption log data update for an entry that holds a private food (a food that is not on Fitbit's database) on the food consumption log. The values passed to the constructor are `mealType` and `calories`. `mealType` has to be an instance of [MealType](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#mealtype)
+Example:
+
+```php
+new Namelivia\Fitbit\Food\Foods\UpdatedPrivateFoodLog(
+  new \Namelivia\Fitbit\Food\Foods\MealType(\Namelivia\Fitbit\Food\Foods\MealType::LUNCH),
+  3000
+);
+```
+
 ## MealType
 A `MealType` represents one of the possible meal types available.
 
