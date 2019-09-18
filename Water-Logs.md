@@ -43,6 +43,28 @@ Example formatted JSON output:
 }
 ```
 
+## Update Water Log
+[Update Water Log reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#update-water-log).
+
+This function gets a string representing the log id and an [UpdatedLog](https://github.com/namelivia/fitbit-http-php/wiki/Water-Logs#) instance and updtes the corresponding a water log entry with the updated log information.
+
+Example call:
+```php
+$updatedLog = new Namelivia\Fitbit\Food\Water\UpdatedLog(
+  36
+);
+$fitbit->food()->waterLogs()->update('6613588966', $updatedLog);
+```
+Example formatted JSON output:
+```json
+{
+   "waterLog":{
+      "amount":3.5999999046325684,
+      "logId":6613588966
+   }
+}
+```
+
 ## Delete Water Log
 [Delete Water Log reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#delete-water-log).
 
