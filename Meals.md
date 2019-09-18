@@ -10,9 +10,41 @@ $fitbit->food()->meals()->all();
 Example formatted JSON output:
 ```json
 {
-   "goal":{
-      "goal":10,
-      "startDate":"2019-09-17"
-   }
+   "meals":[
+      {
+         "description":"This is a test meal",
+         "id":274682175,
+         "mealFoods":[
+            {
+               "accessLevel":"PUBLIC",
+               "amount":2.1,
+               "brand":"Don simon",
+               "calories":46,
+               "foodId":536870130,
+               "locale":"es_ES",
+               "mealTypeId":7,
+               "name":"Zumo de Mango y Manzana",
+               "unit":{
+                  "id":16053,
+                  "name":"porción",
+                  "plural":"porción"
+               },
+               "units":[
+                  16053,
+                  209,
+                  189,
+                  128,
+                  364,
+                  349,
+                  91,
+                  256,
+                  279,
+                  401
+               ]
+            }
+         ],
+         "name":"myMeal"
+      }
+   ]
 }
 ```
