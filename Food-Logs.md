@@ -31,7 +31,7 @@ Example formatted JSON output:
 
 This function gets an implementation of a FoodLog can can be either a [PublicFoodLog](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#publicfoodlog) or a [PrivateFoodLog]() instance and creates a food log entry on the users food log records.
 
-Example call:
+Example calls:
 ```php
 $publicLog = new \Namelivia\Fitbit\Food\Foods\PublicFoodLog(
   '536870130',
@@ -44,7 +44,20 @@ $publicLog = new \Namelivia\Fitbit\Food\Foods\PublicFoodLog(
 );
 $fitbit->food()->logs()->add($publicLog);
 ```
-Example formatted JSON output:
+```php
+$privateLog = new \Namelivia\Fitbit\Food\Foods\PrivateFoodLog(
+  'exampleFood',
+  new \Namelivia\Fitbit\Food\Foods\MealType(\Namelivia\Fitbit\Food\Foods\MealType::LUNCH),
+  $unitId,
+  200,
+  Carbon\Carbon::today(),
+  'someBrandName',
+  2000
+);
+$fitbit->food()->logs()->add($privateLog);
+```
+
+Example formatted JSON outputs:
 ```json
 {
    "foodDay":{
@@ -101,7 +114,52 @@ Example formatted JSON output:
    }
 }
 ```
-
+```json
+{
+   "foodDay":{
+      "date":"2019-09-18",
+      "summary":{
+         "calories":2000,
+         "carbs":0,
+         "fat":0,
+         "fiber":0,
+         "protein":0,
+         "sodium":0,
+         "water":2.4000000953674316
+      }
+   },
+   "foodLog":{
+      "isFavorite":false,
+      "logDate":"2019-09-18",
+      "logId":19247530703,
+      "loggedFood":{
+         "accessLevel":"PRIVATE",
+         "amount":2,
+         "brand":"someBrandName",
+         "calories":2000,
+         "foodId":0,
+         "mealTypeId":3,
+         "name":"exampleFood",
+         "unit":{
+            "id":16053,
+            "name":"porción",
+            "plural":"porción"
+         },
+         "units":[
+            16053
+         ]
+      },
+      "nutritionalValues":{
+         "calories":2000,
+         "carbs":0,
+         "fat":0,
+         "fiber":0,
+         "protein":0,
+         "sodium":0
+      }
+   }
+}
+```
 ## Update Food Log
 [Update Food Log reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#update-food-log).
 
