@@ -19,3 +19,26 @@ Example formatted JSON output:
    ]
 }
 ```
+
+## Log Water
+[Log Water reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#log-water).
+
+This function gets a [Log]() instance and creates a water log entry on the users water log records.
+
+Example call:
+```php
+$newLog = new Namelivia\Fitbit\Food\Water\Log(
+  Carbon\Carbon::now(),
+  12
+);
+$fitbit->food()->waterLogs()->add($newLog);
+```
+Example formatted JSON output:
+```json
+{
+   "waterLog":{
+      "amount":1.2000000476837158,
+      "logId":6614459529
+   }
+}
+```
