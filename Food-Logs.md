@@ -29,7 +29,7 @@ Example formatted JSON output:
 ## Log Food
 [Log Food reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#approaches-to-logging-food).
 
-This function gets an implementation of a FoodLog can can be either a [PublicFoodLog](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#publicfoodlog) or a [PrivateFoodLog]() instance and creates a food log entry on the users food log records.
+This function gets an implementation of a FoodLog can can be either a [PublicFoodLog](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#publicfoodlog) or a [PrivateFoodLog](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#updatedprivatefoodlog) instance and creates a food log entry on the users food log records.
 
 Example calls:
 ```php
@@ -257,14 +257,19 @@ A `PrivateFoodLog` represents the consumption log of a private food type, one th
 Example:
 
 ```php
-new \Namelivia\Fitbit\Food\Foods\PrivateFoodLog(
+$nutritionalValues = (new \Namelivia\Fitbit\Food\Foods\NutritionalValues())
+  ->setCopper(12)
+  ->setIron(10)
+  ->setProtein(99)
+  ->setVitaminA(686);
+(new \Namelivia\Fitbit\Food\Foods\PrivateFoodLog(
   'exampleFood',
   new \Namelivia\Fitbit\Food\Foods\MealType(\Namelivia\Fitbit\Food\Foods\MealType::LUNCH),
   $unitId,
   200,
   Carbon\Carbon::today(),
   'someBrandName',
-  2000
+  2000))->setNutritionalValues($nutritionalValues)
 ```
 
 ## UpdatedPublicFoodLog
