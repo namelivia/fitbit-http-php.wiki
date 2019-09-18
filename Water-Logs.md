@@ -46,7 +46,7 @@ Example formatted JSON output:
 ## Update Water Log
 [Update Water Log reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#update-water-log).
 
-This function gets a string representing the log id and an [UpdatedLog](https://github.com/namelivia/fitbit-http-php/wiki/Water-Logs#) instance and updtes the corresponding a water log entry with the updated log information.
+This function gets a string representing the log id and an [UpdatedLog](https://github.com/namelivia/fitbit-http-php/wiki/Water-Logs#updated-log) instance and updates the corresponding a water log entry with the updated log information.
 
 Example call:
 ```php
