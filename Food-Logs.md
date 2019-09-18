@@ -29,7 +29,7 @@ Example formatted JSON output:
 ## Log Food
 [Log Food reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#approaches-to-logging-food).
 
-This function gets an implementation of a FoodLog can can be either a [PublicFoodLog](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#log) or a [PrivateFoodLog]() instance and creates a food log entry on the users food log records.
+This function gets an implementation of a FoodLog can can be either a [PublicFoodLog](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#publicfoodlog) or a [PrivateFoodLog]() instance and creates a food log entry on the users food log records.
 
 Example call:
 ```php
