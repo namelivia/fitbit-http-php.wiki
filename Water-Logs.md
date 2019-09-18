@@ -80,7 +80,17 @@ Example formatted JSON output:
 ```
 
 ## Log
+A `Log` represents a water consumption log entry to logged on the user water log, the values passed to the constructor are  `date` and `amount`, optionally a [Unit]() value can be passed aswell.
 
+Example:
+
+```php
+$newLog = new Namelivia\Fitbit\Food\Water\Log(
+  Carbon\Carbon::now(),
+  12,
+  new Namelivia\Fitbit\Food\Water\Unit(\Namelivia\Fitbit\Food\Water\Unit::CUP)
+);
+```
 
 ## Updated Log
 
