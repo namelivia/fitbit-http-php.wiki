@@ -474,19 +474,24 @@ Example output:
 ""
 ```
 ## Food
-A `Food` represents a custom user added Food the values passed to the constructor are `name`, `defaultFoodMeasurementUnitId`, `defaultServingSize` and `calories`. `formType` and `description` are optional so their values can be `null`. `formType` is an instance of [FormType](https://github.com/namelivia/fitbit-http-php/wiki/Foods#formtype).
+A `Food` represents a custom user added Food the values passed to the constructor are `name`, `defaultFoodMeasurementUnitId`, `defaultServingSize` and `calories`. `formType` and `description` are optional so their values can be `null`. `formType` is an instance of [FormType](https://github.com/namelivia/fitbit-http-php/wiki/Foods#formtype). A Food instance [NutritionalValues]() can also be set by calling the `setNutritionalValues` method.
 
 Example:
 
 ```php
-new \Namelivia\Fitbit\Food\Foods\Food(
+$nutritionalValues = (new \Namelivia\Fitbit\Food\Foods\NutritionalValues())
+  ->setCopper(12)
+  ->setIron(10)
+  ->setProtein(99)
+  ->setVitaminA(686);
+(new \Namelivia\Fitbit\Food\Foods\Food(
   'testFood',
   '123',
   '1',
   2500,
   new \Namelivia\Fitbit\Food\Foods\FormType(\Namelivia\Fitbit\Food\Foods\FormType::DRY),
   'This is just a test food'
-);
+))->setNutritionalValues($nutritionalValues);
 ```
 ## FormType
 A `FormType` represents the valid form types a custom food can have. There are just two types of them.
