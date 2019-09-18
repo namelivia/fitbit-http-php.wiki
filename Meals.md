@@ -100,7 +100,7 @@ Example formatted JSON output:
 ## Create Meal
 [Create Meal reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#create-meal).
 
-This function creates a meal with the given food.
+This function gets a [Meal]() instance and creates a meal with the given set of foods.
 
 Example call:
 ```php
@@ -160,4 +160,15 @@ $fitbit->food()->meals()->remove('274682175');
 Example formatted JSON output:
 ```json
 ""
+```
+
+## Meal
+A `Meal` represents a meal a user had, the constructor needed parameters are `name` and `description` it also contains a repetetive structure of [MealFood]() instances that can be added by calling the `addFood` method on the meal instances. For instance on the example we will create a meal with just one [MealFood]()
+
+Example:
+
+```php
+$newMeal = (new \Namelivia\Fitbit\Food\Meals\Meal('myMeal', 'This is a test meal'))->addFood(
+  new \Namelivia\Fitbit\Food\Meals\MealFood('536870130', '16053', 210)
+);
 ```
