@@ -252,7 +252,7 @@ new \Namelivia\Fitbit\Food\Foods\PublicFoodLog(
 ```
 
 ## PrivateFoodLog
-A `PrivateFoodLog` represents the consumption log of a private food type, one that is not stored on Fitbit's food database. The values passed to the constructor are `foodName`, `mealType`,`unitId`, `amount` and `date`, `amount` optionally `brandName` and `calories` values can be passed as well. `mealType` has to be an instance of [MealType](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#mealtype)
+A `PrivateFoodLog` represents the consumption log of a private food type, one that is not stored on Fitbit's food database. The values passed to the constructor are `foodName`, `mealType`,`unitId`, `amount` and `date`, `amount` optionally `brandName` and `calories` values can be passed as well. `mealType` has to be an instance of [MealType](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#mealtype).  A PrivateFoodLog instance [NutritionalValues]() can also be set by calling the `setNutritionalValues` method.
 
 Example:
 
