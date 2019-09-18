@@ -104,7 +104,7 @@ $updatedLog = new Namelivia\Fitbit\Food\Water\UpdatedLog(
 );
 ```
 ## Unit
-A `Unit` represents a valid for the water to be measured. There are three available units.
+A `Unit` represents a valid unit for the water to be measured. There are three available units.
 
 Possible values are:
 ```php
