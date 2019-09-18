@@ -100,3 +100,16 @@ Example formatted JSON output:
    }
 }
 ```
+## Delete Meal
+[Delete Meal reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#delete-meal).
+
+This function gets a meal id string and deletes a user's meal with the given meal id.
+
+Example call:
+```php
+$fitbit->food()->meals()->remove('274682175');
+```
+Example formatted JSON output:
+```json
+""
+```
