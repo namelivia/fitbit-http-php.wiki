@@ -34,9 +34,9 @@ This function gets an implementation of a food Log can can be either a [PublicFo
 Example call:
 ```php
 $publicLog = new \Namelivia\Fitbit\Food\Foods\PublicFoodLog(
-  $foodId,
+  '536870130',
   new \Namelivia\Fitbit\Food\Foods\MealType(\Namelivia\Fitbit\Food\Foods\MealType::LUNCH),
-  $unitId,
+  '16053',
   200,
   Carbon\Carbon::today(),
   false,
