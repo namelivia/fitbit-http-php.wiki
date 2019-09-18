@@ -80,7 +80,7 @@ Example formatted JSON output:
 ```
 
 ## Log
-A `Log` represents a water consumption log entry to logged on the user water log, the values passed to the constructor are  `date` and `amount`, optionally a [Unit]() value can be passed aswell.
+A `Log` represents a water consumption log entry to logged on the user water log, the values passed to the constructor are `date` and `amount`, optionally a [Unit](https://github.com/namelivia/fitbit-http-php/wiki/Water-Logs#unit) value can be passed as well.
 
 Example:
 
@@ -93,7 +93,16 @@ $newLog = new Namelivia\Fitbit\Food\Water\Log(
 ```
 
 ## Updated Log
+An `UpdatedLog` represents a water consumption log data update for an entry on the , the value passed to the constructor is `amount`, optionally a [Unit](https://github.com/namelivia/fitbit-http-php/wiki/Water-Logs#unit) value can be passed as well.
 
+Example:
+
+```php
+$updatedLog = new Namelivia\Fitbit\Food\Water\UpdatedLog(
+  12,
+  new Namelivia\Fitbit\Food\Water\Unit(\Namelivia\Fitbit\Food\Water\Unit::MILIMETER)
+);
+```
 ## Unit
 A `Unit` represents a valid for the water to be measured. There are three available units.
 
