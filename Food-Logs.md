@@ -21,7 +21,7 @@ Example formatted JSON output:
 ```
 
 ## Log Food
-[Log Food reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#log-food).
+[Log Food reference on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/food-logging/#approaches-to-logging-food).
 
 This function gets a [Log](https://github.com/namelivia/fitbit-http-php/wiki/Food-Logs#log) instance and creates a food log entry on the users food log records.
 
