@@ -138,8 +138,8 @@ Example formatted JSON output:
 ""
 ```
 
-## Log
-A `Log` represents a water consumption log entry to logged on the user water log, the values passed to the constructor are `date` and `amount`, optionally a [Unit](https://github.com/namelivia/fitbit-http-php/wiki/Water-Logs#unit) value can be passed as well.
+## PublicFoodLog
+A `PublicFoodLog` represents the consumption log of a public food type stored on Fitbit's foot database. The values passed to the constructor are `foodId`, `mealType`,`unitId`, `amount` and `date`, `amount` optionally `favorite` and `calories` values can be passed as well. `mealType` has to be an instance of [MealType]()
 
 Example:
 
@@ -157,17 +157,25 @@ An `UpdatedLog` represents a water consumption log data update for an entry on t
 Example:
 
 ```php
-$updatedLog = new Namelivia\Fitbit\Food\Water\UpdatedLog(
-  12,
-  new Namelivia\Fitbit\Food\Water\Unit(\Namelivia\Fitbit\Food\Water\Unit::MILIMETER)
+new \Namelivia\Fitbit\Food\Foods\PublicFoodLog(
+  '536870130',
+  new \Namelivia\Fitbit\Food\Foods\MealType(\Namelivia\Fitbit\Food\Foods\MealType::LUNCH),
+  '16053',
+  200,
+  Carbon\Carbon::today(),
+  false,
+  2000
 );
 ```
-## Unit
-A `Unit` represents a valid for the water to be measured. There are three available units.
+## MealType
+A `MealType` represents one of the possible meal types available.
 
 Possible values are:
 ```php
-\Namelivia\Fitbit\Food\Water\Unit::MILIMETER
-\Namelivia\Fitbit\Food\Water\Unit::FUILD_OUNCE
-\Namelivia\Fitbit\Food\Water\Unit::CUP
+\Namelivia\Fitbit\Food\Foods\MealType::BREAKFAST
+\Namelivia\Fitbit\Food\Foods\MealType::MORNING_SNACK
+\Namelivia\Fitbit\Food\Foods\MealType::LUNCH
+\Namelivia\Fitbit\Food\Foods\MealType::AFTERNOON_SNACK
+\Namelivia\Fitbit\Food\Foods\MealType::DINNER
+\Namelivia\Fitbit\Food\Foods\MealType::ANYTIME
 ```
