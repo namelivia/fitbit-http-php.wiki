@@ -60,3 +60,11 @@ Example formatted JSON output:
 ## Log
 
 ## Unit
+A `Unit` represents a valid for the water to be measured. There are three available units.
+
+Possible values are:
+```php
+\Namelivia\Fitbit\Food\Water\Unit::MILIMETER
+\Namelivia\Fitbit\Food\Water\Unit::FUILD_OUNCE
+\Namelivia\Fitbit\Food\Water\Unit::CUP
+```
