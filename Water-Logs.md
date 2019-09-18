@@ -81,6 +81,9 @@ Example formatted JSON output:
 
 ## Log
 
+
+## Updated Log
+
 ## Unit
 A `Unit` represents a valid for the water to be measured. There are three available units.
 
