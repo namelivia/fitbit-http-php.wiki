@@ -173,7 +173,7 @@ $newMeal = (new \Namelivia\Fitbit\Food\Meals\Meal('myMeal', 'This is a test meal
 );
 ```
 
-##MealFood
+## MealFood
 A `MealFood` represents a food that is part of a [Meal](https://github.com/namelivia/fitbit-http-php/wiki/Meals#meal), it has three parameters that need to be passed to the constructor, `foodId`, `unitId` and `amount` that will be divided by 100. 
 Example:
 
