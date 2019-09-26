@@ -50,3 +50,13 @@ Example output:
 ```json
 ""
 ```
+## CollectionPath
+A `CollectionPath` represents a valid collection for the subscribers to subscrube. There are four available collections.
+
+Possible values are:
+```php
+\Namelivia\Fitbit\Subscriptions\CollectionPath::ACTIVITIES
+\Namelivia\Fitbit\Subscriptions\CollectionPath::BODY
+\Namelivia\Fitbit\Subscriptions\CollectionPath::FOODS
+\Namelivia\Fitbit\Subscriptions\CollectionPath::SLEEP
+```
