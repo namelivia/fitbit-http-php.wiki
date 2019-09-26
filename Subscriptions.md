@@ -22,7 +22,6 @@ Example formatted JSON output:
 }
 ```
 
-
 ### getCollection
 
 This function recieves a [CollectionPath](https://github.com/namelivia/fitbit-http-php/wiki/Subscriptions#collectionpath) and gets subscriptions for that collection.
