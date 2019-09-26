@@ -8,4 +8,5 @@ Check the sections on the menu on the right or select one of the sections from t
 - [Food and Water](https://github.com/namelivia/fitbit-http-php/wiki/Food-and-Water)
 - [Heart Rate](https://github.com/namelivia/fitbit-http-php/wiki/Heart-Rate)
 - [Sleep](https://github.com/namelivia/fitbit-http-php/wiki/Sleep)
+- [Subscriptions](https://github.com/namelivia/fitbit-http-php/wiki/Subscriptions)
 - [User](https://github.com/namelivia/fitbit-http-php/wiki/User)
