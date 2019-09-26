@@ -3,7 +3,7 @@
 
 These two functions will get a list of a user's subscriptions for your application.
 
-###getAll
+### getAll
 
 This functions gets subscriptions for all collections.
 
@@ -23,9 +23,9 @@ Example formatted JSON output:
 ```
 
 
-###getCollection
+### getCollection
 
-This function recieves a [CollectionPath]() and gets subscriptions for that collection.
+This function recieves a [CollectionPath](https://github.com/namelivia/fitbit-http-php/wiki/Subscriptions#collectionpath) and gets subscriptions for that collection.
 
 Example call:
 ```php
