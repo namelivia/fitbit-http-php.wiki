@@ -1,11 +1,37 @@
 ## Getting a list of Subscriptions
 [Getting a list of Subscriptions on the official Fitbit documentation](https://dev.fitbit.com/build/reference/web-api/subscriptions/#getting-a-list-of-subscriptions).
 
-Get a list of a user's subscriptions for your application.
+These two functions will get a list of a user's subscriptions for your application.
+
+###getAll
+
+This functions gets subscriptions for all collections.
 
 Example call:
 ```php
 $fitbit->subscriptions()->subscriptions()->getAll()
+```
+Example formatted JSON output:
+```json
+{
+    "collectionType": "activities",
+    "ownerId": "22PT4L",
+    "ownerType": "user",
+    "subscriberId": "3",
+    "subscriptionId": "123"
+}
+```
+
+
+###getCollection
+
+This function recieves a [CollectionPath]() and gets subscriptions for that collection.
+
+Example call:
+```php
+$fitbit->subscriptions()->subscriptions()->getCollection(
+    new \Namelivia\Fitbit\Subscriptions\CollectionPath(\Namelivia\Fitbit\Subscriptions\CollectionPath::ACTIVITIES)
+)
 ```
 Example formatted JSON output:
 ```json
